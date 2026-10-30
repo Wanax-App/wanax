@@ -6,6 +6,14 @@ struct SiteDetailView: View {
 
     var body: some View {
         ScrollView {
+            if let credit = site.photo {
+                VStack(alignment: .leading, spacing: 8) {
+                    SitePhoto(site: site)
+                        .aspectRatio(4 / 3, contentMode: .fit)
+                    PhotoCreditLine(credit: credit)
+                        .padding(.horizontal, 20)
+                }
+            }
             VStack(alignment: .leading, spacing: 20) {
                 titleBlock
                 Rule()

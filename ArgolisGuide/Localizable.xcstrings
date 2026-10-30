@@ -81,12 +81,32 @@
         }
       }
     },
+    "Opens the photo page on Wikimedia Commons": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Открывает страницу фото на Викискладе"
+          }
+        }
+      }
+    },
     "Opens the site page": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Открывает страницу места"
+          }
+        }
+      }
+    },
+    "Photo: %@ · %@, converted to black and white": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фото: %1$@ · %2$@, переведено в ч/б"
           }
         }
       }

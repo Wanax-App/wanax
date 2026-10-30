@@ -42,7 +42,12 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Mark Landon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lerna_SE_fortification_wall.jpg"
+    }
   },
   {
     "id": "mycenae",
@@ -91,7 +96,12 @@
       ]
     },
     "unesco": true,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Lions-Gate-Mycenae.jpg"
+    }
   },
   {
     "id": "treasury-of-atreus",
@@ -138,7 +148,12 @@
       ]
     },
     "unesco": true,
-    "minor": true
+    "minor": true,
+    "photo": {
+      "author": "Zde",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Treasury_of_Atreus,_20M0600.jpg"
+    }
   },
   {
     "id": "tiryns",
@@ -185,7 +200,12 @@
       ]
     },
     "unesco": true,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Zde",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:West_Walls_of_Tiryns,_202040.jpg"
+    }
   },
   {
     "id": "midea",
@@ -230,7 +250,12 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Elisa Triolo",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Midea_East_Gate.jpg"
+    }
   },
   {
     "id": "dendra",
@@ -273,7 +298,12 @@
       ]
     },
     "unesco": false,
-    "minor": true
+    "minor": true,
+    "photo": {
+      "author": "Schuppi",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mycenaean_armour_from_chamber_tomb_12_of_Dendra_1.JPG"
+    }
   },
   {
     "id": "tiryns-dam",
@@ -314,7 +344,12 @@
       ]
     },
     "unesco": false,
-    "minor": true
+    "minor": true,
+    "photo": {
+      "author": "Mark Landon",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tiryns_Mycenaean_dam_01.jpg"
+    }
   },
   {
     "id": "arkadiko-bridge",
@@ -355,7 +390,12 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Zde",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arkadiko_bridge,_mycenaean,_Late_Heladic_age,_202418.jpg"
+    }
   },
   {
     "id": "asine",
@@ -398,7 +438,12 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Kritheus",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Asine_DSC_4135a-1.jpg"
+    }
   },
   {
     "id": "heraion",
@@ -445,7 +490,12 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Sarah Murray",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Argos_Heraion_Plain.jpg"
+    }
   },
   {
     "id": "larisa",
@@ -490,7 +540,12 @@
       ]
     },
     "unesco": false,
-    "minor": true
+    "minor": true,
+    "photo": {
+      "author": "George E. Koronaios",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_battlements_of_Larissa_Castle_(Argos)_on_September_5,_2020.jpg"
+    }
   },
   {
     "id": "epidaurus",
@@ -537,7 +592,12 @@
       ]
     },
     "unesco": true,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Olecorre",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus_OLC.jpg"
+    }
   },
   {
     "id": "hellinikon-pyramid",
@@ -578,7 +638,12 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Egerváry Gergely",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Elliniko_Piramid_-_panoramio.jpg"
+    }
   },
   {
     "id": "argos-theatre",
@@ -625,6 +690,11 @@
       ]
     },
     "unesco": false,
-    "minor": false
+    "minor": false,
+    "photo": {
+      "author": "Ploync",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_Argos_-_Theatre_2.jpg"
+    }
   }
 ]

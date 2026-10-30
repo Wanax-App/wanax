@@ -47,13 +47,22 @@ struct SiteListView: View {
 struct SiteRow: View {
     let site: Site
 
+    @ScaledMetric(relativeTo: .headline) private var thumbnail: CGFloat = 56
+
     var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Text(site.name.resolved)
-                .font(.twHeadline)
-            Text(site.dating.resolved)
-                .font(.twCaption)
-                .foregroundStyle(Theme.faded)
+        HStack(spacing: 14) {
+            if site.photo != nil {
+                SitePhoto(site: site)
+                    .frame(width: thumbnail, height: thumbnail)
+                    .overlay(Rectangle().strokeBorder(Theme.ink, lineWidth: Theme.hairline))
+            }
+            VStack(alignment: .leading, spacing: 4) {
+                Text(site.name.resolved)
+                    .font(.twHeadline)
+                Text(site.dating.resolved)
+                    .font(.twCaption)
+                    .foregroundStyle(Theme.faded)
+            }
         }
         .padding(.vertical, 6)
     }

@@ -92,6 +92,11 @@ struct SiteCard: View {
     var body: some View {
         Button(action: open) {
             HStack(alignment: .top, spacing: 12) {
+                if site.photo != nil {
+                    SitePhoto(site: site)
+                        .frame(width: 72, height: 72)
+                        .overlay(Rectangle().strokeBorder(Theme.ink, lineWidth: Theme.hairline))
+                }
                 VStack(alignment: .leading, spacing: 6) {
                     Eyebrow(text: String(localized: site.period.title))
                     Text(site.name.resolved)
