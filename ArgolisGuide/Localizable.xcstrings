@@ -1,12 +1,74 @@
 {
   "sourceLanguage": "en",
   "strings": {
-    "Archaeological guide": {
+    "%lld features": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld feature"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld features"
+                }
+              }
+            }
+          }
+        },
+        "ru": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld объект"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld объекта"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld объектов"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld объекта"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Agora": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Археологический путеводитель"
+            "value": "Агора"
+          }
+        }
+      }
+    },
+    "Archaeological guide to the Argive plain": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Археологический путеводитель по Аргосской равнине"
           }
         }
       }
@@ -21,12 +83,62 @@
         }
       }
     },
+    "Bridge": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мост"
+          }
+        }
+      }
+    },
+    "Chamber tombs": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Камерные гробницы"
+          }
+        }
+      }
+    },
+    "Citadel": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Цитадель"
+          }
+        }
+      }
+    },
+    "City": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Город"
+          }
+        }
+      }
+    },
     "Classical": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Классика"
+          }
+        }
+      }
+    },
+    "Dam": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Плотина"
           }
         }
       }
@@ -51,6 +163,56 @@
         }
       }
     },
+    "Fortification": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Укрепление"
+          }
+        }
+      }
+    },
+    "Gallery": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Галерея"
+          }
+        }
+      }
+    },
+    "Gate": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ворота"
+          }
+        }
+      }
+    },
+    "Grave circle": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Круг могил"
+          }
+        }
+      }
+    },
+    "Guide": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Путеводитель"
+          }
+        }
+      }
+    },
     "Hellenistic": {
       "localizations": {
         "ru": {
@@ -71,12 +233,52 @@
         }
       }
     },
+    "Middle Bronze Age": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Средний бронзовый век"
+          }
+        }
+      }
+    },
+    "Museum": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Музей"
+          }
+        }
+      }
+    },
+    "Museums": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Музеи"
+          }
+        }
+      }
+    },
     "Mycenaean": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Микенская эпоха"
+          }
+        }
+      }
+    },
+    "On site": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На месте"
           }
         }
       }
@@ -91,12 +293,12 @@
         }
       }
     },
-    "Opens the site page": {
+    "Palace": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Открывает страницу места"
+            "value": "Дворец"
           }
         }
       }
@@ -111,6 +313,26 @@
         }
       }
     },
+    "Pyramid": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пирамида"
+          }
+        }
+      }
+    },
+    "Sanctuary": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Святилище"
+          }
+        }
+      }
+    },
     "Search sites": {
       "localizations": {
         "ru": {
@@ -121,12 +343,62 @@
         }
       }
     },
-    "Sites": {
+    "Settlement": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Места"
+            "value": "Поселение"
+          }
+        }
+      }
+    },
+    "Stadium": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стадион"
+          }
+        }
+      }
+    },
+    "Temple": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Храм"
+          }
+        }
+      }
+    },
+    "Theatre": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Театр"
+          }
+        }
+      }
+    },
+    "Tholos tomb": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Толосная гробница"
+          }
+        }
+      }
+    },
+    "Water supply": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Водоснабжение"
           }
         }
       }

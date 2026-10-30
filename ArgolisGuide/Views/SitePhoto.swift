@@ -5,7 +5,7 @@ struct SitePhoto: View {
     let site: Site
 
     var body: some View {
-        Color.clear
+        Color.secondary.opacity(0.15)
             .overlay {
                 Image(site.photoAsset)
                     .resizable()
@@ -24,11 +24,32 @@ struct PhotoCreditLine: View {
     var body: some View {
         Link(destination: credit.source) {
             Text("Photo: \(credit.author) · \(credit.license), converted to black and white")
-                .font(.twCaption)
-                .foregroundStyle(Theme.faded)
+                .font(.caption2)
+                .foregroundStyle(.secondary)
                 .multilineTextAlignment(.leading)
-                .underline(pattern: .dot)
         }
         .accessibilityHint(Text("Opens the photo page on Wikimedia Commons"))
+    }
+}
+
+/// Small square photo or, without one, the kind symbol.
+struct SiteThumbnail: View {
+    let site: Site
+    var size: CGFloat = 52
+
+    var body: some View {
+        Group {
+            if site.photo != nil {
+                SitePhoto(site: site)
+            } else {
+                Image(systemName: site.kind.symbol)
+                    .font(.title3)
+                    .foregroundStyle(.secondary)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .background(.quaternary)
+            }
+        }
+        .frame(width: size, height: size)
+        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
     }
 }

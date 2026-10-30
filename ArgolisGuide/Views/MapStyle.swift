@@ -4,46 +4,64 @@ import SwiftUI
 extension MKCoordinateRegion {
     /// The Argive plain from Mycenae to the gulf; Epidaurus is a pan to the east.
     static let argolid = MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 37.63, longitude: 22.78),
-        span: MKCoordinateSpan(latitudeDelta: 0.3, longitudeDelta: 0.45)
+        center: CLLocationCoordinate2D(latitude: 37.63, longitude: 22.80),
+        span: MKCoordinateSpan(latitudeDelta: 0.3, longitudeDelta: 0.5)
     )
+
+    /// Smallest region that shows every site, with some margin.
+    static func fitting(_ sites: [Site], minimumSpan: Double = 0.006) -> MKCoordinateRegion {
+        let lats = sites.map(\.latitude), lons = sites.map(\.longitude)
+        guard let minLat = lats.min(), let maxLat = lats.max(), let minLon = lons.min(), let maxLon = lons.max() else {
+            return .argolid
+        }
+        return MKCoordinateRegion(
+            center: CLLocationCoordinate2D(latitude: (minLat + maxLat) / 2, longitude: (minLon + maxLon) / 2),
+            span: MKCoordinateSpan(latitudeDelta: max((maxLat - minLat) * 1.5, minimumSpan),
+                                   longitudeDelta: max((maxLon - minLon) * 1.5, minimumSpan))
+        )
+    }
 }
 
 extension View {
     /// Apple Maps has no black-and-white style, so a muted standard map is desaturated.
     func monochromeMap() -> some View {
-        mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll, showsTraffic: false))
+        mapStyle(.standard(elevation: .realistic, emphasis: .muted, pointsOfInterest: .excludingAll, showsTraffic: false))
             .grayscale(1)
     }
 }
 
-/// Square map pin: filled ink with a paper border so it reads on light and dark tiles.
-struct SiteMarker: View {
-    var isSelected = false
+/// The guide map with native markers. Features of a site appear once the map is zoomed in.
+struct GuideMap: View {
+    @Environment(SiteStore.self) private var store
+    @Binding var position: MapCameraPosition
+    @Binding var selection: Site.ID?
+    @State private var longitudeSpan = MKCoordinateRegion.argolid.span.longitudeDelta
+
+    /// Below this width in degrees, every feature is shown, not just the main sites.
+    private let featureZoom = 0.12
 
     var body: some View {
-        Rectangle()
-            .fill(Theme.ink)
-            .frame(width: isSelected ? 16 : 10, height: isSelected ? 16 : 10)
-            .overlay(Rectangle().strokeBorder(Theme.paper, lineWidth: 2))
-            .padding(isSelected ? 3 : 0)
-            .overlay(Rectangle().strokeBorder(Theme.ink, lineWidth: isSelected ? Theme.hairline : 0))
-            .animation(Theme.spring, value: isSelected)
+        Map(position: $position, selection: $selection) {
+            ForEach(visibleSites) { site in
+                Marker(site.name.resolved, systemImage: site.kind.symbol, coordinate: site.coordinate)
+                    .tint(site.parent == nil ? Color.black : Color.gray)
+                    .tag(site.id)
+            }
+        }
+        .monochromeMap()
+        .mapControls {
+            MapCompass()
+            MapScaleView()
+            MapPitchToggle()
+        }
+        .onMapCameraChange { context in
+            longitudeSpan = context.region.span.longitudeDelta
+        }
     }
-}
 
-/// Typed label strip shown beside a pin.
-struct MapLabel: View {
-    let text: String
-
-    var body: some View {
-        Text(text)
-            .font(.twCaption)
-            .foregroundStyle(Theme.ink)
-            .padding(.horizontal, 4)
-            .padding(.vertical, 1)
-            .background(Theme.paper)
-            .overlay(Rectangle().strokeBorder(Theme.ink, lineWidth: Theme.hairline))
-            .fixedSize()
+    private var visibleSites: [Site] {
+        store.sites.filter { site in
+            site.parent == nil || longitudeSpan < featureZoom || site.id == selection
+        }
     }
 }

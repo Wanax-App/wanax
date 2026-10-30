@@ -1,9 +1,11 @@
 [
   {
     "id": "lerna",
+    "parent": null,
+    "kind": "settlement",
     "period": "earlyBronze",
-    "latitude": 37.5515,
-    "longitude": 22.7179,
+    "latitude": 37.5512,
+    "longitude": 22.7182,
     "greekName": "Λέρνα",
     "name": {
       "ru": "Лерна",
@@ -43,6 +45,7 @@
     },
     "unesco": false,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Mark Landon",
       "license": "CC BY-SA 4.0",
@@ -51,6 +54,8 @@
   },
   {
     "id": "mycenae",
+    "parent": null,
+    "kind": "citadel",
     "period": "mycenaean",
     "latitude": 37.7308,
     "longitude": 22.7561,
@@ -97,6 +102,7 @@
     },
     "unesco": true,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Andreas Trepte",
       "license": "CC BY-SA 2.5",
@@ -104,59 +110,9 @@
     }
   },
   {
-    "id": "treasury-of-atreus",
-    "period": "mycenaean",
-    "latitude": 37.7268,
-    "longitude": 22.7539,
-    "greekName": "Θησαυρός του Ατρέα",
-    "name": {
-      "ru": "Сокровищница Атрея",
-      "en": "Treasury of Atreus"
-    },
-    "dating": {
-      "ru": "Около 1250 г. до н. э.",
-      "en": "About 1250 BC"
-    },
-    "summary": {
-      "ru": "Крупнейшая толосная гробница Микен; больше тысячи лет её купол был самым большим в мире.",
-      "en": "The largest tholos tomb at Mycenae; for over a thousand years its dome was the largest in the world."
-    },
-    "description": {
-      "ru": [
-        "Самая большая и совершенная из девяти толосных гробниц Микен. К входу ведёт дромос — коридор длиной около 36 м, врезанный в склон и облицованный тёсаным камнем.",
-        "Купол сложен из колец камня, каждое чуть выступает внутрь: это ложный свод. Высота около 13 м, диаметр почти 15 м; больше тысячи лет это был крупнейший купол в мире. Над дверью лежит перемычка весом около 120 тонн.",
-        "Название условное, его закрепил Павсаний во II в. н. э. Кто здесь был похоронен, неизвестно: гробницу разграбили ещё в древности."
-      ],
-      "en": [
-        "The largest and finest of the nine tholos tombs at Mycenae. A dromos, a corridor about 36 m long cut into the hillside and lined with dressed stone, leads to the door.",
-        "The dome is built of rings of stone, each projecting slightly inward: a corbelled vault. It is about 13 m high and almost 15 m across, and for over a thousand years it was the largest dome in the world. The lintel above the door weighs about 120 tonnes.",
-        "The name is traditional, fixed by Pausanias in the 2nd century AD. Nobody knows who was buried here: the tomb was robbed in antiquity."
-      ]
-    },
-    "highlights": {
-      "ru": [
-        "Дромос",
-        "Перемычка над входом",
-        "Купол",
-        "Боковая камера"
-      ],
-      "en": [
-        "Dromos",
-        "Lintel over the door",
-        "Dome",
-        "Side chamber"
-      ]
-    },
-    "unesco": true,
-    "minor": true,
-    "photo": {
-      "author": "Zde",
-      "license": "CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Treasury_of_Atreus,_20M0600.jpg"
-    }
-  },
-  {
     "id": "tiryns",
+    "parent": null,
+    "kind": "citadel",
     "period": "mycenaean",
     "latitude": 37.5995,
     "longitude": 22.7997,
@@ -201,6 +157,7 @@
     },
     "unesco": true,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Zde",
       "license": "CC BY-SA 4.0",
@@ -209,6 +166,8 @@
   },
   {
     "id": "midea",
+    "parent": null,
+    "kind": "citadel",
     "period": "mycenaean",
     "latitude": 37.6497,
     "longitude": 22.8414,
@@ -251,6 +210,7 @@
     },
     "unesco": false,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Elisa Triolo",
       "license": "CC BY-SA 2.0",
@@ -259,6 +219,8 @@
   },
   {
     "id": "dendra",
+    "parent": "midea",
+    "kind": "chamberTombs",
     "period": "mycenaean",
     "latitude": 37.6558,
     "longitude": 22.8286,
@@ -299,6 +261,7 @@
     },
     "unesco": false,
     "minor": true,
+    "image": null,
     "photo": {
       "author": "Schuppi",
       "license": "CC BY-SA 3.0",
@@ -307,6 +270,8 @@
   },
   {
     "id": "tiryns-dam",
+    "parent": "tiryns",
+    "kind": "dam",
     "period": "mycenaean",
     "latitude": 37.6083,
     "longitude": 22.8438,
@@ -345,6 +310,7 @@
     },
     "unesco": false,
     "minor": true,
+    "image": null,
     "photo": {
       "author": "Mark Landon",
       "license": "CC BY-SA 4.0",
@@ -353,13 +319,15 @@
   },
   {
     "id": "arkadiko-bridge",
+    "parent": null,
+    "kind": "bridge",
     "period": "mycenaean",
     "latitude": 37.5936,
-    "longitude": 22.9375,
+    "longitude": 22.9376,
     "greekName": "Γέφυρα του Αρκαδικού",
     "name": {
-      "ru": "Мост Аркадико",
-      "en": "Arkadiko Bridge"
+      "ru": "Мост Казармы (Аркадико)",
+      "en": "Kazarma (Arkadiko) Bridge"
     },
     "dating": {
       "ru": "XIII в. до н. э.",
@@ -391,6 +359,7 @@
     },
     "unesco": false,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Zde",
       "license": "CC BY-SA 4.0",
@@ -399,6 +368,8 @@
   },
   {
     "id": "asine",
+    "parent": null,
+    "kind": "citadel",
     "period": "mycenaean",
     "latitude": 37.5266,
     "longitude": 22.874,
@@ -439,6 +410,7 @@
     },
     "unesco": false,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Kritheus",
       "license": "CC BY-SA 4.0",
@@ -447,6 +419,8 @@
   },
   {
     "id": "heraion",
+    "parent": null,
+    "kind": "sanctuary",
     "period": "classical",
     "latitude": 37.6919,
     "longitude": 22.7747,
@@ -491,6 +465,7 @@
     },
     "unesco": false,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Sarah Murray",
       "license": "CC BY-SA 2.0",
@@ -499,9 +474,11 @@
   },
   {
     "id": "larisa",
+    "parent": "argos",
+    "kind": "fortification",
     "period": "classical",
-    "latitude": 37.6386,
-    "longitude": 22.7143,
+    "latitude": 37.6383,
+    "longitude": 22.7153,
     "greekName": "Λάρισα",
     "name": {
       "ru": "Лариса",
@@ -541,6 +518,7 @@
     },
     "unesco": false,
     "minor": true,
+    "image": null,
     "photo": {
       "author": "George E. Koronaios",
       "license": "CC0",
@@ -549,9 +527,64 @@
   },
   {
     "id": "epidaurus",
+    "parent": null,
+    "kind": "sanctuary",
+    "period": "classical",
+    "latitude": 37.5986,
+    "longitude": 23.0744,
+    "greekName": "Ασκληπιείο Επιδαύρου",
+    "name": {
+      "ru": "Эпидавр, святилище Асклепия",
+      "en": "Epidaurus, Sanctuary of Asclepius"
+    },
+    "dating": {
+      "ru": "VI в. до н. э. — римское время",
+      "en": "6th century BC to Roman times"
+    },
+    "summary": {
+      "ru": "Главное святилище бога-врачевателя: театр, храм Асклепия, толос и стадион.",
+      "en": "The great sanctuary of the healing god: theatre, temple of Asclepius, tholos and stadium."
+    },
+    "description": {
+      "ru": [
+        "С IV в. до н. э. святилище Асклепия в Эпидавре было главным центром исцеления греческого мира. Больные спали в особом портике, абатоне, и ждали, что бог явится им во сне и укажет лечение.",
+        "Сохранились театр, остатки храма Асклепия, круглый толос, стадион, бани, гостиница и одеон. Святилище внесено в список ЮНЕСКО в 1988 году. Оно лежит примерно в 30 км к востоку от Нафплиона, за пределами равнины."
+      ],
+      "en": [
+        "From the 4th century BC the sanctuary of Asclepius at Epidaurus was the foremost healing centre of the Greek world. The sick slept in a special portico, the abaton, waiting for the god to appear in a dream and prescribe a cure.",
+        "The theatre, remains of the temple of Asclepius, the round tholos, the stadium, baths, a guest house and an odeon survive. The sanctuary has been a UNESCO site since 1988. It lies about 30 km east of Nafplio, beyond the plain."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Театр",
+        "Толос",
+        "Стадион",
+        "Музей"
+      ],
+      "en": [
+        "Theatre",
+        "Tholos",
+        "Stadium",
+        "Museum"
+      ]
+    },
+    "unesco": true,
+    "minor": false,
+    "image": null,
+    "photo": {
+      "author": "Olecorre",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Theatre_of_Epidaurus_OLC.jpg"
+    }
+  },
+  {
+    "id": "epidaurus-theatre",
+    "parent": "epidaurus",
+    "kind": "theatre",
     "period": "classical",
     "latitude": 37.5961,
-    "longitude": 23.0793,
+    "longitude": 23.0792,
     "greekName": "Αρχαίο Θέατρο Επιδαύρου",
     "name": {
       "ru": "Театр Эпидавра",
@@ -591,8 +624,9 @@
         "Museum"
       ]
     },
-    "unesco": true,
-    "minor": false,
+    "unesco": false,
+    "minor": true,
+    "image": "photo-epidaurus",
     "photo": {
       "author": "Olecorre",
       "license": "CC BY-SA 3.0",
@@ -601,6 +635,8 @@
   },
   {
     "id": "hellinikon-pyramid",
+    "parent": null,
+    "kind": "pyramid",
     "period": "classical",
     "latitude": 37.5873,
     "longitude": 22.6714,
@@ -639,6 +675,7 @@
     },
     "unesco": false,
     "minor": false,
+    "image": null,
     "photo": {
       "author": "Egerváry Gergely",
       "license": "CC BY 3.0",
@@ -646,14 +683,69 @@
     }
   },
   {
+    "id": "argos",
+    "parent": null,
+    "kind": "city",
+    "period": "classical",
+    "latitude": 37.6306,
+    "longitude": 22.721,
+    "greekName": "Άργος",
+    "name": {
+      "ru": "Аргос",
+      "en": "Argos"
+    },
+    "dating": {
+      "ru": "С раннего бронзового века до наших дней",
+      "en": "Early Bronze Age to the present"
+    },
+    "summary": {
+      "ru": "Один из старейших городов Европы: акрополи Лариса и Аспис, театр, агора и некрополь Дейра.",
+      "en": "One of Europe's oldest cities: the Larisa and Aspis acropolises, theatre, agora and the Deiras cemetery."
+    },
+    "description": {
+      "ru": [
+        "Аргос стоит у западного края равнины под двумя холмами, Ларисой и Асписом. В микенское время он уступал Микенам и Тиринфу, но после их упадка стал главным городом Арголиды, а в классическую эпоху — сильным полисом, соперником Спарты.",
+        "Древний город лежит под улицами современного. Главная открытая зона — театр, одеон и агора у подножия Ларисы."
+      ],
+      "en": [
+        "Argos lies at the west edge of the plain below two hills, Larisa and Aspis. In Mycenaean times it ranked below Mycenae and Tiryns, but after their decline it became the leading city of the Argolid, and in the Classical period a strong polis and rival of Sparta.",
+        "The ancient city lies beneath the modern streets. The main open area is the theatre, odeon and agora at the foot of Larisa."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Театр",
+        "Агора",
+        "Лариса",
+        "Музей"
+      ],
+      "en": [
+        "Theatre",
+        "Agora",
+        "Larisa",
+        "Museum"
+      ]
+    },
+    "unesco": false,
+    "minor": false,
+    "image": "photo-argos-theatre",
+    "photo": {
+      "author": "Ploync",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_Argos_-_Theatre_2.jpg"
+    }
+  },
+  {
     "id": "argos-theatre",
+    "parent": "argos",
+    "kind": "theatre",
     "period": "hellenistic",
-    "latitude": 37.6302,
-    "longitude": 22.7193,
+    "latitude": 37.6316,
+    "longitude": 22.7195,
     "greekName": "Αρχαίο Θέατρο Άργους",
     "name": {
-      "ru": "Театр и агора Аргоса",
-      "en": "Theatre and Agora of Argos"
+      "ru": "Театр Аргоса",
+      "en": "Theatre of Argos"
     },
     "dating": {
       "ru": "Конец IV — начало III в. до н. э.",
@@ -690,11 +782,2028 @@
       ]
     },
     "unesco": false,
-    "minor": false,
+    "minor": true,
+    "image": null,
     "photo": {
       "author": "Ploync",
       "license": "CC BY 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ancient_Argos_-_Theatre_2.jpg"
     }
+  },
+  {
+    "id": "lion-gate",
+    "parent": "mycenae",
+    "kind": "gate",
+    "period": "mycenaean",
+    "latitude": 37.73081,
+    "longitude": 22.7564,
+    "greekName": "Πύλη των Λεόντων",
+    "name": {
+      "ru": "Львиные ворота",
+      "en": "Lion Gate"
+    },
+    "dating": {
+      "ru": "Около 1250 г. до н. э.",
+      "en": "About 1250 BC"
+    },
+    "summary": {
+      "ru": "Главный вход в цитадель с рельефом двух львов.",
+      "en": "The main entrance to the citadel, with its relief of two lions."
+    },
+    "description": {
+      "ru": [
+        "Над перемычкой стоит треугольная плита: два льва по сторонам колонны. Головы львов делали отдельно, и они не сохранились. Подход к воротам простреливался с бастиона справа, со стороны, не прикрытой щитом."
+      ],
+      "en": [
+        "Above the lintel stands a triangular slab with two lions flanking a column. The heads were made separately and are lost. The approach was covered by a bastion on the right, the side a shield did not protect."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "grave-circle-a",
+    "parent": "mycenae",
+    "kind": "graveCircle",
+    "period": "mycenaean",
+    "latitude": 37.73056,
+    "longitude": 22.75639,
+    "greekName": null,
+    "name": {
+      "ru": "Круг могил А",
+      "en": "Grave Circle A"
+    },
+    "dating": {
+      "ru": "XVI в. до н. э.",
+      "en": "16th century BC"
+    },
+    "summary": {
+      "ru": "Шесть шахтовых могил, где Шлиман нашёл золотые маски.",
+      "en": "Six shaft graves where Schliemann found the gold masks."
+    },
+    "description": {
+      "ru": [
+        "Царский некрополь XVI в. до н. э. В 1876 году Генрих Шлиман нашёл в шести шахтовых могилах золотые маски, оружие и украшения. Около 1250 г. до н. э. круг обнесли двойным кольцом каменных плит и включили в стены цитадели."
+      ],
+      "en": [
+        "A royal cemetery of the 16th century BC. In 1876 Heinrich Schliemann found gold masks, weapons and jewellery in its six shaft graves. Around 1250 BC the circle was enclosed by a double ring of stone slabs and taken inside the citadel walls."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "mycenae-palace",
+    "parent": "mycenae",
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 37.7305,
+    "longitude": 22.7577,
+    "greekName": null,
+    "name": {
+      "ru": "Дворец Микен",
+      "en": "Palace of Mycenae"
+    },
+    "dating": {
+      "ru": "XIV–XIII вв. до н. э.",
+      "en": "14th–13th centuries BC"
+    },
+    "summary": {
+      "ru": "Парадный двор и мегарон с очагом на вершине акрополя.",
+      "en": "The great court and hearth megaron on the summit."
+    },
+    "description": {
+      "ru": [
+        "На вершине сохранились парадный двор и мегарон — тронный зал с круглым очагом в центре. Выше, на месте дворца, в архаическое время построили храм Афины."
+      ],
+      "en": [
+        "On the summit are the great court and the megaron, the throne hall with a round hearth at its centre. Above it, on the palace site, a temple of Athena was built in Archaic times."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "mycenae-cult-centre",
+    "parent": "mycenae",
+    "kind": "sanctuary",
+    "period": "mycenaean",
+    "latitude": 37.7303,
+    "longitude": 22.7568,
+    "greekName": null,
+    "name": {
+      "ru": "Культовый центр",
+      "en": "Cult Centre"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Святилища на склоне цитадели, где нашли идолов и фреску «Дама из Микен».",
+      "en": "Shrines on the citadel slope where idols and the \"Lady of Mycenae\" fresco were found."
+    },
+    "description": {
+      "ru": [
+        "Комплекс святилищ на юго-западном склоне цитадели. Здесь нашли глиняных идолов, алтари и фреску «Дама из Микен» с изображением богини или жрицы."
+      ],
+      "en": [
+        "A group of shrines on the south-west slope of the citadel. Clay idols, altars and the \"Lady of Mycenae\" fresco of a goddess or priestess were found here."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "mycenae-north-gate",
+    "parent": "mycenae",
+    "kind": "gate",
+    "period": "mycenaean",
+    "latitude": 37.73135,
+    "longitude": 22.75778,
+    "greekName": null,
+    "name": {
+      "ru": "Северные ворота",
+      "en": "North Gate"
+    },
+    "dating": {
+      "ru": "Около 1250 г. до н. э.",
+      "en": "About 1250 BC"
+    },
+    "summary": {
+      "ru": "Малый второй вход в северной стене.",
+      "en": "The small second entrance in the north wall."
+    },
+    "description": {
+      "ru": [
+        "Второй вход в цитадель, построенный одновременно с Львиными воротами. Сохранились каменная перемычка и гнёзда для деревянного засова."
+      ],
+      "en": [
+        "The second entrance to the citadel, built at the same time as the Lion Gate. The stone lintel and the sockets for a wooden bar survive."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "perseia-cistern",
+    "parent": "mycenae",
+    "kind": "cistern",
+    "period": "mycenaean",
+    "latitude": 37.73093,
+    "longitude": 22.75902,
+    "greekName": null,
+    "name": {
+      "ru": "Подземная цистерна",
+      "en": "Underground cistern"
+    },
+    "dating": {
+      "ru": "Конец XIII в. до н. э.",
+      "en": "Late 13th century BC"
+    },
+    "summary": {
+      "ru": "Тайный ход под стеной к запасу воды.",
+      "en": "A hidden stair under the wall to the water supply."
+    },
+    "description": {
+      "ru": [
+        "В северо-восточном углу крепости ступени уходят под стену к подземной цистерне. Вода поступала туда по трубам из источника Персея: крепость могла выдержать осаду. Внутри темно, нужен фонарь."
+      ],
+      "en": [
+        "In the north-east corner of the citadel a stair runs under the wall to an underground cistern, fed by pipes from the Perseia spring so the citadel could withstand a siege. It is dark inside; bring a torch."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "mycenae-museum",
+    "parent": "mycenae",
+    "kind": "museum",
+    "period": "museums",
+    "latitude": 37.73182,
+    "longitude": 22.75635,
+    "greekName": null,
+    "name": {
+      "ru": "Музей Микен",
+      "en": "Mycenae Museum"
+    },
+    "dating": {
+      "ru": "Открыт в 2003 году",
+      "en": "Opened in 2003"
+    },
+    "summary": {
+      "ru": "Находки из цитадели и гробниц у входа на раскопки.",
+      "en": "Finds from the citadel and tombs, by the site entrance."
+    },
+    "description": {
+      "ru": [
+        "Музей у входа на раскопки: находки из цитадели и гробниц, фрески и идолы из Культового центра, копии сокровищ Круга могил А."
+      ],
+      "en": [
+        "The museum by the site entrance shows finds from the citadel and tombs, frescoes and idols from the Cult Centre, and replicas of the Grave Circle A treasures."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "grave-circle-b",
+    "parent": "mycenae",
+    "kind": "graveCircle",
+    "period": "mycenaean",
+    "latitude": 37.73083,
+    "longitude": 22.755,
+    "greekName": null,
+    "name": {
+      "ru": "Круг могил Б",
+      "en": "Grave Circle B"
+    },
+    "dating": {
+      "ru": "Около 1650–1550 гг. до н. э.",
+      "en": "About 1650–1550 BC"
+    },
+    "summary": {
+      "ru": "Некрополь за стенами, старше Круга могил А.",
+      "en": "A cemetery outside the walls, older than Grave Circle A."
+    },
+    "description": {
+      "ru": [
+        "Некрополь за стенами, старше Круга могил А. Среди его могил 14 шахтовых; в них нашли маску из электрума и аметистовую печать с портретом бородатого мужчины. Раскопан в 1952–1954 годах."
+      ],
+      "en": [
+        "A cemetery outside the walls, older than Grave Circle A. Fourteen of its graves are shaft graves; they held an electrum mask and an amethyst seal with a bearded man's head. Excavated in 1952–1954."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "treasury-of-atreus",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.7268,
+    "longitude": 22.7539,
+    "greekName": "Θησαυρός του Ατρέα",
+    "name": {
+      "ru": "Сокровищница Атрея",
+      "en": "Treasury of Atreus"
+    },
+    "dating": {
+      "ru": "Около 1250 г. до н. э.",
+      "en": "About 1250 BC"
+    },
+    "summary": {
+      "ru": "Крупнейшая толосная гробница Микен; больше тысячи лет её купол был самым большим в мире.",
+      "en": "The largest tholos tomb at Mycenae; for over a thousand years its dome was the largest in the world."
+    },
+    "description": {
+      "ru": [
+        "Самая большая и совершенная из девяти толосных гробниц Микен. К входу ведёт дромос — коридор длиной около 36 м, врезанный в склон и облицованный тёсаным камнем.",
+        "Купол сложен из колец камня, каждое чуть выступает внутрь: это ложный свод. Высота около 13 м, диаметр почти 15 м; больше тысячи лет это был крупнейший купол в мире. Над дверью лежит перемычка весом около 120 тонн.",
+        "Название условное, его закрепил Павсаний во II в. н. э. Кто здесь был похоронен, неизвестно: гробницу разграбили ещё в древности."
+      ],
+      "en": [
+        "The largest and finest of the nine tholos tombs at Mycenae. A dromos, a corridor about 36 m long cut into the hillside and lined with dressed stone, leads to the door.",
+        "The dome is built of rings of stone, each projecting slightly inward: a corbelled vault. It is about 13 m high and almost 15 m across, and for over a thousand years it was the largest dome in the world. The lintel above the door weighs about 120 tonnes.",
+        "The name is traditional, fixed by Pausanias in the 2nd century AD. Nobody knows who was buried here: the tomb was robbed in antiquity."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Дромос",
+        "Перемычка над входом",
+        "Купол",
+        "Боковая камера"
+      ],
+      "en": [
+        "Dromos",
+        "Lintel over the door",
+        "Dome",
+        "Side chamber"
+      ]
+    },
+    "unesco": true,
+    "minor": true,
+    "image": null,
+    "photo": {
+      "author": "Zde",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Treasury_of_Atreus,_20M0600.jpg"
+    }
+  },
+  {
+    "id": "tomb-of-clytemnestra",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.73072,
+    "longitude": 22.75503,
+    "greekName": null,
+    "name": {
+      "ru": "Гробница Клитемнестры",
+      "en": "Tomb of Clytemnestra"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Один из двух самых поздних и богатых толосов Микен.",
+      "en": "One of the two latest and finest tholos tombs at Mycenae."
+    },
+    "description": {
+      "ru": [
+        "Вход обрамляли резные полуколонны, над перемычкой был треугольник разгрузки с рельефом. Дромос длиной около 37 м. Название условное: связь с Клитемнестрой — поздняя легенда."
+      ],
+      "en": [
+        "Carved half-columns framed the door, and a relieving triangle above the lintel held a relief. The dromos is about 37 m long. The name is traditional; the link with Clytemnestra is a later legend."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tomb-of-aegisthus",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.73075,
+    "longitude": 22.75564,
+    "greekName": null,
+    "name": {
+      "ru": "Гробница Эгисфа",
+      "en": "Tomb of Aegisthus"
+    },
+    "dating": {
+      "ru": "Около 1500 г. до н. э.",
+      "en": "About 1500 BC"
+    },
+    "summary": {
+      "ru": "Ранний толос с одним из первых треугольников разгрузки.",
+      "en": "An early tholos with one of the first relieving triangles."
+    },
+    "description": {
+      "ru": [
+        "Один из древнейших толосов Микен. При перестройке над перемычкой сделали треугольник разгрузки — один из первых в Микенах. Купол обрушился."
+      ],
+      "en": [
+        "One of the oldest tholos tombs at Mycenae. When it was rebuilt, a relieving triangle was added over the lintel, one of the first at Mycenae. The dome has collapsed."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "lion-tomb",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.73156,
+    "longitude": 22.75556,
+    "greekName": null,
+    "name": {
+      "ru": "Львиная гробница",
+      "en": "Lion Tomb"
+    },
+    "dating": {
+      "ru": "XV в. до н. э.",
+      "en": "15th century BC"
+    },
+    "summary": {
+      "ru": "Толос у дороги к Львиным воротам.",
+      "en": "A tholos by the road to the Lion Gate."
+    },
+    "description": {
+      "ru": [
+        "Толос XV в. до н. э. Дромос облицован тёсаным камнем; купол обрушился. Название дано по соседству с Львиными воротами."
+      ],
+      "en": [
+        "A tholos of the 15th century BC with a dromos lined in dressed stone. The dome has collapsed. It is named for its neighbour, the Lion Gate."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tomb-of-the-genii",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.72915,
+    "longitude": 22.74991,
+    "greekName": null,
+    "name": {
+      "ru": "Гробница Гениев",
+      "en": "Tomb of the Genii"
+    },
+    "dating": {
+      "ru": "XIV–XIII вв. до н. э.",
+      "en": "14th–13th centuries BC"
+    },
+    "summary": {
+      "ru": "Небольшой поздний толос к западу от цитадели.",
+      "en": "A small late tholos west of the citadel."
+    },
+    "description": {
+      "ru": [
+        "Небольшой толос с дромосом из тёсаного камня. Назван по изображению демонов-«гениев» на найденной здесь гемме."
+      ],
+      "en": [
+        "A small tholos with a dressed-stone dromos, named after the daemons, or genii, carved on a gem found inside."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "kato-phournos",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.73133,
+    "longitude": 22.74961,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Като-Фурнос",
+      "en": "Kato Phournos Tomb"
+    },
+    "dating": {
+      "ru": "XV в. до н. э.",
+      "en": "15th century BC"
+    },
+    "summary": {
+      "ru": "«Нижняя печь» — толос в долине к западу от цитадели.",
+      "en": "The \"lower oven\", a tholos in the valley west of the citadel."
+    },
+    "description": {
+      "ru": [
+        "Название значит «нижняя печь»: так местные жители называли разрушенные купола гробниц. Дромос облицован тёсаным камнем."
+      ],
+      "en": [
+        "The name means \"lower oven\", the local word for the ruined domes. The dromos is lined with dressed stone."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "epano-phournos",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.72833,
+    "longitude": 22.75194,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Эпано-Фурнос",
+      "en": "Epano Phournos Tomb"
+    },
+    "dating": {
+      "ru": "Около 1500 г. до н. э.",
+      "en": "About 1500 BC"
+    },
+    "summary": {
+      "ru": "«Верхняя печь» — один из древнейших толосов Микен.",
+      "en": "The \"upper oven\", one of the oldest tholoi at Mycenae."
+    },
+    "description": {
+      "ru": [
+        "Сложен из необработанного камня, дромос вырезан в скале, вход перекрыт плитами конгломерата."
+      ],
+      "en": [
+        "Built of rough stone, with a dromos cut into the rock and a doorway roofed by conglomerate slabs."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "panagia-tholos",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.72767,
+    "longitude": 22.75236,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Панагия",
+      "en": "Panagia Tomb"
+    },
+    "dating": {
+      "ru": "XV в. до н. э.",
+      "en": "15th century BC"
+    },
+    "summary": {
+      "ru": "Небольшой толос на хребте Панагия.",
+      "en": "A small tholos on the Panagia ridge."
+    },
+    "description": {
+      "ru": [
+        "Небольшой толос на хребте Панагия к юго-западу от цитадели, с треугольником разгрузки над входом."
+      ],
+      "en": [
+        "A small tholos on the Panagia ridge south-west of the citadel, with a relieving triangle over the door."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "cyclopean-tomb",
+    "parent": "mycenae",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.72869,
+    "longitude": 22.74939,
+    "greekName": null,
+    "name": {
+      "ru": "Циклопическая гробница",
+      "en": "Cyclopean Tomb"
+    },
+    "dating": {
+      "ru": "Около 1500 г. до н. э.",
+      "en": "About 1500 BC"
+    },
+    "summary": {
+      "ru": "Один из древнейших толосов из необработанных глыб.",
+      "en": "One of the oldest tholoi, built of rough blocks."
+    },
+    "description": {
+      "ru": [
+        "Один из древнейших толосов Микен. Сложен из необработанных глыб, отсюда название; дромос не облицован."
+      ],
+      "en": [
+        "One of the oldest tholoi at Mycenae, built of unworked blocks, hence the name. The dromos is unlined."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "mycenae-houses",
+    "parent": "mycenae",
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.72968,
+    "longitude": 22.75476,
+    "greekName": null,
+    "name": {
+      "ru": "Дома за стенами",
+      "en": "Houses outside the walls"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Дома торговца маслом, сфинксов и щитов у Круга могил Б.",
+      "en": "The Houses of the Oil Merchant, the Sphinxes and the Shields near Grave Circle B."
+    },
+    "description": {
+      "ru": [
+        "Группа домов XIII в. до н. э. к югу от Круга могил Б: Дом торговца маслом, Дом сфинксов, Дом щитов и Западный дом. В них нашли таблички линейного письма Б, кувшины для масла и резную слоновую кость."
+      ],
+      "en": [
+        "A group of 13th-century BC houses south of Grave Circle B: the Houses of the Oil Merchant, the Sphinxes and the Shields, and the West House. Linear B tablets, oil jars and carved ivory were found in them."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "agamemnoneion",
+    "parent": "mycenae",
+    "kind": "sanctuary",
+    "period": "classical",
+    "latitude": 37.72139,
+    "longitude": 22.75353,
+    "greekName": null,
+    "name": {
+      "ru": "Агамемнонейон",
+      "en": "Agamemnoneion"
+    },
+    "dating": {
+      "ru": "С VIII в. до н. э.",
+      "en": "From the 8th century BC"
+    },
+    "summary": {
+      "ru": "Святилище героя Агамемнона у древней дороги.",
+      "en": "A hero shrine of Agamemnon by the ancient road."
+    },
+    "description": {
+      "ru": [
+        "Святилище героя у древней дороги к югу от Микен. По надписям на посвящениях здесь почитали Агамемнона."
+      ],
+      "en": [
+        "A hero shrine by the ancient road south of Mycenae. Inscribed offerings show that Agamemnon was worshipped here."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "chavos-bridge",
+    "parent": "mycenae",
+    "kind": "bridge",
+    "period": "mycenaean",
+    "latitude": 37.72119,
+    "longitude": 22.75306,
+    "greekName": null,
+    "name": {
+      "ru": "Микенский мост у Айос-Иоаннис",
+      "en": "Mycenaean bridge at Agios Ioannis"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Мост из глыб на микенской дороге на юг.",
+      "en": "A bridge of large blocks on the Mycenaean road south."
+    },
+    "description": {
+      "ru": [
+        "Мост из крупных необработанных глыб через овраг Хавос на дороге, ведшей из Микен на юг, к Аргосу и Тиринфу."
+      ],
+      "en": [
+        "A bridge of large rough blocks across the Chavos ravine, on the road from Mycenae south towards Argos and Tiryns."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-east-entrance",
+    "parent": "tiryns",
+    "kind": "gate",
+    "period": "mycenaean",
+    "latitude": 37.5988,
+    "longitude": 22.80045,
+    "greekName": null,
+    "name": {
+      "ru": "Пандус и восточный вход",
+      "en": "Ramp and east entrance"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Широкий пандус вдоль стены к главным воротам.",
+      "en": "A broad ramp along the wall to the main gate."
+    },
+    "description": {
+      "ru": [
+        "Широкий пандус вёл вдоль восточной стены к воротам, так что идущий к ним подставлял защитникам правый бок, не прикрытый щитом."
+      ],
+      "en": [
+        "A broad ramp ran along the east wall to the gate, so anyone approaching exposed the right side, unprotected by a shield, to the defenders."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-galleries",
+    "parent": "tiryns",
+    "kind": "gallery",
+    "period": "mycenaean",
+    "latitude": 37.5982,
+    "longitude": 22.8,
+    "greekName": null,
+    "name": {
+      "ru": "Галереи",
+      "en": "Galleries"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Коридоры с ложным сводом внутри стен.",
+      "en": "Corbel-vaulted corridors inside the walls."
+    },
+    "description": {
+      "ru": [
+        "Восточная и южная галереи — коридоры с ложным сводом внутри стен, с рядом камер. Камни в них отполированы: веками здесь укрывались пастухи с овцами."
+      ],
+      "en": [
+        "The east and south galleries are corbel-vaulted corridors inside the walls, lined with chambers. Their stones are polished: for centuries shepherds sheltered their flocks here."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-palace",
+    "parent": "tiryns",
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 37.5986,
+    "longitude": 22.7996,
+    "greekName": null,
+    "name": {
+      "ru": "Дворец Тиринфа",
+      "en": "Palace of Tiryns"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Пропилеи, дворы и большой мегарон на верхней цитадели.",
+      "en": "Propylaea, courts and the great megaron on the upper citadel."
+    },
+    "description": {
+      "ru": [
+        "Дворец XIII в. до н. э. на верхней цитадели: пропилеи, дворы и большой мегарон с очагом. Позже на месте мегарона построили храм."
+      ],
+      "en": [
+        "A 13th-century BC palace on the upper citadel: propylaea, courts and a great megaron with a hearth. A temple was later built over the megaron."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-lower-citadel",
+    "parent": "tiryns",
+    "kind": "fortification",
+    "period": "mycenaean",
+    "latitude": 37.60004,
+    "longitude": 22.79967,
+    "greekName": null,
+    "name": {
+      "ru": "Нижняя цитадель",
+      "en": "Lower citadel"
+    },
+    "dating": {
+      "ru": "Конец XIII в. до н. э.",
+      "en": "Late 13th century BC"
+    },
+    "summary": {
+      "ru": "Северная часть крепости, где жили и после 1200 г. до н. э.",
+      "en": "The northern part of the citadel, lived in even after 1200 BC."
+    },
+    "description": {
+      "ru": [
+        "Самая низкая, северная часть крепости, обнесённая стеной в конце XIII в. до н. э. Здесь жили и работали; после разрушения дворца около 1200 г. до н. э. жизнь здесь продолжалась."
+      ],
+      "en": [
+        "The lowest, northern part of the citadel, walled in the late 13th century BC. People lived and worked here, and life went on after the palace was destroyed around 1200 BC."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-west-bastion",
+    "parent": "tiryns",
+    "kind": "fortification",
+    "period": "mycenaean",
+    "latitude": 37.599,
+    "longitude": 22.79914,
+    "greekName": null,
+    "name": {
+      "ru": "Западный бастион",
+      "en": "West bastion"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Полукруглый бастион с потайной лестницей.",
+      "en": "A semicircular bastion with a hidden stair."
+    },
+    "description": {
+      "ru": [
+        "Полукруглый бастион на западной стороне. Внутри него лестница вела к малым воротам и наверх, к дворцу."
+      ],
+      "en": [
+        "A semicircular bastion on the west side. A stair inside it led to a small gate and up to the palace."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-syringes",
+    "parent": "tiryns",
+    "kind": "cistern",
+    "period": "mycenaean",
+    "latitude": 37.6004,
+    "longitude": 22.7997,
+    "greekName": null,
+    "name": {
+      "ru": "Подземные ходы",
+      "en": "Underground passages"
+    },
+    "dating": {
+      "ru": "Около 1200 г. до н. э.",
+      "en": "About 1200 BC"
+    },
+    "summary": {
+      "ru": "Два хода под стеной к источникам за крепостью.",
+      "en": "Two passages under the wall to springs outside."
+    },
+    "description": {
+      "ru": [
+        "Два подземных хода под стеной нижней цитадели вели к источникам за пределами крепости — запас воды на случай осады."
+      ],
+      "en": [
+        "Two passages under the wall of the lower citadel led to springs outside, a water supply in case of siege."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "tiryns-tholos",
+    "parent": "tiryns",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.59644,
+    "longitude": 22.81258,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Тиринфа",
+      "en": "Tiryns tholos tomb"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Толос и некрополь на холме Профитис-Илиас.",
+      "en": "A tholos and cemetery on the Profitis Ilias hill."
+    },
+    "description": {
+      "ru": [
+        "Толос на холме Профитис-Илиас в 1 км к востоку от цитадели, раскопан в 1913 году. Рядом некрополь камерных гробниц, где хоронили с XVI по XII в. до н. э."
+      ],
+      "en": [
+        "A tholos tomb on the Profitis Ilias hill 1 km east of the citadel, excavated in 1913. Nearby is a cemetery of chamber tombs used from the 16th to the 12th century BC."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "argos-agora",
+    "parent": "argos",
+    "kind": "agora",
+    "period": "classical",
+    "latitude": 37.63063,
+    "longitude": 22.72104,
+    "greekName": null,
+    "name": {
+      "ru": "Агора Аргоса",
+      "en": "Agora of Argos"
+    },
+    "dating": {
+      "ru": "V в. до н. э. — римское время",
+      "en": "5th century BC to Roman times"
+    },
+    "summary": {
+      "ru": "Политический и торговый центр древнего города.",
+      "en": "The political and commercial centre of the ancient city."
+    },
+    "description": {
+      "ru": [
+        "Центр древнего Аргоса. Раскопаны гипостильный зал V в. до н. э., портики и основания храмов. Раскопки ведёт Французская школа в Афинах."
+      ],
+      "en": [
+        "The centre of ancient Argos. A 5th-century BC hypostyle hall, stoas and temple foundations have been excavated by the French School at Athens."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "argos-odeion",
+    "parent": "argos",
+    "kind": "theatre",
+    "period": "hellenistic",
+    "latitude": 37.63065,
+    "longitude": 22.71901,
+    "greekName": null,
+    "name": {
+      "ru": "Одеон Аргоса",
+      "en": "Odeion of Argos"
+    },
+    "dating": {
+      "ru": "Римское время, на месте сооружения V в. до н. э.",
+      "en": "Roman, over a 5th-century BC structure"
+    },
+    "summary": {
+      "ru": "Римский крытый зал рядом с театром.",
+      "en": "A roofed Roman hall next to the theatre."
+    },
+    "description": {
+      "ru": [
+        "Небольшой крытый зал римского времени для музыки и собраний. Под ним — прямые ряды V в. до н. э., где, вероятно, собиралось народное собрание."
+      ],
+      "en": [
+        "A small roofed hall of Roman date for music and meetings. Beneath it are straight rows of the 5th century BC, probably where the assembly met."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "aphrodision",
+    "parent": "argos",
+    "kind": "sanctuary",
+    "period": "classical",
+    "latitude": 37.6303,
+    "longitude": 22.7188,
+    "greekName": null,
+    "name": {
+      "ru": "Святилище Афродиты",
+      "en": "Sanctuary of Aphrodite"
+    },
+    "dating": {
+      "ru": "Архаика — классика",
+      "en": "Archaic to Classical"
+    },
+    "summary": {
+      "ru": "Святилище на склоне Ларисы к югу от театра.",
+      "en": "A sanctuary on the Larisa slope south of the theatre."
+    },
+    "description": {
+      "ru": [
+        "Святилище Афродиты на склоне Ларисы, к югу от театра. Сохранились основания храма и алтаря."
+      ],
+      "en": [
+        "The sanctuary of Aphrodite on the Larisa slope, south of the theatre. The foundations of the temple and altar survive."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "aspis",
+    "parent": "argos",
+    "kind": "settlement",
+    "period": "middleBronze",
+    "latitude": 37.6433,
+    "longitude": 22.7231,
+    "greekName": "Ασπίδα",
+    "name": {
+      "ru": "Аспис",
+      "en": "Aspis"
+    },
+    "dating": {
+      "ru": "Средний бронзовый век",
+      "en": "Middle Bronze Age"
+    },
+    "summary": {
+      "ru": "Холм с укреплённым поселением среднего бронзового века.",
+      "en": "A hill with a fortified Middle Bronze Age settlement."
+    },
+    "description": {
+      "ru": [
+        "Низкий холм к северу от Ларисы. В среднем бронзовом веке здесь стояло укреплённое поселение с домами и могилами."
+      ],
+      "en": [
+        "A low hill north of Larisa. In the Middle Bronze Age it held a fortified settlement with houses and graves."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "deiras",
+    "parent": "argos",
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 37.6416,
+    "longitude": 22.7208,
+    "greekName": "Δειράς",
+    "name": {
+      "ru": "Некрополь Дейра",
+      "en": "Deiras cemetery"
+    },
+    "dating": {
+      "ru": "XIV–XII вв. до н. э.",
+      "en": "14th–12th centuries BC"
+    },
+    "summary": {
+      "ru": "Микенские камерные гробницы на седловине между холмами.",
+      "en": "Mycenaean chamber tombs on the saddle between the hills."
+    },
+    "description": {
+      "ru": [
+        "Седловина между Ларисой и Асписом. В её склонах вырублены микенские камерные гробницы — главный некрополь Аргоса того времени. Позже здесь стояло святилище Аполлона Дирадиота и Афины."
+      ],
+      "en": [
+        "The saddle between Larisa and Aspis. Mycenaean chamber tombs, the main cemetery of Argos at the time, are cut into its slopes. Later a sanctuary of Apollo Deiradiotes and Athena stood here."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "argos-museum",
+    "parent": "argos",
+    "kind": "museum",
+    "period": "museums",
+    "latitude": 37.63448,
+    "longitude": 22.72713,
+    "greekName": null,
+    "name": {
+      "ru": "Музей Аргоса",
+      "en": "Argos Museum"
+    },
+    "dating": {
+      "ru": "Археологический музей",
+      "en": "Archaeological museum"
+    },
+    "summary": {
+      "ru": "Находки из Аргоса и Лерны, кратер с Полифемом.",
+      "en": "Finds from Argos and Lerna, the Polyphemus krater."
+    },
+    "description": {
+      "ru": [
+        "Находки из Аргоса, Лерны и окрестностей, римские мозаики и фрагмент кратера VII в. до н. э. с ослеплением Полифема."
+      ],
+      "en": [
+        "Finds from Argos, Lerna and the area, Roman mosaics, and a fragment of a 7th-century BC krater showing the blinding of Polyphemus."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "prosymna-tombs",
+    "parent": "heraion",
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 37.69216,
+    "longitude": 22.76928,
+    "greekName": null,
+    "name": {
+      "ru": "Некрополь Просимны",
+      "en": "Prosymna cemetery"
+    },
+    "dating": {
+      "ru": "XVII–XII вв. до н. э.",
+      "en": "17th–12th centuries BC"
+    },
+    "summary": {
+      "ru": "Микенские камерные гробницы у Герайона.",
+      "en": "Mycenaean chamber tombs by the Heraion."
+    },
+    "description": {
+      "ru": [
+        "Микенский некрополь у святилища Геры. Около пятидесяти камерных гробниц раскопал Карл Блеген в 1920-х годах."
+      ],
+      "en": [
+        "A Mycenaean cemetery by the sanctuary of Hera. Carl Blegen excavated about fifty chamber tombs here in the 1920s."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "prosymna-tholos",
+    "parent": "heraion",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.696,
+    "longitude": 22.76992,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Просимны",
+      "en": "Prosymna tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Толос на склоне у Герайона.",
+      "en": "A tholos on the slope by the Heraion."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос на склоне у святилища Геры."
+      ],
+      "en": [
+        "A Mycenaean tholos tomb on the slope by the sanctuary of Hera."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "midea-east-gate",
+    "parent": "midea",
+    "kind": "gate",
+    "period": "mycenaean",
+    "latitude": 37.64947,
+    "longitude": 22.84302,
+    "greekName": null,
+    "name": {
+      "ru": "Восточные ворота",
+      "en": "East Gate"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Главный вход в акрополь.",
+      "en": "The main entrance to the acropolis."
+    },
+    "description": {
+      "ru": [
+        "Главные ворота Мидеи на восточной стороне акрополя, проход между мощными киклопическими стенами."
+      ],
+      "en": [
+        "Midea's main gate on the east side of the acropolis, a passage between massive Cyclopean walls."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "midea-west-gate",
+    "parent": "midea",
+    "kind": "gate",
+    "period": "mycenaean",
+    "latitude": 37.64955,
+    "longitude": 22.84052,
+    "greekName": null,
+    "name": {
+      "ru": "Западные ворота",
+      "en": "West Gate"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Малые ворота над равниной.",
+      "en": "The smaller gate above the plain."
+    },
+    "description": {
+      "ru": [
+        "Малые ворота с западной стороны акрополя; отсюда видна вся равнина до Аргоса."
+      ],
+      "en": [
+        "The smaller gate on the west side of the acropolis, with a view across the plain to Argos."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "midea-megaron",
+    "parent": "midea",
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 37.6496,
+    "longitude": 22.8423,
+    "greekName": null,
+    "name": {
+      "ru": "Мегарон Мидеи",
+      "en": "Midea megaron"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Главный зал на нижней террасе.",
+      "en": "The main hall on the lower terrace."
+    },
+    "description": {
+      "ru": [
+        "На нижней террасе раскопан мегарон — главный зал с очагом, разрушенный около 1200 г. до н. э."
+      ],
+      "en": [
+        "The megaron, a main hall with a hearth, was excavated on the lower terrace. It was destroyed around 1200 BC."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "house-of-the-tiles",
+    "parent": "lerna",
+    "kind": "settlement",
+    "period": "earlyBronze",
+    "latitude": 37.55117,
+    "longitude": 22.71832,
+    "greekName": null,
+    "name": {
+      "ru": "Дом черепиц",
+      "en": "House of the Tiles"
+    },
+    "dating": {
+      "ru": "Около 2500–2200 гг. до н. э.",
+      "en": "About 2500–2200 BC"
+    },
+    "summary": {
+      "ru": "Большой «коридорный дом» с черепичной крышей.",
+      "en": "A large \"corridor house\" with a tiled roof."
+    },
+    "description": {
+      "ru": [
+        "Здание середины III тыс. до н. э. размером около 25 × 12 м, с коридорами вокруг комнат и крышей из обожжённой черепицы. Около 2200 г. до н. э. оно сгорело; на его месте насыпали курган, и место больше не застраивали."
+      ],
+      "en": [
+        "A building of the mid-3rd millennium BC, about 25 × 12 m, with corridors around its rooms and a roof of fired tiles. It burned around 2200 BC; a mound was raised over it and the spot was never built on again."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "asklepios-temple",
+    "parent": "epidaurus",
+    "kind": "temple",
+    "period": "classical",
+    "latitude": 37.5986,
+    "longitude": 23.0744,
+    "greekName": null,
+    "name": {
+      "ru": "Храм Асклепия",
+      "en": "Temple of Asclepius"
+    },
+    "dating": {
+      "ru": "Около 380 г. до н. э.",
+      "en": "About 380 BC"
+    },
+    "summary": {
+      "ru": "Храм со статуей бога работы Фрасимеда.",
+      "en": "The temple that held Thrasymedes' statue of the god."
+    },
+    "description": {
+      "ru": [
+        "Храм около 380 г. до н. э. В нём стояла статуя Асклепия из золота и слоновой кости работы Фрасимеда Паросского."
+      ],
+      "en": [
+        "A temple of about 380 BC. It held a gold and ivory statue of Asclepius by Thrasymedes of Paros."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "epidaurus-tholos",
+    "parent": "epidaurus",
+    "kind": "tholos",
+    "period": "classical",
+    "latitude": 37.5983,
+    "longitude": 23.0738,
+    "greekName": null,
+    "name": {
+      "ru": "Толос (Фимела)",
+      "en": "Tholos (Thymele)"
+    },
+    "dating": {
+      "ru": "IV в. до н. э.",
+      "en": "4th century BC"
+    },
+    "summary": {
+      "ru": "Круглое здание с лабиринтом в основании.",
+      "en": "A round building with a maze in its foundations."
+    },
+    "description": {
+      "ru": [
+        "Круглое здание IV в. до н. э. с концентрическими стенами-лабиринтом в основании. Его назначение спорно. Резные детали хранятся в музее."
+      ],
+      "en": [
+        "A round building of the 4th century BC with concentric maze-like walls in its foundations. Its purpose is debated. Carved details are in the museum."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "epidaurus-stadium",
+    "parent": "epidaurus",
+    "kind": "stadium",
+    "period": "classical",
+    "latitude": 37.59739,
+    "longitude": 23.07313,
+    "greekName": null,
+    "name": {
+      "ru": "Стадион",
+      "en": "Stadium"
+    },
+    "dating": {
+      "ru": "V–IV вв. до н. э.",
+      "en": "5th–4th centuries BC"
+    },
+    "summary": {
+      "ru": "Стадион игр в честь Асклепия.",
+      "en": "The stadium of the games for Asclepius."
+    },
+    "description": {
+      "ru": [
+        "Стадион с каменными сиденьями и стартовыми плитами. Здесь проходили игры в честь Асклепия."
+      ],
+      "en": [
+        "A stadium with stone seats and starting sills, where games in honour of Asclepius were held."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "epidaurus-odeon",
+    "parent": "epidaurus",
+    "kind": "theatre",
+    "period": "hellenistic",
+    "latitude": 37.59765,
+    "longitude": 23.07543,
+    "greekName": null,
+    "name": {
+      "ru": "Римский одеон",
+      "en": "Roman odeon"
+    },
+    "dating": {
+      "ru": "Римское время",
+      "en": "Roman"
+    },
+    "summary": {
+      "ru": "Одеон во дворе гимнасия.",
+      "en": "An odeon in the gymnasium courtyard."
+    },
+    "description": {
+      "ru": [
+        "Небольшой одеон, построенный в римское время во дворе старого гимнасия."
+      ],
+      "en": [
+        "A small odeon built in Roman times inside the courtyard of the old gymnasium."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "epidaurus-museum",
+    "parent": "epidaurus",
+    "kind": "museum",
+    "period": "museums",
+    "latitude": 37.59667,
+    "longitude": 23.07801,
+    "greekName": null,
+    "name": {
+      "ru": "Музей Эпидавра",
+      "en": "Epidaurus Museum"
+    },
+    "dating": {
+      "ru": "Археологический музей",
+      "en": "Archaeological museum"
+    },
+    "summary": {
+      "ru": "Надписи об исцелениях и детали толоса.",
+      "en": "Healing inscriptions and details of the tholos."
+    },
+    "description": {
+      "ru": [
+        "Музей святилища: стелы с записями исцелений, архитектурные детали толоса и храма, медицинские инструменты."
+      ],
+      "en": [
+        "The sanctuary museum: stelae recording cures, architectural details from the tholos and temple, and medical instruments."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "apollo-maleatas",
+    "parent": "epidaurus",
+    "kind": "sanctuary",
+    "period": "mycenaean",
+    "latitude": 37.59937,
+    "longitude": 23.0857,
+    "greekName": null,
+    "name": {
+      "ru": "Святилище Аполлона Малеата",
+      "en": "Sanctuary of Apollo Maleatas"
+    },
+    "dating": {
+      "ru": "С микенского времени",
+      "en": "From Mycenaean times"
+    },
+    "summary": {
+      "ru": "Древнее святилище на склоне над Эпидавром.",
+      "en": "An older sanctuary on the slope above Epidaurus."
+    },
+    "description": {
+      "ru": [
+        "Святилище на склоне горы Кинортион над Эпидавром. Культ здесь древнее культа Асклепия и восходит к микенскому времени."
+      ],
+      "en": [
+        "A sanctuary on the slope of Mount Kynortion above Epidaurus. Worship here is older than that of Asclepius and goes back to Mycenaean times."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "kazarma-tholos",
+    "parent": "arkadiko-bridge",
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.59372,
+    "longitude": 22.94267,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Казармы",
+      "en": "Kazarma tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Толос у подножия холма Казарма.",
+      "en": "A tholos at the foot of the Kazarma hill."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос у подножия холма Казарма, рядом с древней дорогой в Эпидавр."
+      ],
+      "en": [
+        "A Mycenaean tholos at the foot of the Kazarma hill, next to the ancient road to Epidaurus."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "kazarma-acropolis",
+    "parent": "arkadiko-bridge",
+    "kind": "fortification",
+    "period": "hellenistic",
+    "latitude": 37.59694,
+    "longitude": 22.94194,
+    "greekName": null,
+    "name": {
+      "ru": "Акрополь Казармы",
+      "en": "Kazarma acropolis"
+    },
+    "dating": {
+      "ru": "Эллинизм",
+      "en": "Hellenistic"
+    },
+    "summary": {
+      "ru": "Холм с полигональными стенами, вероятно древняя Лесса.",
+      "en": "A hill with polygonal walls, probably ancient Lessa."
+    },
+    "description": {
+      "ru": [
+        "Холм над дорогой с эллинистическими стенами из полигональной кладки. Обычно его отождествляют с древней Лессой."
+      ],
+      "en": [
+        "A hill above the road with Hellenistic walls of polygonal masonry, usually identified as ancient Lessa."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "arkadiko-east-bridge",
+    "parent": "arkadiko-bridge",
+    "kind": "bridge",
+    "period": "mycenaean",
+    "latitude": 37.5987,
+    "longitude": 22.9567,
+    "greekName": null,
+    "name": {
+      "ru": "Мост у Аркадико",
+      "en": "Bridge near Arkadiko"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Ещё один микенский мост той же дороги.",
+      "en": "Another Mycenaean bridge on the same road."
+    },
+    "description": {
+      "ru": [
+        "Микенский мост восточнее, у деревни Аркадико, на той же дороге из Тиринфа в Эпидавр."
+      ],
+      "en": [
+        "A Mycenaean bridge further east, by the village of Arkadiko, on the same road from Tiryns to Epidaurus."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "asprochoma-bridge",
+    "parent": "arkadiko-bridge",
+    "kind": "bridge",
+    "period": "mycenaean",
+    "latitude": 37.5909,
+    "longitude": 22.9267,
+    "greekName": null,
+    "name": {
+      "ru": "Мост Аспрохома",
+      "en": "Asprochoma bridge"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Микенский мост западнее Казармы.",
+      "en": "A Mycenaean bridge west of Kazarma."
+    },
+    "description": {
+      "ru": [
+        "Микенский мост на той же дороге, западнее Казармы."
+      ],
+      "en": [
+        "A Mycenaean bridge on the same road, west of Kazarma."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "nafplio-museum",
+    "parent": null,
+    "kind": "museum",
+    "period": "museums",
+    "latitude": 37.56611,
+    "longitude": 22.79611,
+    "greekName": "Αρχαιολογικό Μουσείο Ναυπλίου",
+    "name": {
+      "ru": "Музей Нафплиона",
+      "en": "Nafplio Museum"
+    },
+    "dating": {
+      "ru": "В венецианском здании 1713 года",
+      "en": "In a Venetian building of 1713"
+    },
+    "summary": {
+      "ru": "Панцирь из Дендры и находки из Тиринфа, Мидеи и Асины.",
+      "en": "The Dendra panoply and finds from Tiryns, Midea and Asine."
+    },
+    "description": {
+      "ru": [
+        "Археологический музей в венецианском здании 1713 года на площади Синтагма. Здесь выставлены панцирь из Дендры, находки из Тиринфа, Мидеи и Асины, микенские фрески и идолы."
+      ],
+      "en": [
+        "The archaeological museum in a Venetian building of 1713 on Syntagma Square. It shows the Dendra panoply, finds from Tiryns, Midea and Asine, Mycenaean frescoes and idols."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "kokla",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.61389,
+    "longitude": 22.69109,
+    "greekName": null,
+    "name": {
+      "ru": "Толос в Кокле",
+      "en": "Kokla tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский толос и могильник к югу от Аргоса.",
+      "en": "A Mycenaean tholos and cemetery south of Argos."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос и могильник у деревни Кокла, к югу от Аргоса."
+      ],
+      "en": [
+        "A Mycenaean tholos tomb and cemetery by the village of Kokla, south of Argos."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "berbati",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.71664,
+    "longitude": 22.80161,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Бербати",
+      "en": "Berbati tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Толос в долине к востоку от Микен.",
+      "en": "A tholos in the valley east of Mycenae."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос в долине Бербати к востоку от Микен. Долину много лет исследовали шведские археологи."
+      ],
+      "en": [
+        "A Mycenaean tholos in the Berbati valley east of Mycenae. Swedish archaeologists have studied the valley for many years."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "zygouries",
+    "parent": null,
+    "kind": "settlement",
+    "period": "earlyBronze",
+    "latitude": 37.79772,
+    "longitude": 22.78814,
+    "greekName": null,
+    "name": {
+      "ru": "Зигуриес",
+      "en": "Zygouries"
+    },
+    "dating": {
+      "ru": "Ранний бронзовый век",
+      "en": "Early Bronze Age"
+    },
+    "summary": {
+      "ru": "Поселение раннего бронзового века, раскопанное Бледженом.",
+      "en": "An Early Bronze Age settlement excavated by Blegen."
+    },
+    "description": {
+      "ru": [
+        "Поселение раннего бронзового века в долине Клеон, к северу от Микен. Его раскопал Карл Блеген в 1921–1922 годах."
+      ],
+      "en": [
+        "An Early Bronze Age settlement in the Kleonai valley north of Mycenae, excavated by Carl Blegen in 1921–1922."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
+  },
+  {
+    "id": "ligourio-pyramid",
+    "parent": null,
+    "kind": "pyramid",
+    "period": "classical",
+    "latitude": 37.6169,
+    "longitude": 23.0308,
+    "greekName": null,
+    "name": {
+      "ru": "Пирамида Лигурио",
+      "en": "Ligourio pyramid"
+    },
+    "dating": {
+      "ru": "Вероятно классическое время",
+      "en": "Probably Classical"
+    },
+    "summary": {
+      "ru": "Постройка с наклонными стенами, похожая на пирамиду Эллинико.",
+      "en": "A sloping-walled building like the Hellinikon pyramid."
+    },
+    "description": {
+      "ru": [
+        "Постройка с наклонными стенами у Лигурио, похожая на пирамиду Эллинико. Вероятно, это сторожевой пост классического времени."
+      ],
+      "en": [
+        "A building with sloping walls near Ligourio, similar to the Hellinikon pyramid. It was probably a Classical guard post."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "image": null,
+    "photo": null
   }
 ]
