@@ -36,12 +36,14 @@ struct GuideMap: View {
     @Binding var position: MapCameraPosition
     @Binding var selection: Site.ID?
     @State private var longitudeSpan = MKCoordinateRegion.argolid.span.longitudeDelta
+    @State private var location = LocationAccess()
 
     /// Below this width in degrees, every feature is shown, not just the main sites.
     private let featureZoom = 0.12
 
     var body: some View {
         Map(position: $position, selection: $selection) {
+            UserAnnotation()
             ForEach(visibleSites) { site in
                 Marker(site.name.resolved, systemImage: site.kind.symbol, coordinate: site.coordinate)
                     .tint(site.parent == nil ? Color.black : Color.gray)
@@ -50,9 +52,30 @@ struct GuideMap: View {
         }
         .monochromeMap()
         .mapControls {
+            if location.isAuthorized {
+                MapUserLocationButton()
+            }
             MapCompass()
             MapScaleView()
             MapPitchToggle()
+        }
+        .overlay(alignment: .topTrailing) {
+            // The system button cannot ask for permission, so it stands in until access is granted.
+            if !location.isAuthorized {
+                Button(action: location.request) {
+                    Image(systemName: "location")
+                        .font(.title3)
+                        .frame(width: 32, height: 32)
+                }
+                .buttonStyle(.glass)
+                .buttonBorderShape(.circle)
+                .accessibilityLabel(Text("Show my location"))
+                .padding(.trailing, 10)
+            }
+        }
+        .onChange(of: location.isAuthorized) { _, isAuthorized in
+            guard isAuthorized else { return }
+            withAnimation(Theme.spring) { position = .userLocation(fallback: position) }
         }
         .onMapCameraChange { context in
             longitudeSpan = context.region.span.longitudeDelta

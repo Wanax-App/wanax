@@ -353,6 +353,16 @@
         }
       }
     },
+    "Show my location": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показать моё местоположение"
+          }
+        }
+      }
+    },
     "Stadium": {
       "localizations": {
         "ru": {

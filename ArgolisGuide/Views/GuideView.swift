@@ -1,9 +1,9 @@
 import MapKit
 import SwiftUI
 
-/// Direction "Maps": the Apple Maps pattern. A full-screen map under a persistent sheet
-/// that holds search, the site list and site pages. SF Pro throughout.
-struct MapsDirection: View {
+/// The Apple Maps pattern: a full-screen map under a persistent sheet that holds search,
+/// the site list and site pages.
+struct GuideView: View {
     @Environment(SiteStore.self) private var store
     @State private var position: MapCameraPosition = .region(.argolid)
     @State private var selection: Site.ID?
@@ -20,6 +20,7 @@ struct MapsDirection: View {
                     SiteBrowser()
                         .navigationDestination(for: Site.self) { SiteDetailView(site: $0) }
                 }
+                .tint(.primary)
                 .presentationDetents([Self.collapsed, Self.middle, .large], selection: $detent)
                 .presentationBackgroundInteraction(.enabled(upThrough: Self.middle))
                 .presentationContentInteraction(.scrolls)
@@ -27,7 +28,8 @@ struct MapsDirection: View {
             }
             .onChange(of: selection) { _, id in
                 guard let id, let site = store.site(id: id), path.last != site else { return }
-                path = [site]
+                // A feature opens under its site, so Back leads to the site page.
+                path = [store.parent(of: site), site].compactMap { $0 }
                 if detent == Self.collapsed { detent = Self.middle }
             }
             .onChange(of: path) { _, path in
@@ -130,7 +132,7 @@ extension Site {
     }
 }
 
-#Preview("Maps") {
-    MapsDirection()
+#Preview {
+    GuideView()
         .environment(SiteStore())
 }
