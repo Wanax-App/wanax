@@ -5,96 +5,122 @@ import SwiftUI
 struct SiteDetailView: View {
     @Environment(SiteStore.self) private var store
     let site: Site
-    /// Editorial layout: edge-to-edge photo instead of an inset card.
-    var fullBleedPhoto = false
+    /// Feature tapped on the plan; opens its page.
+    @State private var planTarget: Site?
+
+    private var features: [Site] { store.features(of: site) }
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
+            VStack(alignment: .leading, spacing: 32) {
                 photo
                 header
-                VStack(alignment: .leading, spacing: 14) {
+                VStack(alignment: .leading, spacing: 16) {
                     ForEach(site.description.resolved, id: \.self) { paragraph in
                         Text(paragraph)
-                            .font(.body)
-                            .lineSpacing(3)
+                            .font(.reading)
+                            .lineSpacing(5)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
-                .padding(.horizontal)
+                .padding(.horizontal, 20)
+                plan
                 featureList
                 highlights
                 directionsButton
             }
-            .padding(.bottom, 32)
+            .padding(.bottom, 48)
         }
-        .navigationTitle(site.name.resolved)
-        .navigationBarTitleDisplayMode(.inline)
+        .displayTitle(site.name.resolved)
+        .navigationDestination(item: $planTarget) { SiteDetailView(site: $0) }
     }
 
     @ViewBuilder private var photo: some View {
         if let credit = site.photo {
             VStack(alignment: .leading, spacing: 6) {
                 SitePhoto(site: site)
-                    .aspectRatio(fullBleedPhoto ? 4 / 3 : 3 / 2, contentMode: .fit)
-                    .clipShape(RoundedRectangle(cornerRadius: fullBleedPhoto ? 0 : 14, style: .continuous))
-                    .padding(.horizontal, fullBleedPhoto ? 0 : 16)
+                    .aspectRatio(4 / 3, contentMode: .fit)
                 PhotoCreditLine(credit: credit)
-                    .padding(.horizontal)
+                    .padding(.horizontal, 20)
             }
         }
     }
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Label {
-                Text(site.kind.title) + Text(" · ") + Text(site.period.title)
-            } icon: {
-                Image(systemName: site.kind.symbol)
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 10) {
+                SignBadge(kind: site.kind, size: 28, filled: false)
+                CaptionLabel(text: String(localized: site.kind.title) + " · " + String(localized: site.period.title))
             }
-            .font(.subheadline)
-            .foregroundStyle(.secondary)
-
             Text(site.name.resolved)
-                .font(.largeTitle.bold())
+                .font(.siteTitle)
                 .fixedSize(horizontal: false, vertical: true)
             if let greek = site.greekName {
+                // Old Standard lacks accented Greek, so Greek uses the system serif.
                 Text(greek)
-                    .font(.title3)
+                    .font(.system(.title3, design: .serif).italic())
                     .foregroundStyle(.secondary)
             }
+            Rectangle()
+                .frame(width: 36, height: 1)
+                .padding(.vertical, 4)
             Text(site.dating.resolved)
-                .font(.headline)
-                .padding(.top, 2)
+                .font(.detail)
             if let parent = store.parent(of: site) {
                 NavigationLink(value: parent) {
-                    Label(parent.name.resolved, systemImage: "arrow.turn.left.up")
-                        .font(.subheadline.weight(.medium))
+                    Text(parent.name.resolved)
+                        .font(.detail)
+                        .underline()
                 }
-                .padding(.top, 4)
             }
         }
-        .padding(.horizontal)
+        .padding(.horizontal, 20)
+    }
+
+    /// A small map of the site with its features numbered, like a plan in an excavation report.
+    @ViewBuilder private var plan: some View {
+        if !features.isEmpty {
+            VStack(alignment: .leading, spacing: 12) {
+                Text("Plan")
+                    .font(.sectionTitle)
+                    .padding(.horizontal, 20)
+                Map(initialPosition: .region(.fitting([site] + features)), interactionModes: [.pan, .zoom]) {
+                    Annotation(site.name.resolved, coordinate: site.coordinate) {
+                        SignBadge(kind: site.kind, size: 26)
+                    }
+                    .annotationTitles(.hidden)
+                    ForEach(Array(features.enumerated()), id: \.element.id) { index, feature in
+                        Annotation(feature.name.resolved, coordinate: feature.coordinate) {
+                            Button { planTarget = feature } label: {
+                                PlanNumber(number: index + 1)
+                            }
+                            .buttonStyle(.plain)
+                            .accessibilityLabel(Text(feature.name.resolved))
+                        }
+                        .annotationTitles(.hidden)
+                    }
+                }
+                .monochromeMap()
+                .frame(height: 340)
+            }
+        }
     }
 
     @ViewBuilder private var featureList: some View {
-        let features = store.features(of: site)
         if !features.isEmpty {
             VStack(alignment: .leading, spacing: 0) {
                 Text("On site")
-                    .font(.title3.bold())
-                    .padding(.horizontal)
+                    .font(.sectionTitle)
+                    .padding(.horizontal, 20)
                     .padding(.bottom, 8)
-                ForEach(features) { feature in
+                ForEach(Array(features.enumerated()), id: \.element.id) { index, feature in
                     NavigationLink(value: feature) {
-                        FeatureRow(site: feature)
-                            .padding(.horizontal)
-                            .padding(.vertical, 10)
+                        FeatureRow(number: index + 1, site: feature)
+                            .padding(.horizontal, 20)
+                            .padding(.vertical, 14)
                     }
                     .buttonStyle(.plain)
-                    if feature.id != features.last?.id {
-                        Divider().padding(.leading, 76)
-                    }
+                    Divider().padding(.leading, 66)
                 }
             }
         }
@@ -102,29 +128,35 @@ struct SiteDetailView: View {
 
     @ViewBuilder private var highlights: some View {
         let items = site.highlights.resolved
-        if store.features(of: site).isEmpty && !items.isEmpty {
-            VStack(alignment: .leading, spacing: 8) {
+        if features.isEmpty && !items.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
                 Text("What to see")
-                    .font(.title3.bold())
+                    .font(.sectionTitle)
                 ForEach(items, id: \.self) { item in
-                    Label(item, systemImage: "circle.fill")
-                        .labelStyle(BulletLabelStyle())
+                    HStack(alignment: .firstTextBaseline, spacing: 10) {
+                        Text("·")
+                        Text(item)
+                    }
+                    .font(.reading)
                 }
             }
-            .padding(.horizontal)
+            .padding(.horizontal, 20)
         }
     }
 
     private var directionsButton: some View {
         Button(action: openDirections) {
-            Label("Directions", systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+            Text(String(localized: "Directions").uppercased())
+                .font(.text(13, relativeTo: .footnote))
+                .tracking(2.4)
+                .foregroundStyle(Color(uiColor: .systemBackground))
                 .frame(maxWidth: .infinity)
+                .padding(.vertical, 18)
+                .background(Color.primary)
+                .contentShape(Rectangle())
         }
-        .buttonStyle(.borderedProminent)
-        .controlSize(.large)
-        .tint(.primary)
-        .foregroundStyle(Color(uiColor: .systemBackground))
-        .padding(.horizontal)
+        .buttonStyle(PressableStyle())
+        .padding(.horizontal, 20)
     }
 
     private func openDirections() {
@@ -134,38 +166,52 @@ struct SiteDetailView: View {
     }
 }
 
-/// Row for a feature in a site's list.
+/// Numbered disc on a site plan.
+struct PlanNumber: View {
+    let number: Int
+
+    var body: some View {
+        Text("\(number)")
+            .font(.display(12, semibold: true, relativeTo: .caption))
+            .foregroundStyle(.white)
+            .frame(width: 24, height: 24)
+            .background(Circle().fill(.black))
+            .overlay(Circle().strokeBorder(.white, lineWidth: 1.5))
+            .frame(width: 44, height: 44)
+            .contentShape(Rectangle())
+    }
+}
+
+/// Numbered row for a feature; the number matches the plan.
 struct FeatureRow: View {
+    let number: Int
     let site: Site
 
     var body: some View {
-        HStack(spacing: 14) {
-            SiteThumbnail(site: site, size: 48)
-            VStack(alignment: .leading, spacing: 2) {
+        HStack(alignment: .firstTextBaseline, spacing: 16) {
+            Text("\(number)")
+                .font(.display(20, relativeTo: .headline))
+                .frame(width: 30, alignment: .trailing)
+            VStack(alignment: .leading, spacing: 4) {
                 Text(site.name.resolved)
-                    .font(.headline)
+                    .font(.rowTitle)
                 Text(site.summary.resolved)
-                    .font(.subheadline)
+                    .font(.detail)
                     .foregroundStyle(.secondary)
-                    .lineLimit(2)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             Spacer(minLength: 0)
-            Image(systemName: "chevron.forward")
-                .font(.footnote.weight(.semibold))
-                .foregroundStyle(.tertiary)
         }
         .contentShape(Rectangle())
     }
 }
 
-private struct BulletLabelStyle: LabelStyle {
+/// Instant press feedback on touch-down, released with the shared spring (apple-design skill).
+struct PressableStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
-        HStack(alignment: .firstTextBaseline, spacing: 10) {
-            configuration.icon
-                .font(.system(size: 5))
-                .foregroundStyle(.secondary)
-                .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] + 4 }
-            configuration.title
-        }
+        configuration.label
+            .opacity(configuration.isPressed ? 0.75 : 1)
+            .scaleEffect(configuration.isPressed ? 0.98 : 1)
+            .animation(configuration.isPressed ? .easeOut(duration: 0.1) : Theme.spring, value: configuration.isPressed)
     }
 }

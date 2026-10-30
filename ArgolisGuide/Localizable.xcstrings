@@ -1,6 +1,7 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    " · ": {},
     "%lld features": {
       "localizations": {
         "en": {
@@ -24,12 +25,6 @@
         "ru": {
           "variations": {
             "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld объект"
-                }
-              },
               "few": {
                 "stringUnit": {
                   "state": "translated",
@@ -40,6 +35,12 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "%lld объектов"
+                }
+              },
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld объект"
                 }
               },
               "other": {
@@ -64,6 +65,7 @@
       }
     },
     "Archaeological guide to the Argive plain": {
+      "extractionState": "stale",
       "localizations": {
         "ru": {
           "stringUnit": {
@@ -99,6 +101,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Камерные гробницы"
+          }
+        }
+      }
+    },
+    "Chariot": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Колесница"
+          }
+        }
+      }
+    },
+    "Circle": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Круг"
           }
         }
       }
@@ -153,12 +175,62 @@
         }
       }
     },
+    "Dome": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Купол"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        }
+      }
+    },
+    "Door": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дверь"
+          }
+        }
+      }
+    },
+    "Each kind of site is marked with a sign of Linear B, the syllabic script of the Mycenaean palaces in the 14th–13th centuries BC. The sign is the first syllable of the Greek word for the place; where the tablets record the Mycenaean word itself, it is given. The helmet and the chariot are ideograms.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Каждый тип памятника обозначен знаком линейного письма Б — слогового письма микенских дворцов XIV–XIII вв. до н. э. Знак — первый слог греческого слова, которым называют это место; если в табличках записано само микенское слово, оно приведено. Шлем и колесница — идеограммы."
+          }
+        }
+      }
+    },
     "Early Bronze Age": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Ранний бронзовый век"
+          }
+        }
+      }
+    },
+    "Embankment": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Насыпь"
           }
         }
       }
@@ -193,6 +265,16 @@
         }
       }
     },
+    "Gathering": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Собрание"
+          }
+        }
+      }
+    },
     "Grave circle": {
       "localizations": {
         "ru": {
@@ -204,6 +286,7 @@
       }
     },
     "Guide": {
+      "extractionState": "stale",
       "localizations": {
         "ru": {
           "stringUnit": {
@@ -223,7 +306,38 @@
         }
       }
     },
+    "Helmet": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шлем"
+          }
+        }
+      }
+    },
+    "House": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дом"
+          }
+        }
+      }
+    },
+    "King": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Царь"
+          }
+        }
+      }
+    },
     "Map": {
+      "extractionState": "stale",
       "localizations": {
         "ru": {
           "stringUnit": {
@@ -313,12 +427,32 @@
         }
       }
     },
+    "Plan": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "План"
+          }
+        }
+      }
+    },
     "Pyramid": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Пирамида"
+          }
+        }
+      }
+    },
+    "Sacred place": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Святыня"
           }
         }
       }
@@ -363,6 +497,26 @@
         }
       }
     },
+    "Signs on the map": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Знаки на карте"
+          }
+        }
+      }
+    },
+    "Sites": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Памятники"
+          }
+        }
+      }
+    },
     "Stadium": {
       "localizations": {
         "ru": {
@@ -399,6 +553,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Толосная гробница"
+          }
+        }
+      }
+    },
+    "Tomb": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Гробница"
+          }
+        }
+      }
+    },
+    "Vault": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Свод"
+          }
+        }
+      }
+    },
+    "Water jar": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сосуд для воды"
           }
         }
       }

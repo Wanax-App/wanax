@@ -47,33 +47,44 @@ enum Period: String, Codable, CaseIterable, Identifiable {
     }
 }
 
-/// What a point on the map is; drives its symbol and label.
-enum SiteKind: String, Codable {
+/// A Linear B sign standing for a kind of site: the first syllable of the Greek word for it,
+/// or an ideogram where one fits. Mycenaean spellings are given where the tablets attest them.
+struct LinearBSign {
+    let glyph: String
+    /// Transcription of the sign: a syllable or an ideogram number.
+    let reading: String
+    /// The word the sign stands for, in Mycenaean and/or Greek.
+    let word: String
+    let meaning: LocalizedStringResource
+}
+
+/// What a point on the map is; drives its sign and label.
+enum SiteKind: String, Codable, CaseIterable {
     case citadel, city, palace, gate, graveCircle, tholos, chamberTombs, settlement
     case sanctuary, temple, theatre, stadium, agora, fortification, gallery, cistern
     case bridge, dam, pyramid, museum
 
-    var symbol: String {
+    var sign: LinearBSign {
         switch self {
-        case .citadel, .fortification: "shield"
-        case .city: "building.2"
-        case .palace: "crown"
-        case .gate: "door.left.hand.open"
-        case .graveCircle: "circle.circle"
-        case .tholos: "circle.bottomhalf.filled"
-        case .chamberTombs: "square.grid.2x2"
-        case .settlement: "house"
-        case .sanctuary: "flame"
-        case .temple: "building.columns"
-        case .theatre: "theatermasks"
-        case .stadium: "figure.run"
-        case .agora: "storefront"
-        case .gallery: "rectangle.split.3x1"
-        case .cistern: "drop.fill"
-        case .bridge: "road.lanes"
-        case .dam: "water.waves"
-        case .pyramid: "triangle"
-        case .museum: "books.vertical"
+        case .citadel, .fortification: LinearBSign(glyph: "\u{100C3}", reading: "*191", word: "ko-ru · κόρυς", meaning: "Helmet")
+        case .city: LinearBSign(glyph: "\u{10021}", reading: "po", word: "πόλις", meaning: "City")
+        case .palace: LinearBSign(glyph: "\u{10037}", reading: "wa", word: "wa-na-ka · ϝάναξ", meaning: "King")
+        case .gate: LinearBSign(glyph: "\u{10036}", reading: "tu", word: "θύρα", meaning: "Door")
+        case .graveCircle: LinearBSign(glyph: "\u{10013}", reading: "ku", word: "κύκλος", meaning: "Circle")
+        case .tholos: LinearBSign(glyph: "\u{10035}", reading: "to", word: "θόλος", meaning: "Dome")
+        case .chamberTombs: LinearBSign(glyph: "\u{10032}", reading: "ta", word: "τάφος", meaning: "Tomb")
+        case .settlement: LinearBSign(glyph: "\u{1003A}", reading: "wo", word: "wo-ko · ϝοῖκος", meaning: "House")
+        case .sanctuary: LinearBSign(glyph: "\u{10002}", reading: "i", word: "i-je-ro · ἱερόν", meaning: "Sacred place")
+        case .temple: LinearBSign(glyph: "\u{10019}", reading: "na", word: "ναός", meaning: "Temple")
+        case .theatre: LinearBSign(glyph: "\u{10033}", reading: "te", word: "θέατρον", meaning: "Theatre")
+        case .stadium: LinearBSign(glyph: "\u{100CC}", reading: "*240", word: "i-qi-ja", meaning: "Chariot")
+        case .agora: LinearBSign(glyph: "\u{10000}", reading: "a", word: "a-ko-ra · ἀγορά", meaning: "Gathering")
+        case .gallery: LinearBSign(glyph: "\u{1000F}", reading: "ka", word: "καμάρα", meaning: "Vault")
+        case .cistern: LinearBSign(glyph: "\u{10004}", reading: "u", word: "u-do-ro · ὑδρία", meaning: "Water jar")
+        case .bridge: LinearBSign(glyph: "\u{10010}", reading: "ke", word: "γέφυρα", meaning: "Bridge")
+        case .dam: LinearBSign(glyph: "\u{10012}", reading: "ko", word: "χῶμα", meaning: "Embankment")
+        case .pyramid: LinearBSign(glyph: "\u{10022}", reading: "pu", word: "πυραμίς", meaning: "Pyramid")
+        case .museum: LinearBSign(glyph: "\u{10018}", reading: "mu", word: "μουσεῖον", meaning: "Museum")
         }
     }
 

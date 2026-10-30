@@ -24,7 +24,7 @@ struct PhotoCreditLine: View {
     var body: some View {
         Link(destination: credit.source) {
             Text("Photo: \(credit.author) · \(credit.license), converted to black and white")
-                .font(.caption2)
+                .font(.text(11, relativeTo: .caption2))
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.leading)
         }
@@ -32,24 +32,25 @@ struct PhotoCreditLine: View {
     }
 }
 
-/// Small square photo or, without one, the kind symbol.
+/// Small square photo or, without one, the site's Linear B sign.
 struct SiteThumbnail: View {
     let site: Site
-    var size: CGFloat = 52
+    var size: CGFloat = 56
 
     var body: some View {
         Group {
             if site.photo != nil {
                 SitePhoto(site: site)
             } else {
-                Image(systemName: site.kind.symbol)
-                    .font(.title3)
-                    .foregroundStyle(.secondary)
+                Text(site.kind.sign.glyph)
+                    .font(.system(size: size * 0.42))
+                    .foregroundStyle(.primary)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .background(.quaternary)
+                    .background(Color.secondary.opacity(0.12))
+                    .accessibilityHidden(true)
             }
         }
         .frame(width: size, height: size)
-        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .clipped()
     }
 }

@@ -1,57 +1,85 @@
 import MapKit
 import SwiftUI
 
-/// The Apple Maps pattern: a full-screen map under a persistent sheet that holds search,
-/// the site list and site pages.
+/// Two tabs: the map, and the list of sites with their pages and plans.
 struct GuideView: View {
+    var body: some View {
+        TabView {
+            Tab("Map", systemImage: "map") {
+                MapTab()
+            }
+            Tab("Sites", systemImage: "list.bullet") {
+                SitesTab()
+            }
+        }
+        .font(.reading)
+        .tint(.primary)
+    }
+}
+
+/// Full-screen map; a tapped site opens in a sheet that leaves the map usable.
+private struct MapTab: View {
     @Environment(SiteStore.self) private var store
     @State private var position: MapCameraPosition = .region(.argolid)
     @State private var selection: Site.ID?
-    @State private var path: [Site] = []
-    @State private var detent: PresentationDetent = Self.middle
 
-    private static let collapsed = PresentationDetent.height(120)
-    private static let middle = PresentationDetent.fraction(0.42)
+    private static let half = PresentationDetent.fraction(0.45)
 
     var body: some View {
         GuideMap(position: $position, selection: $selection)
-            .sheet(isPresented: .constant(true)) {
-                NavigationStack(path: $path) {
-                    SiteBrowser()
+            .sheet(item: selectedSite) { site in
+                NavigationStack {
+                    SiteDetailView(site: site)
                         .navigationDestination(for: Site.self) { SiteDetailView(site: $0) }
                 }
                 .tint(.primary)
-                .presentationDetents([Self.collapsed, Self.middle, .large], selection: $detent)
-                .presentationBackgroundInteraction(.enabled(upThrough: Self.middle))
-                .presentationContentInteraction(.scrolls)
-                .interactiveDismissDisabled()
+                .presentationDetents([Self.half, .large])
+                .presentationBackgroundInteraction(.enabled(upThrough: Self.half))
             }
             .onChange(of: selection) { _, id in
-                guard let id, let site = store.site(id: id), path.last != site else { return }
-                // A feature opens under its site, so Back leads to the site page.
-                path = [store.parent(of: site), site].compactMap { $0 }
-                if detent == Self.collapsed { detent = Self.middle }
-            }
-            .onChange(of: path) { _, path in
-                guard let site = path.last else {
-                    selection = nil
-                    return
-                }
-                selection = site.id
+                guard let site = id.flatMap(store.site(id:)) else { return }
                 focus(on: site)
             }
+    }
+
+    private var selectedSite: Binding<Site?> {
+        Binding(get: { selection.flatMap(store.site(id:)) }, set: { selection = $0?.id })
     }
 
     /// Frames the site and its features in the part of the map the sheet leaves visible.
     private func focus(on site: Site) {
         var region = MKCoordinateRegion.fitting([site] + store.features(of: site))
-        region.center.latitude -= region.span.latitudeDelta * 0.35
-        region.span.latitudeDelta *= 1.6
+        region.center.latitude -= region.span.latitudeDelta * 0.4
+        region.span.latitudeDelta *= 1.8
         withAnimation(Theme.spring) { position = .region(region) }
     }
 }
 
-/// Sheet root: search plus main sites grouped by period.
+private struct SitesTab: View {
+    @State private var showsLegend = false
+
+    var body: some View {
+        NavigationStack {
+            SiteBrowser()
+                .navigationDestination(for: Site.self) { SiteDetailView(site: $0) }
+                .toolbar {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button { showsLegend = true } label: {
+                            Text(SiteKind.palace.sign.glyph)
+                                .font(.title3)
+                        }
+                        .accessibilityLabel(Text("Signs on the map"))
+                    }
+                }
+        }
+        .sheet(isPresented: $showsLegend) {
+            NavigationStack { SignLegendView() }
+                .tint(.primary)
+        }
+    }
+}
+
+/// Search plus main sites grouped by period.
 struct SiteBrowser: View {
     @Environment(SiteStore.self) private var store
     @State private var query = ""
@@ -62,10 +90,15 @@ struct SiteBrowser: View {
                 ForEach(Period.allCases) { period in
                     let sites = store.mainSites(in: period)
                     if !sites.isEmpty {
-                        Section(String(localized: period.title)) {
+                        Section {
                             ForEach(sites) { site in
                                 NavigationLink(value: site) { SiteListRow(site: site) }
                             }
+                        } header: {
+                            Text(period.title)
+                                .font(.sectionTitle)
+                                .foregroundStyle(.primary)
+                                .textCase(nil)
                         }
                     }
                 }
@@ -75,14 +108,14 @@ struct SiteBrowser: View {
                 }
             }
         }
+        .listStyle(.plain)
         .overlay {
             if !query.isEmpty && results.isEmpty {
                 ContentUnavailableView.search(text: query)
             }
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: Text("Search sites"))
-        .navigationTitle("Argolid")
-        .navigationBarTitleDisplayMode(.inline)
+        .displayTitle(String(localized: "Argolid"))
     }
 
     /// Every site and feature, in either language or Greek.
@@ -97,11 +130,11 @@ struct SiteListRow: View {
     let site: Site
 
     var body: some View {
-        HStack(spacing: 14) {
+        HStack(spacing: 16) {
             SiteThumbnail(site: site)
-            VStack(alignment: .leading, spacing: 2) {
+            VStack(alignment: .leading, spacing: 4) {
                 Text(site.name.resolved)
-                    .font(.headline)
+                    .font(.rowTitle)
                 Group {
                     if let parent = store.parent(of: site) {
                         Text(parent.name.resolved)
@@ -114,11 +147,12 @@ struct SiteListRow: View {
                         }
                     }
                 }
-                .font(.subheadline)
+                .font(.detail)
                 .foregroundStyle(.secondary)
                 .lineLimit(2)
             }
         }
+        .padding(.vertical, 6)
     }
 }
 

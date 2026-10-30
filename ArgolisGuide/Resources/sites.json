@@ -1931,24 +1931,36 @@
       "en": "Aspis"
     },
     "dating": {
-      "ru": "Средний бронзовый век",
-      "en": "Middle Bronze Age"
+      "ru": "Средний бронзовый век (около 2000–1600 гг. до н. э.); стены классического времени",
+      "en": "Middle Bronze Age (about 2000–1600 BC); Classical walls"
     },
     "summary": {
-      "ru": "Холм с укреплённым поселением среднего бронзового века.",
-      "en": "A hill with a fortified Middle Bronze Age settlement."
+      "ru": "«Щит» Аргоса: редкое укреплённое поселение среднего бронзового века с концентрическими стенами.",
+      "en": "The \"shield\" of Argos: a rare fortified Middle Bronze Age settlement with concentric walls."
     },
     "description": {
       "ru": [
-        "Низкий холм к северу от Ларисы. В среднем бронзовом веке здесь стояло укреплённое поселение с домами и могилами."
+        "Аспис — низкий округлый холм к северу от Ларисы; его название значит «щит», по форме вершины. В среднем бронзовом веке, за несколько столетий до расцвета Микен, здесь стояло одно из немногих укреплённых поселений того времени в Греции.",
+        "После пожара в начале этого периода поселение отстроили заново и обнесли стеной из крупных необработанных камней — предшественницей киклопической кладки. Две внутренние стены делили вершину на концентрические кольца: так, вероятно, отделялись более и менее важные части поселения. Между домами хоронили умерших.",
+        "Первым холм раскопал Вильгельм Фолльграф в 1902–1903 годах; сейчас здесь работает Французская школа в Афинах. В классическое время Аспис вошёл в городские укрепления Аргоса: их стены из гораздо более крупных блоков стоят частью на древних основаниях."
       ],
       "en": [
-        "A low hill north of Larisa. In the Middle Bronze Age it held a fortified settlement with houses and graves."
+        "Aspis is a low rounded hill north of Larisa; the name means shield, after the shape of its top. In the Middle Bronze Age, centuries before Mycenae flourished, it held one of the few fortified settlements of the time in Greece.",
+        "After a fire early in the period the settlement was rebuilt and enclosed by a wall of large rough stones, a forerunner of Cyclopean masonry. Two inner walls divided the summit into concentric rings, probably separating more and less important parts of the settlement. The dead were buried among the houses.",
+        "Wilhelm Vollgraff first excavated the hill in 1902–1903; the French School at Athens works here today. In Classical times Aspis became part of the city walls of Argos, built of much larger blocks and partly set on the ancient foundations."
       ]
     },
     "highlights": {
-      "ru": [],
-      "en": []
+      "ru": [
+        "Стены среднего бронзового века",
+        "Классические укрепления",
+        "Вид на Аргос и равнину"
+      ],
+      "en": [
+        "Middle Bronze Age walls",
+        "Classical fortifications",
+        "View over Argos and the plain"
+      ]
     },
     "unesco": false,
     "minor": true,
@@ -1972,20 +1984,34 @@
       "en": "14th–12th centuries BC"
     },
     "summary": {
-      "ru": "Микенские камерные гробницы на седловине между холмами.",
-      "en": "Mycenaean chamber tombs on the saddle between the hills."
+      "ru": "Один из крупнейших микенских некрополей Арголиды и святилище с оракулом Аполлона.",
+      "en": "One of the largest Mycenaean cemeteries in the Argolid, and a sanctuary with an oracle of Apollo."
     },
     "description": {
       "ru": [
-        "Седловина между Ларисой и Асписом. В её склонах вырублены микенские камерные гробницы — главный некрополь Аргоса того времени. Позже здесь стояло святилище Аполлона Дирадиота и Афины."
+        "Дейра — седловина между двумя акрополями Аргоса, Ларисой и Асписом. Название значит «гребень», «перевал». В микенское время здесь хоронили жителей Аргоса: в склонах вырублено около сорока камерных гробниц, рядом около тридцати ямных и ящичных могил. Это один из крупнейших некрополей Арголиды.",
+        "Первые девять гробниц в южной части раскопал Вильгельм Фолльграф в начале XX века, остальные — Жан Дежё из Французской школы в Афинах в 1950-х. В гробнице XXI на глине сохранились отпечатки погребальных тканей, редкое свидетельство о микенском текстиле.",
+        "Позже на гребне стояли два святилища, о которых пишет Павсаний: Аполлона Дирадиота, или Пифийского, и Афины Оксидеркес, «Зоркой»; храм Афины по преданию посвятил Диомед. Оракул Аполлона действовал так: раз в месяц прорицательница пила кровь ягнёнка, принесённого в жертву ночью, и говорила от имени бога. От святилища сохранились монументальная лестница, вырубленная в скале, и алтарь."
       ],
       "en": [
-        "The saddle between Larisa and Aspis. Mycenaean chamber tombs, the main cemetery of Argos at the time, are cut into its slopes. Later a sanctuary of Apollo Deiradiotes and Athena stood here."
+        "Deiras is the saddle between the two acropolises of Argos, Larisa and Aspis; the name means ridge or pass. In Mycenaean times the people of Argos were buried here: about forty chamber tombs are cut into the slopes, with some thirty pit and cist graves nearby, making it one of the largest cemeteries in the Argolid.",
+        "Wilhelm Vollgraff excavated the first nine tombs, in the southern part, in the early 1900s; Jean Deshayes of the French School at Athens excavated the rest in the 1950s. Tomb XXI preserved imprints of funeral cloth in the clay, rare evidence for Mycenaean textiles.",
+        "Later the ridge held two sanctuaries described by Pausanias: of Apollo Deiradiotes, or Pythaeus, and of Athena Oxyderkes, the Sharp-sighted, said to have been dedicated by Diomedes. Apollo's oracle worked like this: once a month a prophetess drank the blood of a lamb sacrificed at night and spoke for the god. A monumental stair cut into the rock and an altar survive."
       ]
     },
     "highlights": {
-      "ru": [],
-      "en": []
+      "ru": [
+        "Камерные гробницы",
+        "Скальная лестница святилища",
+        "Алтарь Аполлона",
+        "Вид на Ларису и Аспис"
+      ],
+      "en": [
+        "Chamber tombs",
+        "Rock-cut sanctuary stair",
+        "Altar of Apollo",
+        "View of Larisa and Aspis"
+      ]
     },
     "unesco": false,
     "minor": true,
@@ -2486,19 +2512,21 @@
       "en": "Kazarma tholos"
     },
     "dating": {
-      "ru": "Микенское время",
-      "en": "Mycenaean"
+      "ru": "Около 1500–1400 гг. до н. э.",
+      "en": "About 1500–1400 BC"
     },
     "summary": {
-      "ru": "Толос у подножия холма Казарма.",
-      "en": "A tholos at the foot of the Kazarma hill."
+      "ru": "Толос с нетронутыми погребениями, оружием и серебряной чашей.",
+      "en": "A tholos with intact burials, weapons and a silver cup."
     },
     "description": {
       "ru": [
-        "Микенский толос у подножия холма Казарма, рядом с древней дорогой в Эпидавр."
+        "Микенский толос у подножия холма Казарма, у древней дороги в Эпидавр. Его раскопала Эвангелия Протонотариу-Дейлаки в конце 1960-х годов.",
+        "В ямах под полом нашли нетронутые богатые погребения: оружие, украшения и серебряную чашу с золотым ободком около 1500–1450 гг. до н. э. Находки хранятся в Археологическом музее Нафплиона."
       ],
       "en": [
-        "A Mycenaean tholos at the foot of the Kazarma hill, next to the ancient road to Epidaurus."
+        "A Mycenaean tholos at the foot of the Kazarma hill, by the ancient road to Epidaurus. Evangelia Protonotariou-Deilaki excavated it in the late 1960s.",
+        "Pits beneath the floor held intact, richly furnished burials: weapons, jewellery and a silver cup with a gold rim from about 1500–1450 BC. The finds are in the Archaeological Museum of Nafplio."
       ]
     },
     "highlights": {
@@ -2671,19 +2699,21 @@
       "en": "Kokla tholos"
     },
     "dating": {
-      "ru": "Микенское время",
-      "en": "Mycenaean"
+      "ru": "XV–XIV вв. до н. э.",
+      "en": "15th–14th centuries BC"
     },
     "summary": {
-      "ru": "Микенский толос и могильник к югу от Аргоса.",
-      "en": "A Mycenaean tholos and cemetery south of Argos."
+      "ru": "Неразграбленный толос с золотыми и серебряными сосудами, раскопанный в 1981 году.",
+      "en": "An unplundered tholos with gold and silver vessels, excavated in 1981."
     },
     "description": {
       "ru": [
-        "Микенский толос и могильник у деревни Кокла, к югу от Аргоса."
+        "Толос на восточной окраине деревни Кокла к юго-западу от Аргоса. Его раскопали в 1981 году, и он оказался неразграбленным — редкость для толосов.",
+        "Золотые, серебряные и костяные вещи из гробницы — одна из крупнейших находок металлической посуды на материковой Греции после эпохи шахтовых могил. По устройству гробница сочетает черты толоса и камерной гробницы; у входа, возможно, сохранились одни из древнейших микенских фресок."
       ],
       "en": [
-        "A Mycenaean tholos tomb and cemetery by the village of Kokla, south of Argos."
+        "A tholos tomb at the east edge of the village of Kokla, south-west of Argos. It was excavated in 1981 and found unplundered, a rarity for tholoi.",
+        "Its gold, silver and ivory objects form one of the largest groups of metal vessels found on the Greek mainland after the Shaft Grave era. The tomb combines features of a tholos and a chamber tomb, and its entrance may preserve some of the earliest Mycenaean frescoes."
       ]
     },
     "highlights": {
@@ -2708,19 +2738,21 @@
       "en": "Berbati tholos"
     },
     "dating": {
-      "ru": "Микенское время",
-      "en": "Mycenaean"
+      "ru": "XV–XIV вв. до н. э.",
+      "en": "15th–14th centuries BC"
     },
     "summary": {
-      "ru": "Толос в долине к востоку от Микен.",
-      "en": "A tholos in the valley east of Mycenae."
+      "ru": "Толос в долине Бербати к востоку от Микен.",
+      "en": "A tholos in the Berbati valley east of Mycenae."
     },
     "description": {
       "ru": [
-        "Микенский толос в долине Бербати к востоку от Микен. Долину много лет исследовали шведские археологи."
+        "Микенский толос в долине Бербати, за холмами к востоку от Микен. Он построен в XV в. до н. э. и использовался до начала XIV века.",
+        "Долину много лет изучали шведские археологи: здесь были микенское поселение, гончарные мастерские и камерные гробницы. Кувшин с осьминогом из одной из них выставлен в музее Нафплиона."
       ],
       "en": [
-        "A Mycenaean tholos in the Berbati valley east of Mycenae. Swedish archaeologists have studied the valley for many years."
+        "A Mycenaean tholos in the Berbati valley, beyond the hills east of Mycenae. It was built in the 15th century BC and used into the early 14th.",
+        "Swedish archaeologists studied the valley for many years: it held a Mycenaean settlement, potters' workshops and chamber tombs. A jug with an octopus from one of them is shown in the Nafplio museum."
       ]
     },
     "highlights": {
