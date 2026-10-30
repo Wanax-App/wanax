@@ -1,17 +1,20 @@
 import SwiftUI
-import Playgrounds
 
 struct ContentView: View {
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+        TabView {
+            Tab("Map", systemImage: "map") {
+                SiteMapView()
+            }
+            Tab("Sites", systemImage: "list.bullet") {
+                SiteListView()
+            }
+        }
+        .tint(Theme.ink)
     }
 }
 
 #Preview {
     ContentView()
-}
-
-#Playground {
-    _ = 1 + 2
+        .environment(SiteStore())
 }

@@ -1,0 +1,630 @@
+[
+  {
+    "id": "lerna",
+    "period": "earlyBronze",
+    "latitude": 37.5515,
+    "longitude": 22.7179,
+    "greekName": "Λέρνα",
+    "name": {
+      "ru": "Лерна",
+      "en": "Lerna"
+    },
+    "dating": {
+      "ru": "Неолит — ранний бронзовый век, III тыс. до н. э.",
+      "en": "Neolithic to Early Bronze Age, 3rd millennium BC"
+    },
+    "summary": {
+      "ru": "Поселение раннего бронзового века с «Домом черепиц» у источников на берегу залива.",
+      "en": "An Early Bronze Age settlement with the House of the Tiles, by the springs on the gulf."
+    },
+    "description": {
+      "ru": [
+        "Одно из важнейших поселений раннего бронзового века в Греции. Оно стоит у карстовых источников на западном берегу Арголидского залива. Здесь жили с неолита, а в середине III тыс. до н. э. построили «Дом черепиц»: большое здание с коридорами вокруг комнат и крышей из обожжённой черепицы.",
+        "Около 2200 г. до н. э. дом сгорел, и на его месте насыпали курган. Раскопки Джона Каски в 1952–1958 годах сделали Лерну опорным памятником для датировки раннеэлладской эпохи.",
+        "В мифах болота Лерны — логово Гидры, которую победил Геракл. Раскопки укрыты защитной крышей."
+      ],
+      "en": [
+        "One of the key Early Bronze Age settlements in Greece, beside karst springs on the west shore of the Argolic Gulf. People lived here from the Neolithic, and in the mid-3rd millennium BC they built the House of the Tiles: a large building with corridors around its rooms and a roof of fired clay tiles.",
+        "Around 2200 BC the house burned down and a mound was raised over it. John Caskey's excavations of 1952–1958 made Lerna a reference site for dating the Early Helladic period.",
+        "In myth the marshes of Lerna were the lair of the Hydra slain by Heracles. The excavation is covered by a protective roof."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Дом черепиц",
+        "Укрепления раннего бронзового века",
+        "Источники Мили"
+      ],
+      "en": [
+        "House of the Tiles",
+        "Early Bronze Age fortifications",
+        "Springs of Myloi"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  },
+  {
+    "id": "mycenae",
+    "period": "mycenaean",
+    "latitude": 37.7308,
+    "longitude": 22.7561,
+    "greekName": "Μυκήνες",
+    "name": {
+      "ru": "Микены",
+      "en": "Mycenae"
+    },
+    "dating": {
+      "ru": "Расцвет XIV–XIII вв. до н. э.",
+      "en": "Peak in the 14th–13th centuries BC"
+    },
+    "summary": {
+      "ru": "Цитадель, давшая имя целой цивилизации, с Львиными воротами и Кругом могил А.",
+      "en": "The citadel that named a civilisation, with the Lion Gate and Grave Circle A."
+    },
+    "description": {
+      "ru": [
+        "Микены стоят на холме между горами Профитис Илиас и Сара, над северным краем Аргосской равнины. В XIV–XIII вв. до н. э. здесь был один из главных дворцовых центров Греции. По имени города всю культуру позднего бронзового века называют микенской.",
+        "Цитадель окружена киклопическими стенами: позднейшие греки считали, что такие глыбы могли поднять только великаны. Главный вход — Львиные ворота, около 1250 г. до н. э. Над ними два льва стоят по сторонам колонны; это один из древнейших монументальных рельефов Европы.",
+        "Сразу за воротами — Круг могил А с шахтовыми гробницами XVI в. до н. э. В 1876 году Генрих Шлиман нашёл здесь золотые погребальные маски; одну из них он назвал «маской Агамемнона». Подлинники хранятся в Национальном археологическом музее в Афинах."
+      ],
+      "en": [
+        "Mycenae sits on a hill between Mount Profitis Ilias and Mount Sara, above the northern edge of the Argive plain. In the 14th–13th centuries BC it was one of the main palace centres of Greece, and the whole Late Bronze Age culture is named Mycenaean after it.",
+        "The citadel is ringed by Cyclopean walls: later Greeks believed only giants could have lifted such blocks. The main entrance is the Lion Gate, about 1250 BC, where two lions flank a column. It is one of the oldest monumental reliefs in Europe.",
+        "Just inside the gate is Grave Circle A, with shaft graves of the 16th century BC. In 1876 Heinrich Schliemann found gold funeral masks here and called one of them the Mask of Agamemnon. The originals are in the National Archaeological Museum in Athens."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Львиные ворота",
+        "Круг могил А",
+        "Дворец на вершине",
+        "Подземная цистерна",
+        "Музей на месте"
+      ],
+      "en": [
+        "Lion Gate",
+        "Grave Circle A",
+        "Palace on the summit",
+        "Underground cistern",
+        "Site museum"
+      ]
+    },
+    "unesco": true,
+    "minor": false
+  },
+  {
+    "id": "treasury-of-atreus",
+    "period": "mycenaean",
+    "latitude": 37.7268,
+    "longitude": 22.7539,
+    "greekName": "Θησαυρός του Ατρέα",
+    "name": {
+      "ru": "Сокровищница Атрея",
+      "en": "Treasury of Atreus"
+    },
+    "dating": {
+      "ru": "Около 1250 г. до н. э.",
+      "en": "About 1250 BC"
+    },
+    "summary": {
+      "ru": "Крупнейшая толосная гробница Микен; больше тысячи лет её купол был самым большим в мире.",
+      "en": "The largest tholos tomb at Mycenae; for over a thousand years its dome was the largest in the world."
+    },
+    "description": {
+      "ru": [
+        "Самая большая и совершенная из девяти толосных гробниц Микен. К входу ведёт дромос — коридор длиной около 36 м, врезанный в склон и облицованный тёсаным камнем.",
+        "Купол сложен из колец камня, каждое чуть выступает внутрь: это ложный свод. Высота около 13 м, диаметр почти 15 м; больше тысячи лет это был крупнейший купол в мире. Над дверью лежит перемычка весом около 120 тонн.",
+        "Название условное, его закрепил Павсаний во II в. н. э. Кто здесь был похоронен, неизвестно: гробницу разграбили ещё в древности."
+      ],
+      "en": [
+        "The largest and finest of the nine tholos tombs at Mycenae. A dromos, a corridor about 36 m long cut into the hillside and lined with dressed stone, leads to the door.",
+        "The dome is built of rings of stone, each projecting slightly inward: a corbelled vault. It is about 13 m high and almost 15 m across, and for over a thousand years it was the largest dome in the world. The lintel above the door weighs about 120 tonnes.",
+        "The name is traditional, fixed by Pausanias in the 2nd century AD. Nobody knows who was buried here: the tomb was robbed in antiquity."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Дромос",
+        "Перемычка над входом",
+        "Купол",
+        "Боковая камера"
+      ],
+      "en": [
+        "Dromos",
+        "Lintel over the door",
+        "Dome",
+        "Side chamber"
+      ]
+    },
+    "unesco": true,
+    "minor": true
+  },
+  {
+    "id": "tiryns",
+    "period": "mycenaean",
+    "latitude": 37.5995,
+    "longitude": 22.7997,
+    "greekName": "Τίρυνθα",
+    "name": {
+      "ru": "Тиринф",
+      "en": "Tiryns"
+    },
+    "dating": {
+      "ru": "Дворец XIII в. до н. э.",
+      "en": "Palace of the 13th century BC"
+    },
+    "summary": {
+      "ru": "«Крепкостенный» Тиринф Гомера: киклопические стены и галереи с ложным сводом.",
+      "en": "Homer's \"walled Tiryns\": Cyclopean walls and corbel-vaulted galleries."
+    },
+    "description": {
+      "ru": [
+        "Тиринф стоит на низком скалистом холме у древнего берега залива, примерно в 15 км к югу от Микен. Гомер называл его «крепкостенным». Позднейшие греки верили, что стены для царя Прета сложили киклопы; с Тиринфом связан и Геракл.",
+        "Стены из огромных глыб местами достигают 7–8 м в толщину. Внутри них устроены галереи с ложным сводом: коридоры с камерами, которые, вероятно, служили складами.",
+        "На вершине читается план дворца XIII в. до н. э. с парадным двором и мегароном. Раскопки начали Генрих Шлиман и Вильгельм Дёрпфельд в 1884 году."
+      ],
+      "en": [
+        "Tiryns stands on a low rocky hill by the ancient shoreline of the gulf, about 15 km south of Mycenae. Homer called it \"walled Tiryns\". Later Greeks believed the Cyclopes built its walls for King Proetus, and Heracles is linked with the city too.",
+        "Walls of huge blocks reach 7–8 m thick in places. Inside them are corbel-vaulted galleries: corridors with chambers that probably served as storerooms.",
+        "On the summit you can trace the plan of a 13th-century BC palace with a forecourt and megaron. Heinrich Schliemann and Wilhelm Dörpfeld began excavating in 1884."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Пандус и главный вход",
+        "Галереи в стенах",
+        "Дворец и мегарон",
+        "Нижняя цитадель"
+      ],
+      "en": [
+        "Ramp and main entrance",
+        "Galleries in the walls",
+        "Palace and megaron",
+        "Lower citadel"
+      ]
+    },
+    "unesco": true,
+    "minor": false
+  },
+  {
+    "id": "midea",
+    "period": "mycenaean",
+    "latitude": 37.6497,
+    "longitude": 22.8414,
+    "greekName": "Μιδέα",
+    "name": {
+      "ru": "Мидея",
+      "en": "Midea"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э., разрушена около 1200 г. до н. э.",
+      "en": "13th century BC, destroyed about 1200 BC"
+    },
+    "summary": {
+      "ru": "Третья великая крепость Арголиды на крутом холме у восточного края равнины.",
+      "en": "The third great citadel of the Argolid, on a steep hill at the east edge of the plain."
+    },
+    "description": {
+      "ru": [
+        "Вместе с Микенами и Тиринфом Мидея — одна из трёх великих крепостей Арголиды. Она стоит на крутом холме около 270 м над морем; отсюда видны оба соседних центра и залив.",
+        "Киклопические стены охватывают вершину и террасы; сохранились Восточные и Западные ворота. Около 1200 г. до н. э. крепость сильно пострадала, вероятно, от землетрясения и пожара.",
+        "Акрополь раскапывают греческие и шведские археологи. В долине у подножия лежит некрополь Дендра."
+      ],
+      "en": [
+        "With Mycenae and Tiryns, Midea is one of the three great citadels of the Argolid. It stands on a steep hill about 270 m above sea level, with views of both neighbouring centres and the gulf.",
+        "Cyclopean walls enclose the summit and terraces, and the East and West Gates survive. Around 1200 BC the citadel was badly damaged, probably by an earthquake and fire.",
+        "Greek and Swedish archaeologists excavate the acropolis. The Dendra cemetery lies in the valley below."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Восточные ворота",
+        "Западные ворота",
+        "Вид на равнину"
+      ],
+      "en": [
+        "East Gate",
+        "West Gate",
+        "View over the plain"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  },
+  {
+    "id": "dendra",
+    "period": "mycenaean",
+    "latitude": 37.6558,
+    "longitude": 22.8286,
+    "greekName": "Δενδρά",
+    "name": {
+      "ru": "Дендра",
+      "en": "Dendra"
+    },
+    "dating": {
+      "ru": "XV–XIII вв. до н. э.",
+      "en": "15th–13th centuries BC"
+    },
+    "summary": {
+      "ru": "Некрополь Мидеи, где нашли древнейший полный бронзовый доспех Европы.",
+      "en": "The cemetery of Midea, where Europe's oldest complete bronze armour was found."
+    },
+    "description": {
+      "ru": [
+        "Некрополь Мидеи: толосная гробница и камерные гробницы в склонах холма у деревни Дендра. В 1926 году шведский археолог Аксель Перссон нашёл здесь нетронутую царскую гробницу с золотыми и серебряными сосудами.",
+        "В 1960 году в одной из камерных гробниц обнаружили «панцирь из Дендры» — полный бронзовый доспех около 1400 г. до н. э., древнейший из известных в Европе. Он выставлен в Археологическом музее Нафплиона.",
+        "Гробницы обычно закрыты, на месте видно немного. Находки лучше смотреть в музее Нафплиона."
+      ],
+      "en": [
+        "The cemetery of Midea: a tholos tomb and chamber tombs cut into the hillside by the village of Dendra. In 1926 the Swedish archaeologist Axel Persson found an unplundered royal tomb here with gold and silver vessels.",
+        "In 1960 the Dendra panoply was found in one of the chamber tombs: a complete bronze suit of armour from about 1400 BC, the oldest known in Europe. It is displayed in the Archaeological Museum of Nafplio.",
+        "The tombs are usually closed and there is little to see on site. See the finds in the Nafplio museum."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Толосная гробница",
+        "Панцирь из Дендры (музей Нафплиона)"
+      ],
+      "en": [
+        "Tholos tomb",
+        "Dendra panoply (Nafplio museum)"
+      ]
+    },
+    "unesco": false,
+    "minor": true
+  },
+  {
+    "id": "tiryns-dam",
+    "period": "mycenaean",
+    "latitude": 37.6083,
+    "longitude": 22.8438,
+    "greekName": "Φράγμα της Τίρυνθας",
+    "name": {
+      "ru": "Плотина Тиринфа",
+      "en": "Tiryns Dam"
+    },
+    "dating": {
+      "ru": "Конец XIII в. до н. э.",
+      "en": "Late 13th century BC"
+    },
+    "summary": {
+      "ru": "Микенская плотина, отводившая горный поток от Тиринфа.",
+      "en": "A Mycenaean dam that turned a mountain torrent away from Tiryns."
+    },
+    "description": {
+      "ru": [
+        "В конце XIII в. до н. э. жители Тиринфа перегородили горный поток насыпью из крупных камней и прорыли для него новое русло к морю. Так они защищали нижний город от наводнений.",
+        "Это одно из древнейших гидротехнических сооружений Европы и редкий пример микенской инженерии за стенами цитаделей."
+      ],
+      "en": [
+        "In the late 13th century BC the people of Tiryns blocked a mountain torrent with an embankment of large stones and dug it a new channel to the sea, protecting the lower town from floods.",
+        "It is one of the oldest water-management works in Europe and a rare example of Mycenaean engineering outside the citadels."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Каменная насыпь",
+        "Отведённое русло"
+      ],
+      "en": [
+        "Stone embankment",
+        "Diverted channel"
+      ]
+    },
+    "unesco": false,
+    "minor": true
+  },
+  {
+    "id": "arkadiko-bridge",
+    "period": "mycenaean",
+    "latitude": 37.5936,
+    "longitude": 22.9375,
+    "greekName": "Γέφυρα του Αρκαδικού",
+    "name": {
+      "ru": "Мост Аркадико",
+      "en": "Arkadiko Bridge"
+    },
+    "dating": {
+      "ru": "XIII в. до н. э.",
+      "en": "13th century BC"
+    },
+    "summary": {
+      "ru": "Один из древнейших мостов мира, по которому ездят до сих пор.",
+      "en": "One of the oldest bridges in the world still in use."
+    },
+    "description": {
+      "ru": [
+        "Мост стоял на микенской дороге из Тиринфа и Микен в Эпидавр. Он сложен насухо из киклопической кладки: длина около 22 м, высота около 4 м; поток проходит через узкий проём с ложным сводом.",
+        "Мост до сих пор используют местные жители. Рядом, у дороги на Эпидавр, сохранились и другие микенские мосты."
+      ],
+      "en": [
+        "The bridge carried the Mycenaean road from Tiryns and Mycenae to Epidaurus. It is built of dry Cyclopean masonry, about 22 m long and 4 m high, and the stream runs through a narrow corbel-vaulted opening.",
+        "Local people still use it. Other Mycenaean bridges survive nearby along the road to Epidaurus."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Ложный свод проёма",
+        "Киклопическая кладка"
+      ],
+      "en": [
+        "Corbelled culvert",
+        "Cyclopean masonry"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  },
+  {
+    "id": "asine",
+    "period": "mycenaean",
+    "latitude": 37.5266,
+    "longitude": 22.874,
+    "greekName": "Ασίνη",
+    "name": {
+      "ru": "Асина",
+      "en": "Asine"
+    },
+    "dating": {
+      "ru": "С раннего бронзового века до эллинизма",
+      "en": "Early Bronze Age to Hellenistic"
+    },
+    "summary": {
+      "ru": "Акрополь Гомера на мысу у моря возле Толо.",
+      "en": "Homer's acropolis on a headland by the sea near Tolo."
+    },
+    "description": {
+      "ru": [
+        "Акрополь на скалистом мысу у моря возле Толо. Город упомянут у Гомера в Каталоге кораблей; люди жили здесь с раннего бронзового века.",
+        "Около 700 г. до н. э. Аргос разрушил Асину, и её жители ушли в Мессению. Позже на мысу построили эллинистическую крепость; её стены видны и сегодня.",
+        "Раскопки 1922–1930 годов вели шведские археологи, среди них кронпринц Густав Адольф. Месту посвящено стихотворение Георгоса Сефериса «Царь Асины»."
+      ],
+      "en": [
+        "An acropolis on a rocky headland by the sea near Tolo. Homer lists the city in the Catalogue of Ships, and people lived here from the Early Bronze Age.",
+        "Around 700 BC Argos destroyed Asine and its people moved to Messenia. Later a Hellenistic fortress was built on the headland, and its walls still stand.",
+        "Swedish archaeologists excavated in 1922–1930, among them Crown Prince Gustaf Adolf. George Seferis wrote the poem \"The King of Asine\" about the place."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Эллинистические стены",
+        "Вид на залив и Толо"
+      ],
+      "en": [
+        "Hellenistic walls",
+        "View of the gulf and Tolo"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  },
+  {
+    "id": "heraion",
+    "period": "classical",
+    "latitude": 37.6919,
+    "longitude": 22.7747,
+    "greekName": "Ηραίον του Άργους",
+    "name": {
+      "ru": "Герайон Аргосский",
+      "en": "Argive Heraion"
+    },
+    "dating": {
+      "ru": "VII–V вв. до н. э.",
+      "en": "7th–5th centuries BC"
+    },
+    "summary": {
+      "ru": "Главное святилище Геры, покровительницы Аргоса, на террасах над равниной.",
+      "en": "The great sanctuary of Hera, patron of Argos, on terraces above the plain."
+    },
+    "description": {
+      "ru": [
+        "Главное святилище Геры, покровительницы Аргоса, на террасах склона горы Эвбея над северо-восточным краем равнины. Первый храм построили в VII в. до н. э. В 423 г. до н. э. он сгорел: по словам Фукидида, жрица Хрисида уснула, оставив светильник у венков.",
+        "Новый храм около 420 г. до н. э. построил аргосский архитектор Эвполем. В нём стояла статуя Геры из золота и слоновой кости работы Поликлета, одна из самых знаменитых статуй древности.",
+        "Сохранились фундаменты храмов, стои и залов на трёх террасах. Рядом — микенские камерные гробницы Просимны."
+      ],
+      "en": [
+        "The great sanctuary of Hera, patron of Argos, on terraces on the slope of Mount Euboea above the north-east edge of the plain. The first temple was built in the 7th century BC. It burned in 423 BC: Thucydides says the priestess Chrysis fell asleep with a lamp near the garlands.",
+        "The architect Eupolemos of Argos built the new temple around 420 BC. It housed a gold and ivory statue of Hera by Polykleitos, one of the most famous statues of antiquity.",
+        "Foundations of the temples, stoas and halls survive on three terraces. The Mycenaean chamber tombs of Prosymna lie nearby."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Терраса старого храма",
+        "Фундамент храма Эвполема",
+        "Стои",
+        "Гробницы Просимны"
+      ],
+      "en": [
+        "Old temple terrace",
+        "Foundations of Eupolemos' temple",
+        "Stoas",
+        "Prosymna tombs"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  },
+  {
+    "id": "larisa",
+    "period": "classical",
+    "latitude": 37.6386,
+    "longitude": 22.7143,
+    "greekName": "Λάρισα",
+    "name": {
+      "ru": "Лариса",
+      "en": "Larisa"
+    },
+    "dating": {
+      "ru": "Акрополь с древности, замок VI–XVII вв.",
+      "en": "Ancient acropolis, castle of the 6th–17th centuries"
+    },
+    "summary": {
+      "ru": "Акрополь Аргоса и средневековый замок на холме с видом на всю равнину.",
+      "en": "The acropolis of Argos and a medieval castle with a view over the whole plain."
+    },
+    "description": {
+      "ru": [
+        "Высокий холм (289 м) над Аргосом — древний акрополь города. Здесь стояли храмы Зевса и Афины, а от античных стен местами сохранилась полигональная кладка.",
+        "На древних основаниях стоит средневековая крепость. Её строили и перестраивали византийцы, франки, венецианцы и турки.",
+        "С вершины видна вся равнина: от Микен до Нафплиона и залива."
+      ],
+      "en": [
+        "The high hill (289 m) above Argos was the city's ancient acropolis. Temples of Zeus and Athena stood here, and polygonal masonry of the ancient walls survives in places.",
+        "A medieval fortress stands on the ancient foundations, built and rebuilt by Byzantines, Franks, Venetians and Ottomans.",
+        "From the top you see the whole plain, from Mycenae to Nafplio and the gulf."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Полигональная кладка",
+        "Средневековый замок",
+        "Панорама равнины"
+      ],
+      "en": [
+        "Polygonal masonry",
+        "Medieval castle",
+        "Panorama of the plain"
+      ]
+    },
+    "unesco": false,
+    "minor": true
+  },
+  {
+    "id": "epidaurus",
+    "period": "classical",
+    "latitude": 37.5961,
+    "longitude": 23.0793,
+    "greekName": "Αρχαίο Θέατρο Επιδαύρου",
+    "name": {
+      "ru": "Театр Эпидавра",
+      "en": "Theatre of Epidaurus"
+    },
+    "dating": {
+      "ru": "IV в. до н. э.",
+      "en": "4th century BC"
+    },
+    "summary": {
+      "ru": "Самый известный театр Древней Греции с легендарной акустикой.",
+      "en": "The most famous theatre of ancient Greece, with legendary acoustics."
+    },
+    "description": {
+      "ru": [
+        "Самый известный театр Древней Греции, часть святилища бога-врачевателя Асклепия. Построен в IV в. до н. э.; Павсаний приписывал его архитектору Поликлету Младшему.",
+        "Театр славится акустикой: шёпот со сцены слышен на верхних рядах. Он вмещает около 13 000 зрителей и почти полностью сохранился.",
+        "Каждое лето здесь идут спектакли фестиваля античной драмы. Святилище внесено в список ЮНЕСКО в 1988 году. Эпидавр лежит примерно в 30 км к востоку от Нафплиона, за пределами равнины."
+      ],
+      "en": [
+        "The most famous theatre of ancient Greece, part of the sanctuary of the healing god Asclepius. It was built in the 4th century BC, and Pausanias credits the architect Polykleitos the Younger.",
+        "The theatre is famous for its acoustics: a whisper on stage carries to the top rows. It seats about 13,000 and is almost completely preserved.",
+        "Every summer it hosts performances of the ancient drama festival. The sanctuary has been a UNESCO site since 1988. Epidaurus is about 30 km east of Nafplio, beyond the plain."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Орхестра",
+        "Верхние ряды",
+        "Святилище Асклепия",
+        "Музей"
+      ],
+      "en": [
+        "Orchestra",
+        "Upper tiers",
+        "Sanctuary of Asclepius",
+        "Museum"
+      ]
+    },
+    "unesco": true,
+    "minor": false
+  },
+  {
+    "id": "hellinikon-pyramid",
+    "period": "classical",
+    "latitude": 37.5873,
+    "longitude": 22.6714,
+    "greekName": "Πυραμίδα του Ελληνικού",
+    "name": {
+      "ru": "Пирамида Эллинико",
+      "en": "Pyramid of Hellinikon"
+    },
+    "dating": {
+      "ru": "Вероятно IV в. до н. э., датировка спорна",
+      "en": "Probably 4th century BC, dating disputed"
+    },
+    "summary": {
+      "ru": "Загадочная каменная постройка в форме пирамиды на краю равнины.",
+      "en": "A puzzling pyramid-shaped stone building at the edge of the plain."
+    },
+    "description": {
+      "ru": [
+        "Небольшая постройка из известняковых блоков со скошенными стенами у деревни Эллинико, на юго-западном краю равнины. Чаще всего её считают сторожевой башней или укреплённым постом.",
+        "Датировка спорна. Попытки отнести её к III тыс. до н. э. по термолюминесценции большинство учёных не приняло; вероятнее всего, это IV в. до н. э."
+      ],
+      "en": [
+        "A small building of limestone blocks with sloping walls by the village of Ellinikon, on the south-west edge of the plain. It is most often read as a watchtower or a fortified post.",
+        "Its date is disputed. Most scholars reject attempts to place it in the 3rd millennium BC by thermoluminescence; the 4th century BC is most likely."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Скошенные стены",
+        "Вход с ложным сводом"
+      ],
+      "en": [
+        "Sloping walls",
+        "Corbelled entrance"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  },
+  {
+    "id": "argos-theatre",
+    "period": "hellenistic",
+    "latitude": 37.6302,
+    "longitude": 22.7193,
+    "greekName": "Αρχαίο Θέατρο Άργους",
+    "name": {
+      "ru": "Театр и агора Аргоса",
+      "en": "Theatre and Agora of Argos"
+    },
+    "dating": {
+      "ru": "Конец IV — начало III в. до н. э.",
+      "en": "Late 4th to early 3rd century BC"
+    },
+    "summary": {
+      "ru": "Один из крупнейших театров Греции, вырубленный в склоне холма Лариса.",
+      "en": "One of the largest theatres in Greece, cut into the slope of the Larisa hill."
+    },
+    "description": {
+      "ru": [
+        "Один из крупнейших театров Греции: ряды сидений вырублены прямо в склоне холма Лариса. Его построили в конце IV — начале III в. до н. э., и он вмещал около 20 000 зрителей. В римское время орхестру и сцену перестраивали.",
+        "Через дорогу — остатки агоры, политического центра города, а рядом с театром — римские термы. Сам Аргос считается одним из старейших городов Европы, где жизнь не прерывалась.",
+        "В центре города работает Археологический музей Аргоса."
+      ],
+      "en": [
+        "One of the largest theatres in Greece, its rows of seats cut straight into the slope of the Larisa hill. It was built in the late 4th to early 3rd century BC and held about 20,000 spectators. The orchestra and stage were rebuilt in Roman times.",
+        "Across the road are the remains of the agora, the political centre of the city, and Roman baths stand beside the theatre. Argos itself is counted among the oldest continuously inhabited cities in Europe.",
+        "The Archaeological Museum of Argos is in the town centre."
+      ]
+    },
+    "highlights": {
+      "ru": [
+        "Ряды, вырубленные в скале",
+        "Агора",
+        "Римские термы",
+        "Музей Аргоса"
+      ],
+      "en": [
+        "Rock-cut seating",
+        "Agora",
+        "Roman baths",
+        "Argos museum"
+      ]
+    },
+    "unesco": false,
+    "minor": false
+  }
+]
