@@ -3,6 +3,58 @@
   "strings": {
     " · ": {},
     "%lld": {},
+    "%lld exhibits": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld exhibit"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld exhibits"
+                }
+              }
+            }
+          }
+        },
+        "ru": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld экспонат"
+                }
+              },
+              "few": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld экспоната"
+                }
+              },
+              "many": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld экспонатов"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld экспоната"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "%lld features": {
       "localizations": {
         "en": {
@@ -246,12 +298,52 @@
         }
       }
     },
+    "Exhibit guide": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Путеводитель по экспонатам"
+          }
+        }
+      }
+    },
+    "Exhibits": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Экспонаты"
+          }
+        }
+      }
+    },
+    "Finds in museums": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Находки в музеях"
+          }
+        }
+      }
+    },
     "Fortification": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Укрепление"
+          }
+        }
+      }
+    },
+    "Found: ": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Найдено: "
           }
         }
       }
@@ -387,6 +479,16 @@
         }
       }
     },
+    "Museum: ": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Музей: "
+          }
+        }
+      }
+    },
     "Museums": {
       "localizations": {
         "ru": {
@@ -413,6 +515,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "На месте"
+          }
+        }
+      }
+    },
+    "On the map": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "На карте"
           }
         }
       }

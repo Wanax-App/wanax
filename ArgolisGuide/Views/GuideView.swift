@@ -11,6 +11,9 @@ struct GuideView: View {
             Tab("Sites", systemImage: "list.bullet") {
                 SitesTab()
             }
+            Tab("Museums", systemImage: "building.columns") {
+                MuseumsTab()
+            }
         }
         .font(.reading)
         .tint(.primary)
@@ -30,7 +33,7 @@ private struct MapTab: View {
             .sheet(item: selectedSite) { site in
                 NavigationStack {
                     SiteDetailView(site: site)
-                        .navigationDestination(for: Site.self) { SiteDetailView(site: $0) }
+                        .guideDestinations()
                 }
                 .tint(.primary)
                 .presentationDetents([Self.half, .large])
@@ -61,7 +64,7 @@ private struct SitesTab: View {
     var body: some View {
         NavigationStack {
             SiteBrowser()
-                .navigationDestination(for: Site.self) { SiteDetailView(site: $0) }
+                .guideDestinations()
                 .toolbar {
                     ToolbarItem(placement: .topBarTrailing) {
                         Button { showsLegend = true } label: {

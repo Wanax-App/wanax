@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "myc-ivory-head.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

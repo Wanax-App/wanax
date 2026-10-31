@@ -24,11 +24,13 @@ struct SiteDetailView: View {
                     }
                 }
                 .padding(.horizontal, 20)
+                museumLink
                 plan
                 featureList
+                FindsInMuseums(exhibits: store.exhibits(foundAt: site))
                 highlights
                 directionsButton
-                bibliography
+                LiteratureList(sources: site.bibliography ?? [])
             }
             .padding(.bottom, 48)
         }
@@ -42,19 +44,27 @@ struct SiteDetailView: View {
         }
     }
 
-    /// Sources for the text, in a smaller face, as at the end of a catalogue entry.
-    @ViewBuilder private var bibliography: some View {
-        if let sources = site.bibliography, !sources.isEmpty {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("Literature")
-                    .font(.sectionTitle)
-                ForEach(sources, id: \.self) { source in
-                    Text(source)
+    /// On a museum's own point, a way into its exhibit guide.
+    @ViewBuilder private var museumLink: some View {
+        if let museum = store.museum(at: site) {
+            NavigationLink(value: museum) {
+                HStack {
+                    Text("Exhibit guide")
+                        .font(.rowTitle)
+                    Spacer()
+                    Text("\(museum.exhibits.count) exhibits")
                         .font(.detail)
                         .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+                    Image(systemName: "chevron.forward")
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(.tertiary)
                 }
+                .padding(.vertical, 16)
+                .overlay(alignment: .top) { Divider() }
+                .overlay(alignment: .bottom) { Divider() }
+                .contentShape(Rectangle())
             }
+            .buttonStyle(.plain)
             .padding(.horizontal, 20)
         }
     }

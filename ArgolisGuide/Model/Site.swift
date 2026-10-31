@@ -158,13 +158,30 @@ struct PhotoCredit: Codable, Hashable {
 @Observable
 final class SiteStore {
     let sites: [Site]
+    let museums: [Museum]
 
-    init(sites: [Site]) {
+    init(sites: [Site], museums: [Museum] = []) {
         self.sites = sites
+        self.museums = museums
     }
 
     convenience init() {
-        self.init(sites: Self.loadBundled())
+        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"))
+    }
+
+    /// The museum whose building is this point on the map.
+    func museum(at site: Site) -> Museum? {
+        museums.first { $0.siteId == site.id }
+    }
+
+    func museum(holding exhibit: Exhibit) -> Museum? {
+        museums.first { $0.exhibits.contains(exhibit) }
+    }
+
+    /// Exhibits found at this site or at one of its features.
+    func exhibits(foundAt site: Site) -> [Exhibit] {
+        let places = Set([site.id] + features(of: site).map(\.id))
+        return museums.flatMap(\.exhibits).filter { $0.foundAt.map(places.contains) ?? false }
     }
 
     /// Top-level sites: everything that is not a feature of another site.
@@ -188,16 +205,16 @@ final class SiteStore {
         mainSites.filter { $0.period == period }
     }
 
-    private static func loadBundled() -> [Site] {
-        guard let url = Bundle.main.url(forResource: "sites", withExtension: "json"),
+    private static func loadBundled<T: Decodable>(_ name: String) -> [T] {
+        guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
               let data = try? Data(contentsOf: url) else {
-            assertionFailure("sites.json is missing from the bundle")
+            assertionFailure("\(name).json is missing from the bundle")
             return []
         }
         do {
-            return try JSONDecoder().decode([Site].self, from: data)
+            return try JSONDecoder().decode([T].self, from: data)
         } catch {
-            assertionFailure("sites.json does not decode: \(error)")
+            assertionFailure("\(name).json does not decode: \(error)")
             return []
         }
     }

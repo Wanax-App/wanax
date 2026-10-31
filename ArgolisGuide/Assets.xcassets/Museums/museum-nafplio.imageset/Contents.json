@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "museum-nafplio.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

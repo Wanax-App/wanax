@@ -1,0 +1,1259 @@
+[
+  {
+    "id": "museum-mycenae",
+    "siteId": "mycenae-museum",
+    "name": {
+      "ru": "Археологический музей Микен",
+      "en": "Archaeological Museum of Mycenae"
+    },
+    "city": {
+      "ru": "Микены",
+      "en": "Mycenae"
+    },
+    "summary": {
+      "ru": "Находки из цитадели, Культового центра и гробниц Микен у подножия холма.",
+      "en": "Finds from the citadel, Cult Centre and tombs of Mycenae, at the foot of the hill."
+    },
+    "description": {
+      "ru": [
+        "Музей открыт в 2003 году у подножия цитадели, рядом с входом на раскопки. Три зала рассказывают о жизни Микен, о погребальных обычаях и о культе.",
+        "Здесь выставлены находки из самой цитадели и её окрестностей: идолы и фрески Культового центра, таблички линейного письма Б из домов за стенами, вещи из камерных гробниц. Сокровища шахтовых могил хранятся в Национальном археологическом музее в Афинах; в Микенах показаны их копии."
+      ],
+      "en": [
+        "The museum opened in 2003 at the foot of the citadel, next to the site entrance. Its three rooms cover life at Mycenae, burial customs and cult.",
+        "It shows finds from the citadel and its surroundings: idols and frescoes from the Cult Centre, Linear B tablets from the houses outside the walls, objects from chamber tombs. The Shaft Grave treasures are in the National Archaeological Museum in Athens; replicas are shown here."
+      ]
+    },
+    "photos": [
+      {
+        "asset": "museum-mycenae",
+        "credit": {
+          "author": "George E. Koronaios",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Archaeological_Museum_of_Mycenae_on_26_March_2019.jpg"
+        }
+      }
+    ],
+    "bibliography": [
+      "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002.",
+      "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
+    ],
+    "exhibits": [
+      {
+        "id": "myc-idols",
+        "foundAt": "mycenae-cult-centre",
+        "findSpot": null,
+        "name": {
+          "ru": "Глиняные идолы из «Храма»",
+          "en": "Clay idols from the Temple"
+        },
+        "dating": {
+          "ru": "1250–1180 гг. до н. э.",
+          "en": "1250–1180 BC"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Большие фигуры из святилища Культового центра.",
+          "en": "Large figures from a shrine in the Cult Centre."
+        },
+        "description": {
+          "ru": [
+            "В 1968–1969 годах в небольшой комнате Культового центра, которую называют «Храмом», нашли около двадцати больших глиняных фигур высотой до 60 см и глиняных змей. Фигуры стояли на ступенчатой платформе и на скамьях.",
+            "У них грубые, почти устрашающие лица и руки, поднятые или прижатые к груди. Это не обычные маленькие микенские статуэтки: перед нами особая традиция святилища XIII в. до н. э. Возможно, фигуры изображают божеств или участников обряда."
+          ],
+          "en": [
+            "In 1968–1969 about twenty large clay figures up to 60 cm tall, and clay snakes, were found in a small room of the Cult Centre known as the Temple. They stood on a stepped platform and on benches.",
+            "Their faces are rough, almost menacing, their arms raised or held to the chest. They are not the usual small Mycenaean figurines but a tradition of their own in this 13th-century BC shrine, perhaps showing deities or worshippers."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-idols",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Anthropomorphic_figure,_Mycenae,_1250-1180_BC,_AM_Mycenae,_MM_292,_201600.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Moore A. D., Taylour W. D. Well Built Mycenae 10: The Temple Complex. Oxford, 1999.",
+          "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966."
+        ]
+      },
+      {
+        "id": "myc-fresco",
+        "foundAt": "mycenae-cult-centre",
+        "findSpot": null,
+        "name": {
+          "ru": "Фреска из «Комнаты с фреской»",
+          "en": "Fresco from the Room with the Fresco"
+        },
+        "dating": {
+          "ru": "Около 1250 г. до н. э.",
+          "en": "About 1250 BC"
+        },
+        "material": {
+          "ru": "Роспись по штукатурке",
+          "en": "Painted plaster"
+        },
+        "summary": {
+          "ru": "Богини или жрицы на стене святилища.",
+          "en": "Goddesses or priestesses on the wall of a shrine."
+        },
+        "description": {
+          "ru": [
+            "Роспись украшала стену небольшого святилища Культового центра (комната 31). На ней изображены женские фигуры, обращённые друг к другу, — богини или жрицы; внизу маленькая фигура держит колосья. Перед стеной стоял алтарь.",
+            "Это одна из немногих микенских фресок, найденных на своём месте в святилище, и важное свидетельство о том, как изображали божеств в микенских Микенах."
+          ],
+          "en": [
+            "The painting decorated the wall of a small shrine in the Cult Centre (room 31). It shows female figures facing each other, goddesses or priestesses; below, a small figure holds ears of grain. An altar stood in front of the wall.",
+            "It is one of the few Mycenaean frescoes found in place in a shrine, and key evidence for how deities were shown at Mycenae."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-fresco",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Mycenaean_fresco,_1250_BC,_AM_of_Mycenae,201614.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Moore A. D., Taylour W. D. Well Built Mycenae 10: The Temple Complex. Oxford, 1999.",
+          "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
+        ]
+      },
+      {
+        "id": "myc-ivory-head",
+        "foundAt": "mycenae-cult-centre",
+        "findSpot": null,
+        "name": {
+          "ru": "Голова из слоновой кости",
+          "en": "Ivory head"
+        },
+        "dating": {
+          "ru": "1250–1180 гг. до н. э.",
+          "en": "1250–1180 BC"
+        },
+        "material": {
+          "ru": "Слоновая кость",
+          "en": "Ivory"
+        },
+        "summary": {
+          "ru": "Мужская голова из святилища с фреской.",
+          "en": "A male head from the shrine with the fresco."
+        },
+        "description": {
+          "ru": [
+            "Небольшая мужская голова тонкой работы с собранными волосами, найденная в «Комнате с фреской». Вероятно, это часть составной статуэтки, тело которой было из другого материала.",
+            "Слоновую кость привозили в Микены с Востока; резьба по ней была одним из самых ценных ремёсел дворцовой эпохи."
+          ],
+          "en": [
+            "A finely carved small male head with gathered hair, found in the Room with the Fresco. It probably belonged to a composite statuette whose body was of another material.",
+            "Ivory reached Mycenae from the East, and carving it was one of the most prized crafts of the palace age."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-ivory-head",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Ivory_male_head,_LH_III_B_2,_AM_of_Mycenae,_201695.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Moore A. D., Taylour W. D. Well Built Mycenae 10: The Temple Complex. Oxford, 1999."
+        ]
+      },
+      {
+        "id": "myc-ivory-lion",
+        "foundAt": "mycenae-cult-centre",
+        "findSpot": null,
+        "name": {
+          "ru": "Лев из слоновой кости",
+          "en": "Ivory lion"
+        },
+        "dating": {
+          "ru": "1250–1180 гг. до н. э.",
+          "en": "1250–1180 BC"
+        },
+        "material": {
+          "ru": "Слоновая кость",
+          "en": "Ivory"
+        },
+        "summary": {
+          "ru": "Фигурка лежащего льва из Культового центра.",
+          "en": "A recumbent lion from the Cult Centre."
+        },
+        "description": {
+          "ru": [
+            "Фигурка лежащего льва из той же комнаты, что и голова. Лев — частый образ микенского искусства: вспомните рельеф Львиных ворот."
+          ],
+          "en": [
+            "A recumbent lion from the same room as the ivory head. The lion is a favourite image of Mycenaean art, as on the Lion Gate."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-ivory-lion",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Lion,_ivory,_LH_III_B_2,_AM_of_Mycenae,_201689.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Moore A. D., Taylour W. D. Well Built Mycenae 10: The Temple Complex. Oxford, 1999."
+        ]
+      },
+      {
+        "id": "myc-linear-b",
+        "foundAt": "mycenae-houses",
+        "findSpot": null,
+        "name": {
+          "ru": "Таблички линейного письма Б",
+          "en": "Linear B tablets"
+        },
+        "dating": {
+          "ru": "1300–1250 гг. до н. э.",
+          "en": "1300–1250 BC"
+        },
+        "material": {
+          "ru": "Необожжённая глина",
+          "en": "Unbaked clay"
+        },
+        "summary": {
+          "ru": "Хозяйственные записи из домов за стенами.",
+          "en": "Economic records from the houses outside the walls."
+        },
+        "description": {
+          "ru": [
+            "Глиняные таблички — хозяйственные записи дворца. Эта, из Западного дома, содержит список женских имён; в соседних домах нашли записи о пряностях, шерсти и продуктах.",
+            "Таблички не обжигали: они сохранились, потому что обожглись в пожаре, уничтожившем дома. Их язык — ранняя форма греческого; письмо расшифровал Майкл Вентрис в 1952 году, и в том же году первые таблички нашли в Микенах."
+          ],
+          "en": [
+            "Clay tablets are the palace's economic records. This one, from the West House, lists women's names; tablets from neighbouring houses record spices, wool and foodstuffs.",
+            "They were never meant to be fired; they survived because the fire that destroyed the houses baked them. Their language is an early form of Greek; Michael Ventris deciphered the script in 1952, the year the first tablets were found at Mycenae."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-linear-b",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Linear_B_tablet,_AM_of_Mycenae,_201726.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956.",
+          "Chadwick J. The Decipherment of Linear B. Cambridge, 1958.",
+          "Tournavitou I. The 'Ivory Houses' at Mycenae. London, 1995 (BSA Supplement 24)."
+        ]
+      },
+      {
+        "id": "myc-diadem",
+        "foundAt": "grave-circle-b",
+        "findSpot": null,
+        "name": {
+          "ru": "Золотая диадема из Круга могил Б",
+          "en": "Gold diadem from Grave Circle B"
+        },
+        "dating": {
+          "ru": "XVI в. до н. э.",
+          "en": "16th century BC"
+        },
+        "material": {
+          "ru": "Золото",
+          "en": "Gold"
+        },
+        "summary": {
+          "ru": "Погребальная лента из могилы Е.",
+          "en": "A funeral band from grave E."
+        },
+        "description": {
+          "ru": [
+            "Тонкая золотая лента с выбитым орнаментом из могилы Е Круга могил Б. Такие диадемы клали на лоб умерших; по ним видно, как богатели правители Микен в начале позднего бронзового века."
+          ],
+          "en": [
+            "A thin gold band with embossed decoration from grave E of Grave Circle B. Such diadems were laid on the foreheads of the dead and show how the rulers of Mycenae grew rich at the start of the Late Bronze Age."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-diadem",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Gold_diadem,_16th_century_BC,_AM_of_Mycenae,_201687.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Mylonas G. E. Ο ταφικός κύκλος Β των Μυκηνών. Αθήνα, 1973."
+        ]
+      },
+      {
+        "id": "myc-faces",
+        "foundAt": "grave-circle-b",
+        "findSpot": null,
+        "name": {
+          "ru": "Лица из Круга могил Б",
+          "en": "Faces from Grave Circle B"
+        },
+        "dating": {
+          "ru": "Реконструкция 1990-х годов",
+          "en": "Reconstruction of the 1990s"
+        },
+        "material": {
+          "ru": "Скульптурная реконструкция",
+          "en": "Sculpted reconstruction"
+        },
+        "summary": {
+          "ru": "Лица правителей, восстановленные по черепам.",
+          "en": "Rulers' faces rebuilt from their skulls."
+        },
+        "description": {
+          "ru": [
+            "По черепам из Круга могил Б британские специалисты Джон Масгрейв и Ричард Нив восстановили лица семи похороненных там людей. Так выглядели жители Микен около 1600 г. до н. э.; на снимке — человек из могилы Гамма."
+          ],
+          "en": [
+            "From skulls found in Grave Circle B, the British specialists John Musgrave and Richard Neave rebuilt the faces of seven people buried there. This is how people of Mycenae looked around 1600 BC; shown here is the man from grave Gamma."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-faces",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_face_from_the_Grave_Circle_B,_AM_Mycenae,_090995.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Musgrave J. H., Neave R. A. H., Prag A. J. N. W. Seven Faces from Grave Circle B at Mycenae // Annual of the British School at Athens 90 (1995)."
+        ]
+      },
+      {
+        "id": "myc-mask",
+        "foundAt": "grave-circle-a",
+        "findSpot": null,
+        "name": {
+          "ru": "Копия «маски Агамемнона»",
+          "en": "Replica of the Mask of Agamemnon"
+        },
+        "dating": {
+          "ru": "Оригинал — XVI в. до н. э.",
+          "en": "Original 16th century BC"
+        },
+        "material": {
+          "ru": "Копия; оригинал из золота",
+          "en": "Replica; original in gold"
+        },
+        "summary": {
+          "ru": "Знаменитая маска из шахтовой могилы V.",
+          "en": "The famous mask from Shaft Grave V."
+        },
+        "description": {
+          "ru": [
+            "Золотую маску Генрих Шлиман нашёл в шахтовой могиле V Круга могил А в 1876 году. По легенде, он заявил, что «взглянул в лицо Агамемнону», но маска на три-четыре века старше времени Троянской войны.",
+            "Оригинал хранится в Национальном археологическом музее в Афинах; в Микенах выставлена копия."
+          ],
+          "en": [
+            "Heinrich Schliemann found the gold mask in Shaft Grave V of Grave Circle A in 1876. Legend has it that he claimed to have \"gazed on the face of Agamemnon\", but the mask is three or four centuries older than the age of the Trojan War.",
+            "The original is in the National Archaeological Museum in Athens; a replica is shown at Mycenae."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-mask",
+            "credit": {
+              "author": "LBM1948",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Micenas,_museo_09.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Schliemann H. Mykenae: Bericht über meine Forschungen und Entdeckungen in Mykenae und Tiryns. Leipzig, 1878.",
+          "Karo G. Die Schachtgräber von Mykenai. München, 1930–1933."
+        ]
+      },
+      {
+        "id": "myc-atreus-facade",
+        "foundAt": "treasury-of-atreus",
+        "findSpot": null,
+        "name": {
+          "ru": "Фасад Сокровищницы Атрея",
+          "en": "Façade of the Treasury of Atreus"
+        },
+        "dating": {
+          "ru": "Реконструкция",
+          "en": "Reconstruction"
+        },
+        "material": {
+          "ru": "Рисунок",
+          "en": "Drawing"
+        },
+        "summary": {
+          "ru": "Как был украшен вход в крупнейший толос.",
+          "en": "How the entrance of the largest tholos was decorated."
+        },
+        "description": {
+          "ru": [
+            "Реконструкция убранства входа: полуколонны из зелёного камня с зигзагами, фризы из спиралей и розеток, резные плиты из красного камня в треугольнике разгрузки.",
+            "Подлинные фрагменты рассеяны по музеям: часть вывезли в Англию в начале XIX века, и сейчас они в Британском музее."
+          ],
+          "en": [
+            "A reconstruction of the entrance decoration: green-stone half-columns with zigzags, friezes of spirals and rosettes, carved red-stone slabs in the relieving triangle.",
+            "The original fragments are scattered: some were taken to England early in the 19th century and are now in the British Museum."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "myc-atreus-facade",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Theasury_of_Atreus,_reconstruction,_AM_of_Mycenae,_201626.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
+          "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "museum-nafplio",
+    "siteId": "nafplio-museum",
+    "name": {
+      "ru": "Археологический музей Нафплиона",
+      "en": "Archaeological Museum of Nafplio"
+    },
+    "city": {
+      "ru": "Нафплион",
+      "en": "Nafplio"
+    },
+    "summary": {
+      "ru": "Панцирь из Дендры, фрески Тиринфа, богини Мидеи и находки от палеолита до Рима.",
+      "en": "The Dendra panoply, Tiryns frescoes, Midea's goddesses and finds from the Palaeolithic to Rome."
+    },
+    "description": {
+      "ru": [
+        "Музей занимает два этажа венецианского здания 1713 года на площади Синтагма, построенного как склад флота. После реконструкции он открылся заново в 2009 году.",
+        "Залы идут по времени: пещера Франхти с находками палеолита и неолита, ранний и средний бронзовый век, микенская эпоха — Тиринф, Мидея, Асина, Дендра, толос Казармы, — затем железный век, архаика и римское время."
+      ],
+      "en": [
+        "The museum fills two floors of a Venetian building of 1713 on Syntagma Square, built as a naval storehouse. It reopened in 2009 after renovation.",
+        "The rooms run in time order: the Franchthi Cave with Palaeolithic and Neolithic finds, the Early and Middle Bronze Age, the Mycenaean age — Tiryns, Midea, Asine, Dendra, the Kazarma tholos — then the Iron Age, the Archaic period and Roman times."
+      ]
+    },
+    "photos": [
+      {
+        "asset": "museum-nafplio",
+        "credit": {
+          "author": "Zde",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Building_of_AM_of_Nafplio,_202388.jpg"
+        }
+      }
+    ],
+    "bibliography": [
+      "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4).",
+      "Jacobsen T. W. Excavations in the Franchthi Cave, 1969–1971 // Hesperia 42 (1973)."
+    ],
+    "exhibits": [
+      {
+        "id": "naf-panoply",
+        "foundAt": "dendra",
+        "findSpot": null,
+        "name": {
+          "ru": "Панцирь из Дендры",
+          "en": "Dendra panoply"
+        },
+        "dating": {
+          "ru": "Конец XV в. до н. э.",
+          "en": "Late 15th century BC"
+        },
+        "material": {
+          "ru": "Бронза, кабаньи клыки",
+          "en": "Bronze, boar's tusks"
+        },
+        "summary": {
+          "ru": "Древнейший полный доспех Европы.",
+          "en": "The oldest complete armour in Europe."
+        },
+        "description": {
+          "ru": [
+            "Доспех нашли в 1960 году в камерной гробнице 12 некрополя Дендра. Пятнадцать бронзовых пластин, связанных кожаными ремнями, закрывали воина от шеи до колен; высокий воротник защищал шею, наплечники — плечи.",
+            "Рядом лежали пластины из кабаньих клыков от шлема; он реконструирован с бронзовыми нащёчниками. Тяжёлый и малоподвижный доспех, возможно, носили колесничие."
+          ],
+          "en": [
+            "The armour was found in 1960 in chamber tomb 12 of the Dendra cemetery. Fifteen bronze plates laced with leather covered the warrior from neck to knees; a high collar guarded the neck and shoulder pieces the shoulders.",
+            "Boar's-tusk plates from a helmet lay beside it; the helmet has been reconstructed with bronze cheek-pieces. Heavy and stiff, the armour may have been worn by chariot fighters."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-panoply",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Bronze_armour,_so_called_Dendra_panoply,_AM_of_nafplio,_202231.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4).",
+          "Persson A. W. New Tombs at Dendra near Midea. Lund, 1942."
+        ]
+      },
+      {
+        "id": "naf-dendra-amphora",
+        "foundAt": "dendra",
+        "findSpot": null,
+        "name": {
+          "ru": "Минойская амфора из Дендры",
+          "en": "Minoan amphora from Dendra"
+        },
+        "dating": {
+          "ru": "XIV в. до н. э.",
+          "en": "14th century BC"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Критский сосуд из микенской гробницы.",
+          "en": "A Cretan jar from a Mycenaean tomb."
+        },
+        "description": {
+          "ru": [
+            "Сосуд критской работы из камерной гробницы 15 в Дендре. Он показывает, как тесно Арголида была связана с Критом в XIV в. до н. э., когда микенцы уже утвердились в Кноссе."
+          ],
+          "en": [
+            "A jar of Cretan make from chamber tomb 15 at Dendra. It shows how close the Argolid's links with Crete were in the 14th century BC, when Mycenaeans already held Knossos."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-dendra-amphora",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Minoan_amphora_from_Dendra,_14th_c_BC,_AM_of_Nafplio,_202141.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4)."
+        ]
+      },
+      {
+        "id": "naf-midea-goddess",
+        "foundAt": "midea-west-gate",
+        "findSpot": null,
+        "name": {
+          "ru": "Богиня из Мидеи",
+          "en": "Goddess from Midea"
+        },
+        "dating": {
+          "ru": "1250–1200 гг. до н. э.",
+          "en": "1250–1200 BC"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Крупная фигура, сделанная на гончарном круге.",
+          "en": "A large wheel-made figure."
+        },
+        "description": {
+          "ru": [
+            "Женская фигура из построек у Западных ворот Мидеи, где, по-видимому, было святилище. Тело сделано на гончарном круге как полый цилиндр, лицо и руки вылеплены отдельно.",
+            "Такие крупные культовые фигуры известны также из Тиринфа и Микен; их ставили в небольших святилищах внутри цитаделей."
+          ],
+          "en": [
+            "A female figure from the buildings by the West Gate of Midea, apparently a shrine. The body was thrown on the wheel as a hollow cylinder; the face and arms were modelled separately.",
+            "Such large cult figures are also known from Tiryns and Mycenae, where they stood in small shrines inside the citadels."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-midea-goddess",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Terracotta_figure_of_a_goddess,_Midea,_1250-1200_BC,_AM_of_Nafplio,_202152.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
+        ]
+      },
+      {
+        "id": "naf-lady-asine",
+        "foundAt": "asine",
+        "findSpot": null,
+        "name": {
+          "ru": "«Дама из Асины»",
+          "en": "The Lady of Asine"
+        },
+        "dating": {
+          "ru": "XII в. до н. э.",
+          "en": "12th century BC"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Голова культовой фигуры позднемикенского времени.",
+          "en": "The head of a late Mycenaean cult figure."
+        },
+        "description": {
+          "ru": [
+            "Голова из терракоты с тщательно вылепленным лицом, найденная шведскими археологами в Асине. Вероятно, это часть большой культовой фигуры позднемикенского святилища.",
+            "Сначала её считали мужской и прозвали «царём Асины»; теперь её чаще называют «Дамой из Асины»."
+          ],
+          "en": [
+            "A terracotta head with a carefully modelled face, found by Swedish archaeologists at Asine. It probably belonged to a large cult figure from a late Mycenaean shrine.",
+            "At first it was taken as male and nicknamed the Lord of Asine; today it is more often called the Lady of Asine."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-lady-asine",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Terracotta_female_head,_Lady_of_Asine,_12th_c_BC,_AM_of_Nafplio,_202154.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Frödin O., Persson A. W. Asine: Results of the Swedish Excavations 1922–1930. Stockholm, 1938."
+        ]
+      },
+      {
+        "id": "naf-tiryns-fresco",
+        "foundAt": "tiryns-palace",
+        "findSpot": null,
+        "name": {
+          "ru": "Фреска с розетками и спиралями",
+          "en": "Fresco with rosettes and spirals"
+        },
+        "dating": {
+          "ru": "XIII в. до н. э.",
+          "en": "13th century BC"
+        },
+        "material": {
+          "ru": "Роспись по штукатурке",
+          "en": "Painted plaster"
+        },
+        "summary": {
+          "ru": "Орнамент со стены дворца Тиринфа.",
+          "en": "Wall ornament from the palace at Tiryns."
+        },
+        "description": {
+          "ru": [
+            "Фрагмент росписи стены дворца Тиринфа: ряд розеток и бегущая спираль с цветами папируса в углах. Мотивы пришли из минойского искусства и были переработаны микенскими мастерами."
+          ],
+          "en": [
+            "A fragment of wall painting from the palace at Tiryns: a row of rosettes and a running spiral with papyrus flowers in the corners. The motifs came from Minoan art and were reworked by Mycenaean painters."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-tiryns-fresco",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Fresco,_rosettes,_running_spirals,_Tiryns,_13th_c_BC,_AM_of_Nafplio,_202135.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930.",
+          "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
+        ]
+      },
+      {
+        "id": "naf-dolphin-floor",
+        "foundAt": "tiryns-palace",
+        "findSpot": null,
+        "name": {
+          "ru": "Пол с дельфинами",
+          "en": "Floor with dolphins"
+        },
+        "dating": {
+          "ru": "XIII в. до н. э.",
+          "en": "13th century BC"
+        },
+        "material": {
+          "ru": "Роспись по штукатурке",
+          "en": "Painted plaster"
+        },
+        "summary": {
+          "ru": "Расписная панель пола дворца Тиринфа.",
+          "en": "A painted floor panel from the palace at Tiryns."
+        },
+        "description": {
+          "ru": [
+            "Квадратная панель штукатурного пола из дворца Тиринфа с изображением дельфинов. Полы парадных залов делили на расписанные квадраты, как ковёр; морские мотивы особенно любили в приморском Тиринфе."
+          ],
+          "en": [
+            "A square panel of plastered floor with dolphins from the palace at Tiryns. The floors of the state rooms were divided into painted squares like a carpet, and sea motifs were favourites at seaside Tiryns."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-dolphin-floor",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Plastered_floor_with_dolphins,_Tiryns,_13th_c_BC,_AM_of_Nafplio,_202131a.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930."
+        ]
+      },
+      {
+        "id": "naf-tiryns-linear-b",
+        "foundAt": "tiryns-lower-citadel",
+        "findSpot": null,
+        "name": {
+          "ru": "Таблички из Тиринфа",
+          "en": "Linear B tablets from Tiryns"
+        },
+        "dating": {
+          "ru": "XIII–XII вв. до н. э.",
+          "en": "13th–12th centuries BC"
+        },
+        "material": {
+          "ru": "Глина",
+          "en": "Clay"
+        },
+        "summary": {
+          "ru": "Надписи линейного письма Б из нижнего города.",
+          "en": "Linear B inscriptions from the lower town."
+        },
+        "description": {
+          "ru": [
+            "Таблички и фрагменты с надписями линейного письма Б из нижнего города Тиринфа. Они показывают, что Тиринф, как Микены и Пилос, вёл письменный учёт запасов и людей."
+          ],
+          "en": [
+            "Tablets and inscribed fragments in Linear B from the lower town of Tiryns. They show that Tiryns, like Mycenae and Pylos, kept written records of goods and people."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-tiryns-linear-b",
+            "credit": {
+              "author": "Davide Mauro",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Linear_B_tablets_from_Tiryns.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010.",
+          "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956."
+        ]
+      },
+      {
+        "id": "naf-kazarma",
+        "foundAt": "kazarma-tholos",
+        "findSpot": null,
+        "name": {
+          "ru": "Серебряная чаша из Казармы",
+          "en": "Silver cup from Kazarma"
+        },
+        "dating": {
+          "ru": "1500–1450 гг. до н. э.",
+          "en": "1500–1450 BC"
+        },
+        "material": {
+          "ru": "Серебро, золото",
+          "en": "Silver, gold"
+        },
+        "summary": {
+          "ru": "Чаша из нетронутого погребения в толосе.",
+          "en": "A cup from an intact burial in the tholos."
+        },
+        "description": {
+          "ru": [
+            "Серебряная чаша с золотым ободком и ручкой из ямы II под полом толоса Казармы. Погребение не было разграблено: рядом лежали оружие и украшения раннего микенского времени."
+          ],
+          "en": [
+            "A silver cup with a gold rim and handle from pit II beneath the floor of the Kazarma tholos. The burial was intact, with weapons and jewellery of the early Mycenaean period beside it."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-kazarma",
+            "credit": {
+              "author": "Schuppi",
+              "license": "CC BY-SA 3.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Findings_from_Kazarma_Tholos_1.JPG"
+            }
+          }
+        ],
+        "bibliography": [
+          "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
+        ]
+      },
+      {
+        "id": "naf-franchthi",
+        "foundAt": null,
+        "findSpot": {
+          "ru": "Пещера Франхти, южная Арголида",
+          "en": "Franchthi Cave, southern Argolid"
+        },
+        "name": {
+          "ru": "Неолитические фигурки из пещеры Франхти",
+          "en": "Neolithic figurines from the Franchthi Cave"
+        },
+        "dating": {
+          "ru": "6500–5300 гг. до н. э.",
+          "en": "6500–5300 BC"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Одни из древнейших изображений человека в Греции.",
+          "en": "Some of the earliest images of people in Greece."
+        },
+        "description": {
+          "ru": [
+            "Схематические фигурки и фрагменты женских статуэток из пещеры Франхти на берегу Арголидского залива. Люди жили здесь почти непрерывно с древнекаменного века до около 3000 г. до н. э. — это самая длинная последовательность слоёв в Греции.",
+            "Пещеру раскапывал Томас Якобсен в 1967–1976 годах."
+          ],
+          "en": [
+            "Schematic figurines and fragments of female statuettes from the Franchthi Cave on the Argolic Gulf. People lived here almost continuously from the Old Stone Age to about 3000 BC, the longest sequence of layers in Greece.",
+            "Thomas Jacobsen excavated the cave in 1967–1976."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-franchthi",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Neolithic_figurines,_Franchthi_Cave,_AM_of_Nafplio,_202069.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Jacobsen T. W. Excavations in the Franchthi Cave, 1969–1971 // Hesperia 42 (1973)."
+        ]
+      },
+      {
+        "id": "naf-bird-goddesses",
+        "foundAt": null,
+        "findSpot": {
+          "ru": "Микенские поселения и гробницы Арголиды",
+          "en": "Mycenaean settlements and tombs of the Argolid"
+        },
+        "name": {
+          "ru": "Фигурки «птицеголовых богинь»",
+          "en": "Bird-faced goddess figurines"
+        },
+        "dating": {
+          "ru": "1400–1050 гг. до н. э.",
+          "en": "1400–1050 BC"
+        },
+        "material": {
+          "ru": "Расписная терракота",
+          "en": "Painted terracotta"
+        },
+        "summary": {
+          "ru": "Маленькие фигурки типов «фи» и «пси».",
+          "en": "Small figurines of the phi and psi types."
+        },
+        "description": {
+          "ru": [
+            "Маленькие расписные фигурки с птичьими лицами. По очертаниям их делят на типы «фи» и «пси» — по сходству с греческими буквами Φ и Ψ. Их находят в домах, святилищах и гробницах по всему микенскому миру; возможно, это обереги или изображения богини."
+          ],
+          "en": [
+            "Small painted figurines with bird-like faces, classed by outline as phi and psi types after the Greek letters Φ and Ψ. They turn up in houses, shrines and tombs across the Mycenaean world; they may be charms or images of a goddess."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "naf-bird-goddesses",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Mycenaean_figurines,_Bird_Goddesses,_1400-1050_BC,_AM_of_Nafplio,_202183x.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "museum-argos",
+    "siteId": "argos-museum",
+    "name": {
+      "ru": "Археологический музей Аргоса",
+      "en": "Archaeological Museum of Argos"
+    },
+    "city": {
+      "ru": "Аргос",
+      "en": "Argos"
+    },
+    "summary": {
+      "ru": "Доспех воина VIII в. до н. э., кратер с Полифемом, неолит Лерны и римские мозаики.",
+      "en": "An 8th-century BC warrior's armour, the Polyphemus krater, Neolithic Lerna and Roman mosaics."
+    },
+    "description": {
+      "ru": [
+        "Музей в центре Аргоса открыт в 1957 году в особняке Каллергиса, подаренном городу; в 1961 году к нему пристроили новый корпус при участии Французской школы в Афинах.",
+        "Здесь находки из раскопок агоры, театра и некрополей Аргоса — от среднего бронзового века до поздней античности — и отдельный «зал Лерны» с находками американских раскопок. Во дворе выставлены римские мозаики: Дионис, времена года и двенадцать месяцев."
+      ],
+      "en": [
+        "The museum in the centre of Argos opened in 1957 in the Kallergis mansion, donated to the town; a new wing was added in 1961 with the French School at Athens.",
+        "It holds finds from the agora, theatre and cemeteries of Argos, from the Middle Bronze Age to late antiquity, and a separate Lerna room with finds from the American excavations. Roman mosaics of Dionysus, the seasons and the twelve months are shown in the courtyard."
+      ]
+    },
+    "photos": [
+      {
+        "asset": "museum-argos",
+        "credit": {
+          "author": "O.Mustafin",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Archaeological_Museum_of_Argos.jpg"
+        }
+      }
+    ],
+    "bibliography": [
+      "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+    ],
+    "exhibits": [
+      {
+        "id": "arg-armour",
+        "foundAt": "argos",
+        "findSpot": null,
+        "name": {
+          "ru": "Доспех воина из Аргоса",
+          "en": "The Argos armour"
+        },
+        "dating": {
+          "ru": "Конец VIII в. до н. э.",
+          "en": "Late 8th century BC"
+        },
+        "material": {
+          "ru": "Бронза",
+          "en": "Bronze"
+        },
+        "summary": {
+          "ru": "Шлем и панцирь из могилы геометрического времени.",
+          "en": "Helmet and cuirass from a Geometric grave."
+        },
+        "description": {
+          "ru": [
+            "Бронзовый шлем с высоким гребнем и колоколообразный панцирь из могилы воина, найденной в Аргосе в 1953 году. Это древнейший известный греческий панцирь такого типа.",
+            "Доспех показывает, как в конце VIII в. до н. э. складывалось вооружение тяжеловооружённой пехоты — гоплитов, на которой затем держалась военная сила греческих полисов."
+          ],
+          "en": [
+            "A bronze helmet with a tall crest and a bell-shaped cuirass from a warrior's grave found at Argos in 1953. It is the oldest known Greek cuirass of its type.",
+            "It shows how the equipment of heavy infantry, the hoplites on whom the Greek city-states came to rely, took shape in the late 8th century BC."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-armour",
+            "credit": {
+              "author": "AlMare",
+              "license": "CC BY-SA 3.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Hoplite_Armour_Argos.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Courbin P. Une tombe géométrique d'Argos // Bulletin de correspondance hellénique 81 (1957).",
+          "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+        ]
+      },
+      {
+        "id": "arg-polyphemus",
+        "foundAt": "argos",
+        "findSpot": null,
+        "name": {
+          "ru": "Кратер с ослеплением Полифема",
+          "en": "Krater with the blinding of Polyphemus"
+        },
+        "dating": {
+          "ru": "Около 670 г. до н. э.",
+          "en": "About 670 BC"
+        },
+        "material": {
+          "ru": "Расписная керамика",
+          "en": "Painted pottery"
+        },
+        "summary": {
+          "ru": "Одно из древнейших изображений сцены из «Одиссеи».",
+          "en": "One of the earliest pictures of a scene from the Odyssey."
+        },
+        "description": {
+          "ru": [
+            "Фрагмент кратера: Одиссей и его спутник вонзают кол в единственный глаз циклопа Полифема. Это одно из древнейших изображений сцены из «Одиссеи».",
+            "Сцена написана в аргосской манере: крупные фигуры, плотный геометрический орнамент вокруг."
+          ],
+          "en": [
+            "A krater fragment showing Odysseus and a companion driving a stake into the single eye of the Cyclops Polyphemus, one of the earliest pictures of a scene from the Odyssey.",
+            "It is painted in the Argive manner, with large figures and dense geometric ornament around them."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-polyphemus",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Greek_vase_painting,_archaic_or_geometric,_Polyphemus,_Odysseus,_AM_Argos,_Argm09.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+        ]
+      },
+      {
+        "id": "arg-lerna-figurine",
+        "foundAt": "lerna",
+        "findSpot": null,
+        "name": {
+          "ru": "Неолитическая фигурка из Лерны",
+          "en": "Neolithic figurine from Lerna"
+        },
+        "dating": {
+          "ru": "5800–5300 гг. до н. э.",
+          "en": "5800–5300 BC"
+        },
+        "material": {
+          "ru": "Глина",
+          "en": "Clay"
+        },
+        "summary": {
+          "ru": "Одно из древнейших изображений человека в Европе.",
+          "en": "One of the oldest images of the human body in Europe."
+        },
+        "description": {
+          "ru": [
+            "Глиняная женская фигурка неолитического времени из Лерны — одно из древнейших скульптурных изображений человека в Европе. Она стоит в «зале Лерны», где собраны находки раскопок Джона Каски."
+          ],
+          "en": [
+            "A Neolithic clay female figurine from Lerna, one of the oldest sculpted images of the human body in Europe. It is shown in the Lerna room with finds from John Caskey's excavations."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-lerna-figurine",
+            "credit": {
+              "author": "Mary Harrsch",
+              "license": "CC BY 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Clay_female_figurine_from_Lerna_Neolithic_Period_5800-5300_BCE_Archaeological_Museum_of_Argos.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Caskey J. L. Excavations at Lerna // Hesperia 23–28 (1954–1959)."
+        ]
+      },
+      {
+        "id": "arg-wrestlers",
+        "foundAt": "argos",
+        "findSpot": null,
+        "name": {
+          "ru": "Геометрическая ваза с борцами",
+          "en": "Geometric vase with wrestlers"
+        },
+        "dating": {
+          "ru": "VIII в. до н. э.",
+          "en": "8th century BC"
+        },
+        "material": {
+          "ru": "Расписная керамика",
+          "en": "Painted pottery"
+        },
+        "summary": {
+          "ru": "Сцена борьбы в геометрическом стиле.",
+          "en": "A wrestling scene in the Geometric style."
+        },
+        "description": {
+          "ru": [
+            "Две схематичные фигуры, сцепившиеся в борьбе. Аргос был одним из главных центров геометрической керамики; здешние мастера любили сцены с людьми, лошадьми и водоплавающими птицами."
+          ],
+          "en": [
+            "Two schematic figures locked in a wrestling hold. Argos was a leading centre of Geometric pottery, and its painters favoured scenes of people, horses and waterbirds."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-wrestlers",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Greek_geometric_pottery,_8th_century_BC,_wrestlers,_AM_Argos,_Argm04.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+        ]
+      },
+      {
+        "id": "arg-kourotrophos",
+        "foundAt": "argos",
+        "findSpot": null,
+        "name": {
+          "ru": "Микенская фигурка с младенцем",
+          "en": "Mycenaean figurine with a child"
+        },
+        "dating": {
+          "ru": "Поздний бронзовый век",
+          "en": "Late Bronze Age"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Курофорос — «кормилица» с ребёнком на руках.",
+          "en": "A kourotrophos, a nurse holding a child."
+        },
+        "description": {
+          "ru": [
+            "Маленькая фигурка типа «фи» с ребёнком на руках — курофорос, «кормилица». Такие статуэтки клали в детские погребения и ставили в святилищах."
+          ],
+          "en": [
+            "A small phi-type figurine holding a child: a kourotrophos, or nurse. Such statuettes were placed in children's graves and in shrines."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-kourotrophos",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Mycenaean_figurine_with_baby,_small_terracotta,_late_Bronze_Age,_AM_Argos,_Argm01.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
+        ]
+      },
+      {
+        "id": "arg-dance",
+        "foundAt": "argos",
+        "findSpot": null,
+        "name": {
+          "ru": "Хоровод",
+          "en": "Round dance"
+        },
+        "dating": {
+          "ru": "Геометрика или архаика",
+          "en": "Geometric or Archaic"
+        },
+        "material": {
+          "ru": "Терракота",
+          "en": "Terracotta"
+        },
+        "summary": {
+          "ru": "Трое танцуют вокруг четвёртой фигуры.",
+          "en": "Three dancers circle a fourth figure."
+        },
+        "description": {
+          "ru": [
+            "Маленькая терракотовая группа: трое танцуют в кругу вокруг четвёртой фигуры. Хороводы — частая тема раннего греческого искусства, связанная с праздниками в честь богов."
+          ],
+          "en": [
+            "A small terracotta group: three dancers circle a fourth figure. Round dances are a common theme of early Greek art, tied to festivals for the gods."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-dance",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Small_terracotta,_geometric_or_archaic,_circular_dance,_AM_Argos,_Argm07.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+        ]
+      },
+      {
+        "id": "arg-sophocles",
+        "foundAt": "argos",
+        "findSpot": null,
+        "name": {
+          "ru": "Голова Софокла",
+          "en": "Head of Sophocles"
+        },
+        "dating": {
+          "ru": "Римское время",
+          "en": "Roman"
+        },
+        "material": {
+          "ru": "Мрамор",
+          "en": "Marble"
+        },
+        "summary": {
+          "ru": "Римский портрет великого трагика.",
+          "en": "A Roman portrait of the great tragedian."
+        },
+        "description": {
+          "ru": [
+            "Мраморная голова, по-видимому от римской статуи или бюста, — портрет трагика Софокла по греческому образцу. Портреты знаменитых поэтов украшали театры, библиотеки и дома римского Аргоса."
+          ],
+          "en": [
+            "A marble head, apparently from a Roman statue or bust, portraying the tragedian Sophocles after a Greek model. Portraits of famous poets adorned the theatres, libraries and houses of Roman Argos."
+          ]
+        },
+        "photos": [
+          {
+            "asset": "arg-sophocles",
+            "credit": {
+              "author": "Zde",
+              "license": "CC BY-SA 4.0",
+              "source": "https://commons.wikimedia.org/wiki/File:Head_of_Sophocles,_AM_Argos,_Argm11.jpg"
+            }
+          }
+        ],
+        "bibliography": [
+          "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+        ]
+      }
+    ]
+  }
+]
