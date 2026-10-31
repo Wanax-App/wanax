@@ -93,6 +93,12 @@ struct SiteBrowser: View {
                         Section {
                             ForEach(sites) { site in
                                 NavigationLink(value: site) { SiteListRow(site: site) }
+                                // Every feature on the map is listed under its site, numbered as on the plan.
+                                ForEach(Array(store.features(of: site).enumerated()), id: \.element.id) { index, feature in
+                                    NavigationLink(value: feature) {
+                                        FeatureListRow(number: index + 1, site: feature)
+                                    }
+                                }
                             }
                         } header: {
                             Text(period.title)
@@ -121,6 +127,31 @@ struct SiteBrowser: View {
     /// Every site and feature, in either language or Greek.
     private var results: [Site] {
         store.sites.filter { $0.matches(query) }
+    }
+}
+
+/// Indented row for a feature under its site in the full list.
+struct FeatureListRow: View {
+    let number: Int
+    let site: Site
+
+    var body: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            Text("\(number)")
+                .font(.display(15, relativeTo: .subheadline))
+                .foregroundStyle(.secondary)
+                .frame(width: 22, alignment: .trailing)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(site.name.resolved)
+                    .font(.display(17, relativeTo: .body))
+                Text(String(localized: site.kind.title) + " · " + site.dating.resolved)
+                    .font(.detail)
+                    .foregroundStyle(.secondary)
+                    .lineLimit(2)
+            }
+        }
+        .padding(.leading, 50)
+        .padding(.vertical, 2)
     }
 }
 

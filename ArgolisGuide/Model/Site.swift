@@ -131,23 +131,27 @@ struct Site: Codable, Identifiable, Hashable {
     let unesco: Bool
     /// Secondary points; their map labels appear only when zoomed in.
     let minor: Bool
-    /// Asset name when the photo is shared with another entry.
-    let image: String?
-    let photo: PhotoCredit?
+    let photos: [SitePhotoInfo]
+    /// Scholarly sources for the text, as full citations.
+    let bibliography: [String]?
 
     var coordinate: CLLocationCoordinate2D {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
     }
-
-    /// Asset catalog name of the site photo.
-    var photoAsset: String { image ?? "photo-\(id)" }
 }
 
-/// Attribution for a Wikimedia Commons photo; the licences require author, licence and a link.
+struct SitePhotoInfo: Codable, Hashable {
+    /// Asset catalog name.
+    let asset: String
+    let credit: PhotoCredit
+}
+
+/// Photo attribution. Wikimedia Commons licences require author, licence and a link;
+/// the owner's own photos carry only the author.
 struct PhotoCredit: Codable, Hashable {
     let author: String
-    let license: String
-    let source: URL
+    let license: String?
+    let source: URL?
 }
 
 /// Loads the bundled guide data once.

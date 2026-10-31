@@ -28,6 +28,7 @@ struct SiteDetailView: View {
                 featureList
                 highlights
                 directionsButton
+                bibliography
             }
             .padding(.bottom, 48)
         }
@@ -36,13 +37,25 @@ struct SiteDetailView: View {
     }
 
     @ViewBuilder private var photo: some View {
-        if let credit = site.photo {
-            VStack(alignment: .leading, spacing: 6) {
-                SitePhoto(site: site)
-                    .aspectRatio(4 / 3, contentMode: .fit)
-                PhotoCreditLine(credit: credit)
-                    .padding(.horizontal, 20)
+        if !site.photos.isEmpty {
+            PhotoGallery(photos: site.photos)
+        }
+    }
+
+    /// Sources for the text, in a smaller face, as at the end of a catalogue entry.
+    @ViewBuilder private var bibliography: some View {
+        if let sources = site.bibliography, !sources.isEmpty {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("Literature")
+                    .font(.sectionTitle)
+                ForEach(sources, id: \.self) { source in
+                    Text(source)
+                        .font(.detail)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
             }
+            .padding(.horizontal, 20)
         }
     }
 
@@ -173,10 +186,10 @@ struct PlanNumber: View {
     var body: some View {
         Text("\(number)")
             .font(.display(12, semibold: true, relativeTo: .caption))
-            .foregroundStyle(.white)
+            .foregroundStyle(Color(uiColor: .systemBackground))
             .frame(width: 24, height: 24)
-            .background(Circle().fill(.black))
-            .overlay(Circle().strokeBorder(.white, lineWidth: 1.5))
+            .background(Circle().fill(Color.primary))
+            .overlay(Circle().strokeBorder(Color(uiColor: .systemBackground), lineWidth: 1.5))
             .frame(width: 44, height: 44)
             .contentShape(Rectangle())
     }

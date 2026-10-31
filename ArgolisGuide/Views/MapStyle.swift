@@ -24,11 +24,11 @@ extension MKCoordinateRegion {
 
 extension View {
     /// Apple Maps has no black-and-white style, so the standard map is desaturated and its
-    /// contrast raised so roads, coast and relief read clearly.
+    /// contrast raised a little so roads, coast and relief read clearly.
     func monochromeMap() -> some View {
         mapStyle(.standard(elevation: .realistic, emphasis: .automatic, pointsOfInterest: .excludingAll, showsTraffic: false))
             .grayscale(1)
-            .contrast(1.45)
+            .contrast(1.15)
     }
 }
 
@@ -48,7 +48,7 @@ struct GuideMap: View {
             UserAnnotation()
             ForEach(visibleSites) { site in
                 Marker(site.name.resolved, monogram: Text(site.kind.sign.glyph), coordinate: site.coordinate)
-                    .tint(site.parent == nil ? Color.black : Color.gray)
+                    .tint(Color.primary)
                     .tag(site.id)
             }
         }

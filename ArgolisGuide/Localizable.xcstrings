@@ -2,6 +2,7 @@
   "sourceLanguage": "en",
   "strings": {
     " · ": {},
+    "%lld": {},
     "%lld features": {
       "localizations": {
         "en": {
@@ -60,6 +61,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Агора"
+          }
+        }
+      }
+    },
+    "Archaeological guide": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Археологический путеводитель"
           }
         }
       }
@@ -336,8 +347,17 @@
         }
       }
     },
+    "Literature": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Литература"
+          }
+        }
+      }
+    },
     "Map": {
-      "extractionState": "stale",
       "localizations": {
         "ru": {
           "stringUnit": {
@@ -413,6 +433,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Дворец"
+          }
+        }
+      }
+    },
+    "Photo: %@": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фото: %@"
           }
         }
       }
@@ -606,7 +636,8 @@
           }
         }
       }
-    }
+    },
+    "·": {}
   },
   "version": "1.0"
 }
