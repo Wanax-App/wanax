@@ -144,6 +144,8 @@ struct FeatureListRow: View {
                 .font(.display(15, relativeTo: .subheadline))
                 .foregroundStyle(.secondary)
                 .frame(width: 22, alignment: .trailing)
+            SiteThumbnail(site: site, size: 40)
+                .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] }
             VStack(alignment: .leading, spacing: 2) {
                 Text(site.name.resolved)
                     .font(.display(17, relativeTo: .body))
@@ -153,7 +155,7 @@ struct FeatureListRow: View {
                     .lineLimit(2)
             }
         }
-        .padding(.leading, 50)
+        .padding(.leading, 30)
         .padding(.vertical, 2)
     }
 }

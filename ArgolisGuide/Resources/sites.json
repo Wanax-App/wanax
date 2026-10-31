@@ -186,22 +186,6 @@
     "minor": false,
     "photos": [
       {
-        "asset": "own-tiryns-walls",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      },
-      {
-        "asset": "own-tiryns-west-stair",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      },
-      {
         "asset": "photo-tiryns",
         "credit": {
           "author": "Zde",
@@ -631,14 +615,6 @@
     "unesco": false,
     "minor": true,
     "photos": [
-      {
-        "asset": "own-larisa-mycenaean-wall",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      },
       {
         "asset": "photo-larisa",
         "credit": {
@@ -1913,16 +1889,7 @@
     },
     "unesco": false,
     "minor": true,
-    "photos": [
-      {
-        "asset": "own-tiryns-gallery",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      }
-    ],
+    "photos": [],
     "bibliography": [
       "Schliemann H. Tiryns: Der prähistorische Palast der Könige von Tiryns. Leipzig, 1886.",
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930."
@@ -2047,16 +2014,7 @@
     },
     "unesco": false,
     "minor": true,
-    "photos": [
-      {
-        "asset": "own-tiryns-west-stair",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      }
-    ],
+    "photos": [],
     "bibliography": [
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930."
     ]
@@ -2137,16 +2095,7 @@
     },
     "unesco": false,
     "minor": true,
-    "photos": [
-      {
-        "asset": "own-tiryns-tholos",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      }
-    ],
+    "photos": [],
     "bibliography": [
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976.",
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
@@ -2188,32 +2137,7 @@
     },
     "unesco": false,
     "minor": true,
-    "photos": [
-      {
-        "asset": "own-argos-agora-1",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      },
-      {
-        "asset": "own-argos-agora-2",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      },
-      {
-        "asset": "own-argos-agora-3",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      }
-    ],
+    "photos": [],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996.",
@@ -2348,24 +2272,7 @@
     },
     "unesco": false,
     "minor": true,
-    "photos": [
-      {
-        "asset": "own-aspis-1",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      },
-      {
-        "asset": "own-aspis-2",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      }
-    ],
+    "photos": [],
     "bibliography": [
       "Vollgraff W. Fouilles d'Argos // Bulletin de correspondance hellénique 30 (1906).",
       "Philippa-Touchais A., Touchais G., Voutsaki S., Wright J. (eds.) Mesohelladika: La Grèce continentale au Bronze Moyen. Athènes, 2010 (BCH Supplément 52).",
@@ -2420,16 +2327,7 @@
     },
     "unesco": false,
     "minor": true,
-    "photos": [
-      {
-        "asset": "own-deiras-tomb",
-        "credit": {
-          "author": "Oleg Zorin",
-          "license": null,
-          "source": null
-        }
-      }
-    ],
+    "photos": [],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Deshayes J. Argos: les fouilles de la Deiras. Paris, 1966.",
