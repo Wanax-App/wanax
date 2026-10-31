@@ -28,7 +28,6 @@ struct SiteDetailView: View {
                 plan
                 featureList
                 FindsInMuseums(exhibits: store.exhibits(foundAt: site))
-                highlights
                 directionsButton
                 LiteratureList(sources: site.bibliography ?? [])
             }
