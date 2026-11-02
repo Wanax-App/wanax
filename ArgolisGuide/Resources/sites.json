@@ -21,14 +21,16 @@
     },
     "description": {
       "ru": [
-        "Низкий холм у карстовых источников Мили на западном берегу залива, у подножия горы Понтинос. Люди жили здесь с неолита до микенского времени, и слои поселения поднялись на несколько метров.",
-        "Главный период — ранний бронзовый век, около 2500–2200 гг. до н. э.: поселение обнесли стеной с башнями и построили «Дом черепиц». После его пожара место накрыли курганом; в следующем периоде появилась иная культура, которую связывают с переменами по всей Греции около 2200 г. до н. э.",
-        "В среднем бронзовом веке здесь хоронили в шахтовых могилах — предшественницах микенских. В мифах болота Лерны — логово Гидры, убитой Гераклом, а источник Амимоны связан с мифом о Данаидах. Раскопки Джона Каски в 1952–1958 годах сделали Лерну опорным памятником для хронологии раннего бронзового века."
+        "Лерна — многослойное поселение (телль) у карстовых источников Мили на западном берегу Арголидского залива. Раскопки Дж. Каски (Американская школа, 1952–1958) выделили последовательность фаз Лерна I–VII от неолита до позднеэлладского времени; эта стратиграфия стала опорной для относительной хронологии раннего и среднего бронзового века материковой Греции.",
+        "В фазе Лерна III (EH II, около 2500–2200 гг. до н. э.) поселение было обнесено стеной с полукруглыми башнями, а в центре возведён «Дом черепиц» — так называемый коридорный дом размером около 25 × 12 м с черепичной кровлей. Из него происходят сотни глиняных пломб с оттисками печатей, свидетельствующих о централизованном контроле над запасами — до появления дворцов.",
+        "Пожар «Дома черепиц» и последующее сооружение над ним кургана маркируют конец EH II. Фаза Лерна IV (EH III) отличается новой архитектурой (апсидальные дома) и керамикой; её начало часто связывают с кризисом и сменой населения около 2200 г. до н. э., хотя масштаб миграций дискуссионен. Среднеэлладская Лерна V дала шахтовые могилы, сравниваемые с ранними погребениями Микен.",
+        "В мифологии Лерна — место обитания Гидры, побеждённой Гераклом, а источник Амимоны связан с преданием о Данаидах (Paus. II.36–37). Результаты раскопок изданы в серии Lerna (Princeton), см. особенно Wiencke 2000."
       ],
       "en": [
-        "A low mound by the karst springs of Myloi on the west shore of the gulf, at the foot of Mount Pontinos. People lived here from the Neolithic to Mycenaean times, and the layers of settlement rose several metres.",
-        "Its key period is the Early Bronze Age, about 2500–2200 BC: the settlement was walled with towers and the House of the Tiles was built. After it burned the spot was covered by a mound; a different culture followed, linked with changes across Greece around 2200 BC.",
-        "In the Middle Bronze Age people were buried here in shaft graves, forerunners of those at Mycenae. In myth the marshes of Lerna were the lair of the Hydra slain by Heracles, and the spring of Amymone belongs to the story of the Danaids. John Caskey's excavations of 1952–1958 made Lerna a reference site for Early Bronze Age chronology."
+        "Lerna is a multi-period mound (tell) by the karst springs of Myloi on the west shore of the Argolic Gulf. J. Caskey's excavations (American School, 1952–1958) defined phases Lerna I–VII from the Neolithic to the Late Helladic; this stratigraphy became a reference for the relative chronology of the Early and Middle Bronze Age of mainland Greece.",
+        "In Lerna III (EH II, about 2500–2200 BC) the settlement was walled with semicircular towers, and the House of the Tiles was built in the centre: a so-called corridor house of about 25 × 12 m with a tiled roof. It yielded hundreds of clay sealings with seal impressions, evidence of central control over stores before the palaces.",
+        "The burning of the House of the Tiles and the mound raised over it mark the end of EH II. Lerna IV (EH III) has new architecture (apsidal houses) and pottery; its start is often linked to a crisis and a change of population around 2200 BC, though the scale of any migration is debated. Middle Helladic Lerna V produced shaft graves compared with the early burials at Mycenae.",
+        "In myth Lerna is the home of the Hydra slain by Heracles, and the spring of Amymone belongs to the story of the Danaids (Paus. II.36–37). The excavation is published in the Lerna series (Princeton); see especially Wiencke 2000."
       ]
     },
     "highlights": {
@@ -58,7 +60,9 @@
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Caskey J. L. Excavations at Lerna // Hesperia 23–28 (1954–1959).",
-      "Wiencke M. H. Lerna IV: The Architecture, Stratification, and Pottery of Lerna III. Princeton, 2000."
+      "Shaw J. W. The Early Helladic II Corridor House: Development and Form // American Journal of Archaeology 91 (1987).",
+      "Wiencke M. H. Lerna IV: The Architecture, Stratification, and Pottery of Lerna III. Princeton, 2000.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
     ]
   },
   {
@@ -83,18 +87,18 @@
     },
     "description": {
       "ru": [
-        "Микены стоят на скалистом холме около 280 м над морем, между горами Профитис-Илиас и Сара, у северо-восточного края Аргосской равнины. Отсюда контролировались дорога к Коринфскому перешейку и перевалы на север. Люди жили на холме с неолита, но расцвет пришёлся на поздний бронзовый век: в XIV–XIII вв. до н. э. Микены были одним из главных дворцовых центров Греции, и по ним всю культуру той эпохи называют микенской.",
-        "Около 1350 г. до н. э. вершину обнесли первой киклопической стеной. Около 1250 г. до н. э. стены расширили на запад, включив в цитадель Круг могил А и построив Львиные ворота; в конце XIII в. их продлили на северо-восток, чтобы закрыть подземную цистерну. Длина стен около 900 м, толщина местами больше 7 м.",
-        "Внутри стен — дворец на вершине, Культовый центр, дома и склады; за стенами — Круг могил Б, девять толосных гробниц, жилые кварталы и мастерские. Около 1200 г. до н. э. дворец сгорел; поселение продолжало жить, но прежнего значения уже не имело. В 468 г. до н. э. Микены разрушил Аргос; в эллинистическое время здесь снова был небольшой город.",
-        "Для греков Микены — город Агамемнона, предводителя похода на Трою; Гомер называет их «златообильными». Павсаний во II в. н. э. видел здесь Львиные ворота и «сокровищницы» Атрея и его сыновей. Раскопки начал Генрих Шлиман в 1876 году; потом работали Христос Цунтас, британские экспедиции Алана Уэйса и греческие археологи Георгий Милонас и Спирос Яковидис.",
-        "С 1999 года Микены вместе с Тиринфом входят в список Всемирного наследия ЮНЕСКО. Сокровища шахтовых могил хранятся в Национальном археологическом музее в Афинах, остальные находки — в музее у входа на раскопки."
+        "Микены (греч. Μυκῆναι) — укреплённый дворцовый центр позднего бронзового века на северо-восточной окраине Аргосской равнины, на скалистом холме (около 278 м) между горами Профитис-Илиас и Сара. Местоположение позволяло контролировать сухопутные пути от Коринфского перешейка в Арголиду. Слои заселения прослеживаются с неолита и раннеэлладского периода, однако как центр регионального значения Микены выделяются в конце среднеэлладского — начале позднеэлладского периода (около 1650–1500 гг. до н. э.), что документируют погребения Круга Б и Круга А.",
+        "Монументальная история цитадели обычно делится на три строительные фазы. Первая киклопическая стена возведена в LH IIIA2 (около 1350 г. до н. э.); в LH IIIB1 (около 1250 г.) периметр расширен к западу и югу, при этом Круг могил А включён в стены, а сооружены Львиные ворота и Северные ворота; в LH IIIB2 (около 1200 г.) северо-восточное расширение охватило подземный водоисточник. Общая длина стен около 900 м, толщина 5,5–7,5 м. Ко времени LH IIIB относятся дворцовый комплекс на вершине с мегароном, Культовый центр на юго-западном склоне и комплекс зданий за стенами («Дом торговца маслом», «Дом сфинксов» и др.), давших таблички линейного письма Б.",
+        "Дворцовая экономика Микен, судя по табличкам и печатям, была сходна с пилосской и кносской: централизованный учёт продуктов, шерсти, масла, пряностей и ремесленного производства. Внешние связи засвидетельствованы импортом слоновой кости, стекла, янтаря и восточных печатей. Около 1200 г. до н. э. (конец LH IIIB2) цитадель пострадала от разрушений и пожара; в LH IIIC жизнь продолжалась в меньшем масштабе, а «Дом граната» и «Гранарий» относятся к постдворцовой фазе.",
+        "В историческое время Микены — небольшой полис, участвовавший в Греко-персидских войнах (микенцы упомянуты на Змеиной колонне в Дельфах). Около 468 г. до н. э. город разрушен Аргосом (Diod. XI.65). Эллинистическое поселение III–II вв. до н. э. восстановило укрепления и храм Афины на вершине. Павсаний (II.16.5–7) видел Львиные ворота и подземные «сокровищницы» Атрея и его сыновей.",
+        "Научные раскопки начаты Генрихом Шлиманом в 1876 г.; затем работали Христос Цунтас (1884–1902), британские экспедиции А. Уэйса (1920–1923, 1939, 1950–1957), Г. Милонас (с 1958) и С. Яковидис, а Культовый центр исследован У. Тейлором. Атлас памятника (Iakovidis et al. 2003) остаётся основным справочником по топографии. В 1999 г. Микены и Тиринф включены в список Всемирного наследия ЮНЕСКО."
       ],
       "en": [
-        "Mycenae stands on a rocky hill about 280 m above sea level between Mount Profitis Ilias and Mount Sara, at the north-east edge of the Argive plain. It controlled the road to the Isthmus of Corinth and the passes to the north. The hill was inhabited from the Neolithic, but its prime came in the Late Bronze Age: in the 14th–13th centuries BC Mycenae was one of the main palace centres of Greece, and the whole culture of the age is named Mycenaean after it.",
-        "Around 1350 BC the summit was enclosed by a first Cyclopean wall. Around 1250 BC the walls were extended west to take in Grave Circle A, and the Lion Gate was built; in the late 13th century they were extended north-east to enclose the underground cistern. The circuit is about 900 m long and in places more than 7 m thick.",
-        "Inside the walls are the palace on the summit, the Cult Centre, houses and storerooms; outside are Grave Circle B, nine tholos tombs, houses and workshops. Around 1200 BC the palace burned; the settlement lived on but never regained its importance. Argos destroyed Mycenae in 468 BC; in the Hellenistic period a small town stood here again.",
-        "For the Greeks Mycenae was the city of Agamemnon, leader of the expedition against Troy; Homer calls it \"rich in gold\". In the 2nd century AD Pausanias saw the Lion Gate and the \"treasuries\" of Atreus and his sons. Heinrich Schliemann began excavating in 1876; Christos Tsountas, the British expeditions of Alan Wace and the Greek archaeologists George Mylonas and Spyros Iakovidis followed.",
-        "Since 1999 Mycenae and Tiryns have been a UNESCO World Heritage Site. The Shaft Grave treasures are in the National Archaeological Museum in Athens; the other finds are in the museum by the site entrance."
+        "Mycenae (Gk. Μυκῆναι) is a fortified Late Bronze Age palace centre at the north-east edge of the Argive plain, on a rocky hill (about 278 m) between Mount Profitis Ilias and Mount Sara, commanding the overland routes from the Isthmus into the Argolid. Occupation is traced from the Neolithic and Early Helladic, but Mycenae emerges as a regional centre at the end of the Middle Helladic and start of the Late Helladic (about 1650–1500 BC), as Grave Circles B and A document.",
+        "The citadel's monumental history is usually divided into three building phases. The first Cyclopean wall dates to LH IIIA2 (about 1350 BC); in LH IIIB1 (about 1250 BC) the circuit was extended west and south, taking in Grave Circle A, and the Lion Gate and North Gate were built; in LH IIIB2 (about 1200 BC) a north-east extension enclosed the underground water source. The walls are about 900 m long and 5.5–7.5 m thick. To LH IIIB belong the summit palace with its megaron, the Cult Centre on the south-west slope, and the group of buildings outside the walls (House of the Oil Merchant, House of the Sphinxes and others) that yielded Linear B tablets.",
+        "Tablets and sealings show a palatial economy like those of Pylos and Knossos: central accounting of foodstuffs, wool, oil, spices and craft production. External contacts are attested by imported ivory, glass, amber and Near Eastern seals. Around 1200 BC (end of LH IIIB2) the citadel suffered destruction and fire; in LH IIIC life went on at a reduced scale, and the House of the Pomegranate and the Granary belong to the post-palatial phase.",
+        "In historical times Mycenae was a small polis that fought in the Persian Wars (the Mycenaeans are named on the Serpent Column at Delphi). Argos destroyed it around 468 BC (Diod. XI.65). A Hellenistic settlement of the 3rd–2nd centuries BC restored the walls and the temple of Athena on the summit. Pausanias (II.16.5–7) saw the Lion Gate and the underground \"treasuries\" of Atreus and his sons.",
+        "Scientific excavation began with Heinrich Schliemann in 1876, followed by Christos Tsountas (1884–1902), the British expeditions of A. Wace (1920–1923, 1939, 1950–1957), G. Mylonas (from 1958) and S. Iakovidis; W. Taylour excavated the Cult Centre. The site atlas (Iakovidis et al. 2003) remains the main reference for its topography. Mycenae and Tiryns were inscribed on the UNESCO World Heritage List in 1999."
       ]
     },
     "highlights": {
@@ -127,11 +131,13 @@
     ],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
+      "Diodorus Siculus. Library of History XI.65.",
       "Schliemann H. Mykenae: Bericht über meine Forschungen und Entdeckungen in Mykenae und Tiryns. Leipzig, 1878.",
       "Wace A. J. B. Mycenae: An Archaeological History and Guide. Princeton, 1949.",
       "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966.",
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003.",
-      "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
+      "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002.",
+      "French E., Shelton K. Early Palatial Mycenae // Dakouri-Hild A., Sherratt S. (eds.) Autochthon. Oxford, 2005."
     ]
   },
   {
@@ -156,16 +162,18 @@
     },
     "description": {
       "ru": [
-        "Тиринф стоит на низком известняковом холме длиной около 300 м, всего на два десятка метров выше равнины. В бронзовом веке берег залива проходил ближе, и крепость охраняла выход Аргосской равнины к морю.",
-        "Люди жили здесь с неолита. В раннем бронзовом веке на вершине стояло большое круглое здание диаметром около 28 м. В XIV–XIII вв. до н. э. холм обнесли киклопическими стенами и несколько раз их расширяли: верхняя цитадель с дворцом, средняя и нижняя.",
-        "Около 1200 г. до н. э. дворец был разрушен, вероятно землетрясением и пожаром. Но Тиринф — один из немногих микенских центров, где жизнь сразу продолжилась: в XII в. до н. э. нижний город и нижняя цитадель были застроены заново.",
-        "Гомер называет его «крепкостенным Тиринфом», а Павсаний ставил его стены в один ряд с египетскими пирамидами. По мифу их сложили киклопы для царя Прета; с Тиринфом связывали и Геракла. Раскопки начали Генрих Шлиман и Вильгельм Дёрпфельд в 1884–1885 годах; затем работал Немецкий археологический институт — Курт Мюллер, Клаус Килиан, Йозеф Маран. С 1999 года Тиринф входит в список ЮНЕСКО вместе с Микенами."
+        "Тиринф (греч. Τίρυνς) расположен на низком известняковом гребне длиной около 300 м и высотой около 26 м над уровнем моря у юго-восточного края Аргосской равнины. В бронзовом веке береговая линия Арголидского залива проходила ближе к холму, и цитадель контролировала выход равнины к морю. Заселение прослеживается с неолита.",
+        "В раннеэлладском II периоде на вершине стояло монументальное круглое здание (так называемый Rundbau) диаметром около 28 м — одна из крупнейших построек EH II в Эгеиде; его функция (склад, резиденция или укрепление) обсуждается. В LH IIIA–IIIB холм поэтапно обнесён киклопическими стенами: верхняя цитадель с дворцом, средняя и нижняя цитадели. Последнее расширение (LH IIIB2) включало галереи с ложным сводом в восточной и южной стенах и подземные ходы (сиринги) к источникам за пределами стен.",
+        "Дворец верхней цитадели даёт наиболее полный план микенского дворцового комплекса: система пропилеев, дворы и большой мегарон с очагом и тронным местом у восточной стены; от росписей сохранились процессия женщин, сцена охоты на кабана и расписные полы с морскими мотивами. Около 1200 г. до н. э. дворец разрушен, по-видимому землетрясением и пожаром; к этому же времени относятся паводковые наносы в нижнем городе, вызвавшие сооружение плотины на востоке (Zangger 1994).",
+        "Тиринф — ключевой памятник для понимания постдворцовой эпохи: раскопки К. Килиана в нижней цитадели (1976–1983) и последующие работы Й. Марана показали, что в LH IIIC поселение было перепланировано и, вероятно, даже выросло; на месте мегарона появилась узкая постройка, интерпретируемая как правительственное здание или храм. Гомер упоминает «крепкостенный Тиринф» (Il. II.559), Павсаний сравнивает его стены с египетскими пирамидами (IX.36.5).",
+        "Раскопки начаты Г. Шлиманом и В. Дёрпфельдом в 1884–1885 гг.; с начала XX в. исследования ведёт Немецкий археологический институт в Афинах (К. Мюллер, К. Килиан, Й. Маран). С 1999 г. памятник в списке ЮНЕСКО."
       ],
       "en": [
-        "Tiryns stands on a low limestone hill about 300 m long, only some twenty metres above the plain. In the Bronze Age the shore of the gulf was closer, and the citadel guarded the Argive plain's outlet to the sea.",
-        "People lived here from the Neolithic. In the Early Bronze Age a large round building about 28 m across stood on the summit. In the 14th–13th centuries BC the hill was enclosed by Cyclopean walls, extended several times: the upper citadel with the palace, the middle and the lower citadel.",
-        "Around 1200 BC the palace was destroyed, probably by earthquake and fire. Yet Tiryns is one of the few Mycenaean centres where life went straight on: in the 12th century BC the lower town and lower citadel were built up anew.",
-        "Homer calls it \"walled Tiryns\", and Pausanias ranked its walls with the pyramids of Egypt. In myth the Cyclopes built them for King Proetus, and Heracles too was linked with Tiryns. Heinrich Schliemann and Wilhelm Dörpfeld began excavating in 1884–1885; the German Archaeological Institute followed, with Kurt Müller, Klaus Kilian and Joseph Maran. Since 1999 Tiryns has been a UNESCO site together with Mycenae."
+        "Tiryns (Gk. Τίρυνς) lies on a low limestone ridge about 300 m long and some 26 m above sea level at the south-east edge of the Argive plain. In the Bronze Age the shoreline of the Argolic Gulf ran closer to the hill, and the citadel controlled the plain's outlet to the sea. Occupation goes back to the Neolithic.",
+        "In Early Helladic II the summit carried a monumental round building (the Rundbau), about 28 m across, one of the largest EH II structures in the Aegean; its function (storehouse, residence or fortification) is debated. In LH IIIA–IIIB the hill was enclosed in stages by Cyclopean walls: the upper citadel with the palace, the middle and the lower citadel. The last extension (LH IIIB2) included the corbel-vaulted galleries in the east and south walls and the underground passages (syringes) to springs outside the walls.",
+        "The palace of the upper citadel gives the most complete plan of a Mycenaean palatial complex: a sequence of propylaea, courts and a great megaron with hearth and a throne emplacement against the east wall; surviving paintings include a procession of women, a boar hunt and painted floors with marine motifs. Around 1200 BC the palace was destroyed, apparently by earthquake and fire; flood deposits in the lower town of the same date led to the building of the dam to the east (Zangger 1994).",
+        "Tiryns is the key site for the post-palatial era: K. Kilian's excavations in the lower citadel (1976–1983) and later work by J. Maran showed that in LH IIIC the settlement was replanned and may even have grown; a narrow building interpreted as a seat of government or a temple was set up over the megaron. Homer speaks of \"walled Tiryns\" (Il. II.559), and Pausanias compares its walls with the pyramids of Egypt (IX.36.5).",
+        "H. Schliemann and W. Dörpfeld began excavating in 1884–1885; since the early 20th century the German Archaeological Institute at Athens has led research (K. Müller, K. Kilian, J. Maran). The site has been on the UNESCO list since 1999."
       ]
     },
     "highlights": {
@@ -199,6 +207,7 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Schliemann H. Tiryns: Der prähistorische Palast der Könige von Tiryns. Leipzig, 1886.",
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930.",
+      "Kilian K. Ausgrabungen in Tiryns 1976–1983 // Archäologischer Anzeiger (1978–1988).",
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010.",
       "Zangger E. Landscape Changes around Tiryns during the Bronze Age // American Journal of Archaeology 98 (1994)."
     ]
@@ -225,14 +234,16 @@
     },
     "description": {
       "ru": [
-        "Акрополь Мидеи стоит на крутом коническом холме высотой около 270 м у восточного края равнины. С вершины видны Тиринф, Аргос и залив. Вместе с Микенами и Тиринфом это одна из трёх великих микенских крепостей Арголиды; по преданию, её укрепил Персей.",
-        "Киклопические стены длиной около 450 м охватывают вершину и террасы на склоне; входы — Восточные и Западные ворота. На нижних террасах раскопаны мегарон и святилище. Около 1200 г. до н. э. крепость сильно пострадала, вероятно от землетрясения и пожара.",
-        "Первые раскопки провёл Аксель Перссон в 1939 году; с 1983 года здесь работают греческо-шведские экспедиции Кати Демакопулу и Пауля Острёма. Некрополь Мидеи — Дендра — лежит в долине у подножия."
+        "Мидея — укреплённый акрополь на крутом коническом холме (около 270 м) у восточного края Аргосской равнины, над деревнями Дендра и Мидея; вместе с Микенами и Тиринфом входит в триаду крупнейших микенских цитаделей Арголиды. Античная традиция связывала основание или укрепление Мидеи с Персеем (Paus. II.25.9).",
+        "Ранние находки относятся к раннеэлладскому периоду (в 2006 г. выявлены остатки оборонительной системы EH II на верхнем акрополе); микенская цитадель с киклопическими стенами общей длиной около 450 м построена в LH IIIB. Входы — Восточные ворота с фланкирующим бастионом и Западные ворота с пандусом. На нижних террасах исследованы мастерские, жилые помещения и комплекс с мегароном и святилищем.",
+        "Цитадель разрушена в конце LH IIIB2, по всей видимости сейсмическим событием, сопровождавшимся пожаром: в слоях разрушения найдены скелеты погибших и обрушенные стены. Связь этого события с одновременными разрушениями Микен и Тиринфа обсуждается в рамках гипотезы о серии землетрясений конца XIII в. до н. э.",
+        "Первые раскопки провёл А. Перссон в 1939 г.; систематические исследования ведутся с 1983 г. греко-шведской экспедицией (К. Демакопулу, П. Острём, затем Г. Вальберг на нижних террасах). Некрополь Мидеи — Дендра — дал панцирь из Дендры и царский толос 1926 г."
       ],
       "en": [
-        "The acropolis of Midea crowns a steep conical hill about 270 m high at the east edge of the plain, with views of Tiryns, Argos and the gulf. With Mycenae and Tiryns it is one of the three great Mycenaean citadels of the Argolid; tradition says Perseus fortified it.",
-        "Cyclopean walls about 450 m long enclose the summit and the terraces on the slope; the entrances are the East and West Gates. A megaron and a shrine were excavated on the lower terraces. Around 1200 BC the citadel was badly damaged, probably by earthquake and fire.",
-        "Axel Persson made the first excavations in 1939; since 1983 Greek-Swedish expeditions led by Katie Demakopoulou and Paul Åström have worked here. Midea's cemetery, Dendra, lies in the valley below."
+        "Midea is a fortified acropolis on a steep conical hill (about 270 m) at the east edge of the Argive plain, above the villages of Dendra and Midea; with Mycenae and Tiryns it forms the triad of the largest Mycenaean citadels of the Argolid. Ancient tradition linked its founding or fortification with Perseus (Paus. II.25.9).",
+        "The earliest finds are Early Helladic (remains of an EH II defensive system were found on the upper acropolis in 2006); the Mycenaean citadel with Cyclopean walls about 450 m long was built in LH IIIB. The entrances are the East Gate, flanked by a bastion, and the West Gate with its ramp. Workshops, living quarters and a complex with a megaron and shrine have been excavated on the lower terraces.",
+        "The citadel was destroyed at the end of LH IIIB2, apparently by an earthquake accompanied by fire: the destruction layers held the skeletons of victims and collapsed walls. Whether this event is tied to the simultaneous destructions at Mycenae and Tiryns is discussed under the hypothesis of a series of earthquakes at the end of the 13th century BC.",
+        "A. Persson made the first excavations in 1939; systematic research has continued since 1983 under a Greek-Swedish expedition (K. Demakopoulou, P. Åström, later G. Walberg on the lower terraces). Midea's cemetery, Dendra, produced the Dendra panoply and the royal tholos of 1926."
       ]
     },
     "highlights": {
@@ -261,6 +272,8 @@
     ],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
+      "Persson A. W. The Royal Tombs at Dendra near Midea. Lund, 1931.",
+      "Demakopoulou K., Divari-Valakou N. Midea: Excavations on the Acropolis // Opuscula Atheniensia (series of reports since 1983).",
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ]
@@ -405,14 +418,12 @@
     },
     "description": {
       "ru": [
-        "Мост стоял на микенской дороге, связывавшей Тиринф и Микены с Эпидавром; дорогу проложили в XIII в. до н. э. Длина моста около 22 м, ширина у основания около 5,6 м, высота около 4 м; проезжая часть была достаточно широкой для колесницы.",
-        "Мост сложен насухо из крупных необработанных известняковых глыб; поток проходит под ним через узкий проём с ложным сводом шириной около метра.",
-        "Это один из древнейших мостов мира, которым до сих пор пользуются местные жители. Рядом — ещё несколько микенских мостов той же дороги, акрополь и толос Казармы."
+        "Мост у Казармы (Аркадико) — часть микенской дорожной сети LH IIIB, связывавшей Тиринф и Микены с Эпидавром и восточной Арголидой. Сооружение длиной около 22 м, шириной у основания около 5,6 м и высотой около 4 м сложено насухо из крупных необработанных известняковых блоков; водоток проходит через узкий проём с ложным (ступенчатым) сводом шириной около 1 м.",
+        "Ширина проезжей части (около 2,5 м) рассчитана на колёсный транспорт, что согласуется с представлением о дорогах как инструменте дворцового контроля над территорией. По трассе известны и другие мосты (у Аспрохомы и восточнее Аркадико), а также укреплённый холм Казарма с толосом раннемикенского времени. Систематическое описание сети — Jansen 2002; Hope Simpson, Hagel 2006."
       ],
       "en": [
-        "The bridge carried the Mycenaean road linking Tiryns and Mycenae with Epidaurus, built in the 13th century BC. It is about 22 m long, about 5.6 m wide at the base and about 4 m high; the roadway was wide enough for a chariot.",
-        "It is built without mortar of large rough limestone blocks; the stream passes beneath through a narrow corbelled opening about a metre wide.",
-        "It is one of the oldest bridges in the world still used by local people. Several more Mycenaean bridges of the same road, and the Kazarma acropolis and tholos, are nearby."
+        "The Kazarma (Arkadiko) bridge belongs to the LH IIIB road network linking Tiryns and Mycenae with Epidaurus and the eastern Argolid. About 22 m long, 5.6 m wide at the base and 4 m high, it is built dry of large unworked limestone blocks; the stream passes through a narrow corbelled opening about 1 m wide.",
+        "The roadway width (about 2.5 m) suits wheeled traffic, in keeping with the view of roads as an instrument of palatial control over territory. Other bridges are known on the same route (at Asprochoma and east of Arkadiko), together with the fortified Kazarma hill and its early Mycenaean tholos. The network is described systematically in Jansen 2002 and Hope Simpson, Hagel 2006."
       ]
     },
     "highlights": {
@@ -464,14 +475,16 @@
     },
     "description": {
       "ru": [
-        "Акрополь Кастраки на скалистом мысу у Толо, с бухтами по обе стороны. Люди жили здесь с раннего бронзового века; в микенское время Асина была важным портом. Гомер упоминает её в Каталоге кораблей среди городов, подвластных Диомеду.",
-        "Около 700 г. до н. э. Аргос разрушил Асину за помощь Спарте; её жители ушли в Мессению и основали там новую Асину. Мыс пустовал до эллинизма, когда здесь построили крепость; её стены видны и сегодня.",
-        "Раскопки 1922–1930 годов вели шведские археологи, среди них кронпринц Густав Адольф. Найденная здесь глиняная голова позднего микенского времени прозвана «царём Асины». Георгос Сеферис написал стихотворение «Царь Асины» (1940), отталкиваясь от одной строки Гомера."
+        "Асина — акрополь на мысу Кастраки у Толо, на восточном берегу Арголидского залива, с удобными бухтами по обе стороны. Поселение существовало с раннеэлладского периода; в микенское время это важный порт, упомянутый в Каталоге кораблей среди городов Диомеда (Il. II.560).",
+        "Слои позднеэлладского IIIC особенно показательны для постдворцовой эпохи: в одном из помещений найдено небольшое святилище с культовыми предметами, в том числе терракотовая голова, известная как «Дама (или Царь) из Асины». Микенские камерные гробницы на соседнем холме Барбуна дали богатый погребальный инвентарь.",
+        "Около 700 г. до н. э. Аргос разрушил Асину за поддержку Спарты; население переселилось в Мессению, где основало новую Асину (Paus. II.36.4–5; IV.14.3). Мыс пустовал до эллинистического времени, когда были возведены укрепления, хорошо сохранившиеся до сих пор.",
+        "Раскопки 1922–1930 гг. вела шведская экспедиция при участии кронпринца Густава Адольфа; публикация — Frödin, Persson 1938. Шведский институт в Афинах продолжил исследования во второй половине XX века."
       ],
       "en": [
-        "The acropolis of Kastraki on a rocky headland by Tolo, with bays on either side. People lived here from the Early Bronze Age; in Mycenaean times Asine was an important harbour. Homer lists it in the Catalogue of Ships among the towns ruled by Diomedes.",
-        "Around 700 BC Argos destroyed Asine for helping Sparta; its people went to Messenia and founded a new Asine there. The headland stayed empty until the Hellenistic period, when a fortress was built; its walls still stand.",
-        "Swedish archaeologists excavated in 1922–1930, among them Crown Prince Gustaf Adolf. A clay head of the late Mycenaean period found here is nicknamed the \"Lord of Asine\". George Seferis wrote \"The King of Asine\" (1940), starting from a single line of Homer."
+        "Asine is an acropolis on the Kastraki headland by Tolo, on the east shore of the Argolic Gulf, with sheltered bays on either side. It was settled from the Early Helladic period; in Mycenaean times it was an important harbour, listed in the Catalogue of Ships among the towns of Diomedes (Il. II.560).",
+        "Its LH IIIC levels are especially telling for the post-palatial era: a small shrine with cult objects was found in one room, including the terracotta head known as the Lady (or Lord) of Asine. Mycenaean chamber tombs on the nearby Barbouna hill yielded rich grave goods.",
+        "Around 700 BC Argos destroyed Asine for supporting Sparta; its people moved to Messenia and founded a new Asine there (Paus. II.36.4–5; IV.14.3). The headland lay empty until the Hellenistic period, when the well-preserved fortifications were built.",
+        "A Swedish expedition, joined by Crown Prince Gustaf Adolf, excavated in 1922–1930; the publication is Frödin, Persson 1938. The Swedish Institute at Athens continued work in the later 20th century."
       ]
     },
     "highlights": {
@@ -524,14 +537,14 @@
     },
     "description": {
       "ru": [
-        "Святилище Геры на террасах склона горы Эвбея, между Микенами и Аргосом. Здесь же было поселение бронзового века, а культ Геры засвидетельствован с геометрического времени; позже святилище стало главным для Аргоса.",
-        "Старый храм VII в. до н. э. стоял на верхней террасе; в 423 г. до н. э. он сгорел: жрица Хрисида уснула, оставив светильник у венков. Новый храм на средней террасе около 420 г. до н. э. построил Эвполем Аргосский; в нём стояла статуя Геры из золота и слоновой кости работы Поликлета, которую описал Павсаний.",
-        "Вокруг храмов — стои, зал для пиров, баня и гимнасий. К святилищу шла праздничная процессия из Аргоса; по Геродоту, во время такого праздника Клеобис и Битон сами впряглись в повозку матери-жрицы. Святилище раскопала Американская школа под руководством Чарльза Уолдстайна в 1890-х годах."
+        "Герайон — главное святилище Геры в Арголиде, на террасах южного склона горы Эвбея между Микенами и Аргосом. Под святилищем и вокруг него раскопано элладское поселение и некрополь Просимны (Blegen 1937); культ Геры документирован с геометрического периода, а монументализация святилища связывается с возвышением Аргоса.",
+        "Верхняя терраса несёт фундаменты Старого храма VII в. до н. э., сгоревшего в 423 г. до н. э. (Thuc. IV.133). На средней террасе около 420 г. до н. э. архитектор Эвполем Аргосский возвёл дорический периптер; в нём стояла хрисоэлефантинная статуя Геры работы Поликлета (Paus. II.17.4). Архитектура классического храма подробно разобрана в Pfaff 2003.",
+        "Комплекс включает стои, гестиаторий (зал для ритуальных трапез), баню и гимнасий. Святилище было целью процессии во время праздника Герей; с ним связан рассказ о Клеобисе и Битоне (Hdt. I.31). Раскопки Американской школы под руководством Ч. Уолдстайна (1892–1895) опубликованы в Waldstein 1902–1905."
       ],
       "en": [
-        "The sanctuary of Hera on terraces on the slope of Mount Euboea, between Mycenae and Argos. A Bronze Age settlement stood here, and the cult of Hera is attested from the Geometric period; later it became the chief sanctuary of Argos.",
-        "The old temple of the 7th century BC stood on the upper terrace; it burned in 423 BC when the priestess Chrysis fell asleep with a lamp near the garlands. Eupolemos of Argos built the new temple on the middle terrace around 420 BC; it housed a gold and ivory statue of Hera by Polykleitos, described by Pausanias.",
-        "Stoas, a banqueting hall, baths and a gymnasium surround the temples. A festival procession came here from Argos; Herodotus tells how during one festival Cleobis and Biton yoked themselves to their mother the priestess's cart. The American School excavated the sanctuary under Charles Waldstein in the 1890s."
+        "The Heraion is the main sanctuary of Hera in the Argolid, on terraces on the south slope of Mount Euboea between Mycenae and Argos. A Helladic settlement and the Prosymna cemetery were excavated beneath and around it (Blegen 1937); Hera's cult is documented from the Geometric period, and the monumental development of the sanctuary is tied to the rise of Argos.",
+        "The upper terrace carries the foundations of the Old Temple of the 7th century BC, burned in 423 BC (Thuc. IV.133). On the middle terrace the architect Eupolemos of Argos built a Doric peripteral temple around 420 BC; it housed Polykleitos's chryselephantine statue of Hera (Paus. II.17.4). Pfaff 2003 analyses the Classical temple in detail.",
+        "The complex includes stoas, a hestiatorion (hall for ritual dining), baths and a gymnasium. The sanctuary was the goal of the procession at the festival of Hera, the setting of the story of Cleobis and Biton (Hdt. I.31). The American School's excavations under C. Waldstein (1892–1895) are published in Waldstein 1902–1905."
       ]
     },
     "highlights": {
@@ -565,6 +578,7 @@
       "Herodotus. Histories I.31.",
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Waldstein C. The Argive Heraeum. Boston; New York, 1902–1905.",
+      "Blegen C. W. Prosymna: The Helladic Settlement Preceding the Argive Heraeum. Cambridge, 1937.",
       "Pfaff C. A. The Argive Heraion. Vol. 1: The Architecture of the Classical Temple of Hera. Princeton, 2003."
     ]
   },
@@ -651,16 +665,14 @@
     },
     "description": {
       "ru": [
-        "Святилище лежит в долине к западу от древнего города Эпидавра, у подножия горы Кинортион. Культ Аполлона Малеата здесь древнее; в конце VI в. до н. э. рядом утвердился культ его сына Асклепия, бога-врачевателя.",
-        "С IV в. до н. э. это главный центр исцеления греческого мира. Больные приносили жертвы, очищались и спали в портике-абатоне, ожидая, что бог явится во сне и укажет лечение. Рассказы об исцелениях высечены на стелах IV в. до н. э.",
-        "В IV в. до н. э. здесь развернулась большая стройка: храм Асклепия, толос, абатон, гостиница на 160 комнат и театр. Отчёты о строительстве сохранились в надписях и стали бесценным источником о греческом строительном деле.",
-        "Раскопки начал Панайотис Каввадиас в 1881 году. Святилище внесено в список ЮНЕСКО в 1988 году; с 1955 года в театре летом идёт фестиваль античной драмы."
+        "Святилище Асклепия расположено в долине к западу от древнего Эпидавра. Культ Аполлона Малеата на склоне горы Кинортион восходит к микенскому времени; культ Асклепия утвердился рядом в конце VI в. до н. э. и с IV в. до н. э. сделал Эпидавр главным центром исцеления греческого мира, откуда культ распространился в Афины (420 г. до н. э.), на Кос и в Рим.",
+        "Лечебная практика строилась вокруг инкубации: после жертвоприношений и очищения паломники спали в абатоне, ожидая явления бога во сне. Стелы IV в. до н. э. с перечнем исцелений (ἰάματα) — уникальный источник по религиозной медицине (LiDonnici 1995; Edelstein, Edelstein 1945).",
+        "Строительная программа IV в. до н. э. — храм Асклепия архитектора Феодота (около 380–375 гг.), толос (фимела), абатон, катагогион и театр — документирована строительными отчётами на камне; их анализ (Burford 1969) — основа изучения организации греческого строительства. Святилище раскапывал П. Каввадиас с 1881 г.; в 1988 г. оно внесено в список ЮНЕСКО."
       ],
       "en": [
-        "The sanctuary lies in a valley west of the ancient town of Epidaurus, at the foot of Mount Kynortion. The cult of Apollo Maleatas here is older; in the late 6th century BC the cult of his son Asclepius, the healing god, took root beside it.",
-        "From the 4th century BC it was the foremost healing centre of the Greek world. The sick made offerings, purified themselves and slept in the abaton, waiting for the god to appear in a dream and prescribe a cure. Accounts of cures are inscribed on 4th-century BC stelae.",
-        "A great building programme in the 4th century BC produced the temple of Asclepius, the tholos, the abaton, a 160-room guest house and the theatre. The building accounts survive in inscriptions and are a priceless source on Greek construction.",
-        "Panagiotis Kavvadias began excavating in 1881. The sanctuary has been a UNESCO site since 1988, and since 1955 the theatre has hosted a summer festival of ancient drama."
+        "The sanctuary of Asclepius lies in a valley west of ancient Epidaurus. The cult of Apollo Maleatas on the slope of Mount Kynortion goes back to Mycenaean times; that of Asclepius took root beside it in the late 6th century BC and from the 4th century made Epidaurus the foremost healing centre of the Greek world, from which the cult spread to Athens (420 BC), Kos and Rome.",
+        "Healing centred on incubation: after sacrifice and purification, pilgrims slept in the abaton, awaiting the god in a dream. The 4th-century BC stelae listing cures (iamata) are a unique source on religious medicine (LiDonnici 1995; Edelstein, Edelstein 1945).",
+        "The 4th-century building programme — the temple of Asclepius by the architect Theodotos (about 380–375 BC), the tholos (thymele), the abaton, the katagogion and the theatre — is documented by building accounts inscribed on stone; their analysis (Burford 1969) underpins the study of how Greek building was organised. P. Kavvadias excavated from 1881; the sanctuary was inscribed by UNESCO in 1988."
       ]
     },
     "highlights": {
@@ -782,12 +794,12 @@
     },
     "description": {
       "ru": [
-        "Постройка из известняковых блоков со скошенными стенами, около 14 × 12 м, у деревни Эллинико на юго-западном краю равнины. Вход в одном из углов ведёт через коридор во внутреннее помещение; верх не сохранился.",
-        "Американский археолог Льюис Лорд раскопал её в 1937 году и по находкам отнёс к классическому времени. В 1990-х термолюминесцентный анализ дал дату около III тыс. до н. э., но большинство исследователей её не принимают. Вероятнее всего, это сторожевая башня или укреплённый пост у дороги IV в. до н. э."
+        "Пирамида Эллинико — сооружение из известняковых блоков полигональной и трапециевидной кладки с наклонными стенами, размером около 14 × 12 м, у юго-западного края Аргосской равнины. Вход в одном из углов ведёт через коридор во внутреннее помещение; верхняя часть не сохранилась.",
+        "Л. Лорд (Американская школа) исследовал постройку в 1937 г. и по керамике отнёс её к классическому времени (Lord 1938). В 1990-х гг. термолюминесцентное датирование дало значения около III тыс. до н. э. (Theocaris, Liritzis, Galloway 1997), однако эта дата не принята большинством исследователей из-за методических проблем и противоречия с техникой кладки. Сегодня постройку обычно интерпретируют как сторожевой пост или укреплённую башню IV в. до н. э. на дороге в Тегею; связь с «пирамидой»-полиандрием у Павсания обсуждается."
       ],
       "en": [
-        "A building of limestone blocks with sloping walls, about 14 × 12 m, by the village of Ellinikon on the south-west edge of the plain. A doorway at one corner leads through a corridor into an inner room; the top is lost.",
-        "The American archaeologist Louis Lord excavated it in 1937 and dated it to the Classical period from the finds. In the 1990s thermoluminescence gave a date in the 3rd millennium BC, but most scholars reject it. Most likely it was a watchtower or fortified post by a 4th-century BC road."
+        "The Hellinikon pyramid is a building of limestone blocks in polygonal and trapezoidal masonry with sloping walls, about 14 × 12 m, at the south-west edge of the Argive plain. A doorway at one corner leads through a corridor into an inner room; the upper part is lost.",
+        "L. Lord (American School) investigated it in 1937 and dated it by pottery to the Classical period (Lord 1938). In the 1990s thermoluminescence gave dates around the 3rd millennium BC (Theocaris, Liritzis, Galloway 1997), but most scholars reject them on methodological grounds and because they contradict the masonry technique. Today the building is usually read as a 4th-century BC guard post or fortified tower on the road to Tegea; its link with the pyramid-shaped polyandrion in Pausanias is debated."
       ]
     },
     "highlights": {
@@ -813,6 +825,7 @@
       }
     ],
     "bibliography": [
+      "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Lord L. E. The 'Pyramids' of Argolis // Hesperia 7 (1938).",
       "Theocaris P. S., Liritzis I., Galloway R. B. Dating of Two Hellenic Pyramids by a Novel Application of Thermoluminescence // Journal of Archaeological Science 24 (1997)."
     ]
@@ -839,16 +852,16 @@
     },
     "description": {
       "ru": [
-        "Аргос — один из старейших городов Европы: жизнь здесь не прерывалась несколько тысяч лет. Он стоит у западного края равнины под двумя холмами — высокой Ларисой и низким Асписом.",
-        "В среднем бронзовом веке на Асписе было укреплённое поселение, в микенское время на седловине Дейра хоронили жителей города; тогда Аргос уступал Микенам и Тиринфу. В мифах это город Даная и Данаид, Персея и Диомеда.",
-        "После падения дворцов Аргос стал главным городом Арголиды. В VII в. до н. э., при царе Фидоне, он был сильнейшим полисом Пелопоннеса; в классическую эпоху — демократией и давним соперником Спарты. В 468 г. до н. э. Аргос разрушил Микены. Город славился скульптурной школой Поликлета и праздником Герей.",
-        "В римское время Аргос оставался крупным городом с термами, одеоном и нимфеем. Древний город лежит под улицами современного; главная открытая зона — театр, одеон, агора и термы у подножия Ларисы. Раскопки ведёт Французская школа в Афинах с начала XX века."
+        "Аргос — один из немногих городов Греции с непрерывной историей заселения от неолита до наших дней. Город расположен у западного края Аргосской равнины, у подножия двух холмов: Ларисы (289 м) и Асписа; седловина между ними называлась Дейра.",
+        "Для бронзового века важны укреплённое поселение среднеэлладского периода на Асписе и микенский некрополь Дейры (около 40 камерных гробниц LH IIIA–IIIC, раскопки Ж. Дежё). Аргос микенского времени, по-видимому, уступал Микенам и Тиринфу; его возвышение относится к раннему железному веку, когда богатые погребения геометрического времени (в том числе могила воина с доспехом конца VIII в. до н. э.) свидетельствуют о складывании элиты полиса.",
+        "В VII в. до н. э., при царе Фидоне, Аргос — ведущая сила Пелопоннеса; с ним традиция связывает введение мер и весов. В V в. до н. э. Аргос — демократия и постоянный соперник Спарты; около 468 г. до н. э. он разрушил Микены и Тиринф. Город был центром бронзовой скульптуры (школа Агелада и Поликлета) и святилища Геры (Герайон).",
+        "Монументальный центр классического и римского времени — агора с гипостильным залом V в. до н. э., театром конца IV — начала III в. до н. э., «театроном» с прямыми рядами (V в.), позднее перекрытым римским одеоном, и римскими термами. Систематические раскопки ведёт с начала XX в. Французская школа в Афинах (В. Фолльграф, затем Ж. Дежё, Р. Жину, П. Маркетти и др.); синтез данных — Piérart, Touchais 1996."
       ],
       "en": [
-        "Argos is one of the oldest cities in Europe, inhabited without a break for several thousand years. It lies at the west edge of the plain below two hills, high Larisa and low Aspis.",
-        "In the Middle Bronze Age a fortified settlement stood on Aspis, and in Mycenaean times the townspeople were buried on the Deiras saddle; Argos then ranked below Mycenae and Tiryns. In myth it is the city of Danaus and the Danaids, of Perseus and Diomedes.",
-        "After the palaces fell Argos became the leading city of the Argolid. In the 7th century BC, under King Pheidon, it was the strongest state in the Peloponnese; in Classical times a democracy and Sparta's long-standing rival. Argos destroyed Mycenae in 468 BC. The city was famous for Polykleitos's school of sculpture and for the festival of Hera.",
-        "In Roman times Argos remained a large city with baths, an odeion and a nymphaeum. The ancient city lies under the modern streets; the main open area is the theatre, odeion, agora and baths at the foot of Larisa. The French School at Athens has excavated here since the early 20th century."
+        "Argos is one of the few Greek cities with continuous occupation from the Neolithic to the present. It lies at the west edge of the Argive plain at the foot of two hills, Larisa (289 m) and Aspis; the saddle between them was called the Deiras.",
+        "For the Bronze Age, the key evidence is the fortified Middle Helladic settlement on Aspis and the Mycenaean cemetery of the Deiras (about 40 chamber tombs of LH IIIA–IIIC, excavated by J. Deshayes). Mycenaean Argos seems to have ranked below Mycenae and Tiryns; its rise belongs to the Early Iron Age, when rich Geometric burials (including a warrior's grave with armour of the late 8th century BC) attest the formation of a polis elite.",
+        "In the 7th century BC, under King Pheidon, Argos was the leading power of the Peloponnese; tradition credits him with introducing measures and weights. In the 5th century BC Argos was a democracy and Sparta's constant rival; around 468 BC it destroyed Mycenae and Tiryns. The city was a centre of bronze sculpture (the school of Ageladas and Polykleitos) and of the sanctuary of Hera (the Heraion).",
+        "The monumental centre of Classical and Roman times comprises the agora with a 5th-century BC hypostyle hall, the theatre of the late 4th to early 3rd century BC, a 5th-century \"theatron\" with straight rows later overlain by a Roman odeion, and Roman baths. The French School at Athens has excavated systematically since the early 20th century (W. Vollgraff, then J. Deshayes, R. Ginouvès, P. Marchetti and others); the synthesis is Piérart, Touchais 1996."
       ]
     },
     "highlights": {
@@ -879,6 +892,9 @@
     ],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
+      "Deshayes J. Argos: les fouilles de la Deiras. Paris, 1966.",
+      "Ginouvès R. Le théâtron à gradins droits et l'odéon d'Argos. Paris, 1972.",
+      "Marchetti P., Kolokotsas K. Le nymphée de l'agora d'Argos. Paris, 1995.",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ]
   },
