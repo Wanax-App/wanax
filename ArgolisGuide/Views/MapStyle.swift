@@ -37,6 +37,8 @@ struct GuideMap: View {
     @Environment(SiteStore.self) private var store
     @Binding var position: MapCameraPosition
     @Binding var selection: Site.ID?
+    /// Shows only this period's sites when set.
+    var period: Period?
     @State private var longitudeSpan = MKCoordinateRegion.argolid.span.longitudeDelta
     @State private var location = LocationAccess()
 
@@ -46,6 +48,16 @@ struct GuideMap: View {
     var body: some View {
         Map(position: $position, selection: $selection) {
             UserAnnotation()
+            // Shoreline of about 1250 BC: dotted, a reconstruction.
+            if !store.coast.isEmpty {
+                MapPolyline(coordinates: store.coast.map(\.location))
+                    .stroke(Color.primary.opacity(0.55), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, dash: [0.5, 6]))
+            }
+            // Mycenaean roads: dashed, because only bridges and culverts survive; those are markers.
+            ForEach(store.roads) { road in
+                MapPolyline(coordinates: road.points.map(\.location))
+                    .stroke(Color.primary.opacity(0.7), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [7, 6]))
+            }
             ForEach(visibleSites) { site in
                 Marker(site.name.resolved, monogram: Text(site.kind.sign.glyph), coordinate: site.coordinate)
                     .tint(Color.primary)
@@ -86,7 +98,8 @@ struct GuideMap: View {
 
     private var visibleSites: [Site] {
         store.sites.filter { site in
-            site.parent == nil || longitudeSpan < featureZoom || site.id == selection
+            (period == nil || site.period == period)
+                && (site.parent == nil || longitudeSpan < featureZoom || site.id == selection || period != nil)
         }
     }
 }

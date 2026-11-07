@@ -45,6 +45,18 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         case .museums: "Museums"
         }
     }
+
+    /// Approximate span, for the timeline.
+    var dates: LocalizedStringResource {
+        switch self {
+        case .earlyBronze: "3100–2000 BC"
+        case .middleBronze: "2000–1600 BC"
+        case .mycenaean: "1600–1100 BC"
+        case .classical: "480–323 BC"
+        case .hellenistic: "323–31 BC"
+        case .museums: ""
+        }
+    }
 }
 
 /// A Linear B sign standing for a kind of site: the first syllable of the Greek word for it,
@@ -159,14 +171,20 @@ struct PhotoCredit: Codable, Hashable {
 final class SiteStore {
     let sites: [Site]
     let museums: [Museum]
+    let roads: [Road]
+    let coast: [Coordinate]
 
-    init(sites: [Site], museums: [Museum] = []) {
+    init(sites: [Site], museums: [Museum] = [], roads: [Road] = [], coast: [Coordinate] = []) {
         self.sites = sites
         self.museums = museums
+        self.roads = roads
+        self.coast = coast
     }
 
     convenience init() {
-        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"))
+        let coast: AncientCoast? = Self.loadOne("coast1250")
+        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"),
+                  roads: Self.loadBundled("roads"), coast: coast?.points ?? [])
     }
 
     /// The museum whose building is this point on the map.
@@ -203,6 +221,12 @@ final class SiteStore {
 
     func mainSites(in period: Period) -> [Site] {
         mainSites.filter { $0.period == period }
+    }
+
+    private static func loadOne<T: Decodable>(_ name: String) -> T? {
+        guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+              let data = try? Data(contentsOf: url) else { return nil }
+        return try? JSONDecoder().decode(T.self, from: data)
     }
 
     private static func loadBundled<T: Decodable>(_ name: String) -> [T] {

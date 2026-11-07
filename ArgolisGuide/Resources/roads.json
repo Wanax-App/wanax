@@ -1,0 +1,39 @@
+[
+  {
+    "id": "tiryns-epidaurus",
+    "name": {"ru": "Микенская дорога Тиринф — Эпидавр", "en": "Mycenaean road Tiryns–Epidaurus"},
+    "points": [
+      {"latitude": 37.5995, "longitude": 22.7997},
+      {"latitude": 37.5985, "longitude": 22.8500},
+      {"latitude": 37.5925, "longitude": 22.9000},
+      {"latitude": 37.5909, "longitude": 22.9267},
+      {"latitude": 37.5936, "longitude": 22.9376},
+      {"latitude": 37.5962, "longitude": 22.9480},
+      {"latitude": 37.5987, "longitude": 22.9567},
+      {"latitude": 37.6000, "longitude": 23.0000},
+      {"latitude": 37.6000, "longitude": 23.0400},
+      {"latitude": 37.5986, "longitude": 23.0744}
+    ]
+  },
+  {
+    "id": "mycenae-south",
+    "name": {"ru": "Микенская дорога Микены — Тиринф", "en": "Mycenaean road Mycenae–Tiryns"},
+    "points": [
+      {"latitude": 37.7308, "longitude": 22.7561},
+      {"latitude": 37.7212, "longitude": 22.7531},
+      {"latitude": 37.6900, "longitude": 22.7600},
+      {"latitude": 37.6500, "longitude": 22.7700},
+      {"latitude": 37.6200, "longitude": 22.7850},
+      {"latitude": 37.5995, "longitude": 22.7997}
+    ]
+  },
+  {
+    "id": "mycenae-heraion",
+    "name": {"ru": "Микенская дорога Микены — Просимна", "en": "Mycenaean road Mycenae–Prosymna"},
+    "points": [
+      {"latitude": 37.7308, "longitude": 22.7561},
+      {"latitude": 37.7150, "longitude": 22.7650},
+      {"latitude": 37.6919, "longitude": 22.7747}
+    ]
+  }
+]

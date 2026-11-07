@@ -25,11 +25,13 @@ private struct MapTab: View {
     @Environment(SiteStore.self) private var store
     @State private var position: MapCameraPosition = .region(.argolid)
     @State private var selection: Site.ID?
+    @State private var period: Period?
 
     private static let half = PresentationDetent.fraction(0.45)
 
     var body: some View {
-        GuideMap(position: $position, selection: $selection)
+        GuideMap(position: $position, selection: $selection, period: period)
+            .safeAreaInset(edge: .top) { TimelineBar(period: $period) }
             .sheet(item: selectedSite) { site in
                 NavigationStack {
                     SiteDetailView(site: site)
@@ -205,4 +207,53 @@ extension Site {
 #Preview {
     GuideView()
         .environment(SiteStore())
+}
+
+/// Timeline across the top of the map: picks one period, or all.
+struct TimelineBar: View {
+    @Binding var period: Period?
+
+    var body: some View {
+        ScrollView(.horizontal) {
+            HStack(spacing: 6) {
+                chip(nil, title: String(localized: "All periods"), dates: "")
+                ForEach(Period.allCases.filter { $0 != .museums }) { item in
+                    chip(item, title: String(localized: item.title), dates: String(localized: item.dates))
+                }
+            }
+            .padding(.horizontal, 12)
+        }
+        .scrollIndicators(.hidden)
+        .padding(.vertical, 4)
+    }
+
+    private func chip(_ value: Period?, title: String, dates: String) -> some View {
+        let isOn = period == value
+        return Button {
+            withAnimation(Theme.spring) { period = value }
+        } label: {
+            VStack(spacing: 1) {
+                Text(title)
+                    .font(.text(13, relativeTo: .footnote))
+                if !dates.isEmpty {
+                    Text(dates)
+                        .font(.text(10, relativeTo: .caption2))
+                        .opacity(0.7)
+                }
+            }
+            .foregroundStyle(isOn ? Color(uiColor: .systemBackground) : .primary)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 6)
+            .background {
+                // The chosen period is solid; the others sit on glass over the map.
+                if isOn {
+                    Capsule().fill(Color.primary)
+                } else {
+                    Capsule().fill(.clear).glassEffect(.regular, in: Capsule())
+                }
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
 }

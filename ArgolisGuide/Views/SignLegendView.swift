@@ -19,6 +19,16 @@ struct SignLegendView: View {
                     .listRowSeparator(.hidden)
             }
             Section {
+                Text("Dashed: Mycenaean road, reconstructed. Only its bridges and culverts survive; they are marked as points.")
+                Text("Dotted: shoreline of about 1250 BC, an approximate reconstruction.")
+            } header: {
+                Text("Lines on the map")
+                    .font(.sectionTitle)
+                    .foregroundStyle(.primary)
+                    .textCase(nil)
+            }
+            .font(.detail)
+            Section {
                 ForEach(kinds, id: \.self) { kind in
                     HStack(spacing: 18) {
                         SignBadge(kind: kind, size: 48, filled: false)
