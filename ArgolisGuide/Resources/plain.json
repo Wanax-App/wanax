@@ -1,0 +1,485 @@
+{
+ "note": "Outline of the Argive plain: land below 60 m (Copernicus GLO-30) around Argos, Tiryns and Nafplio, closed by today's shore; traced radially and smoothed.",
+ "points": [
+  {
+   "latitude": 37.69144,
+   "longitude": 22.7648
+  },
+  {
+   "latitude": 37.68803,
+   "longitude": 22.76906
+  },
+  {
+   "latitude": 37.68578,
+   "longitude": 22.77305
+  },
+  {
+   "latitude": 37.6847,
+   "longitude": 22.77695
+  },
+  {
+   "latitude": 37.68412,
+   "longitude": 22.78092
+  },
+  {
+   "latitude": 37.68322,
+   "longitude": 22.78475
+  },
+  {
+   "latitude": 37.68156,
+   "longitude": 22.78818
+  },
+  {
+   "latitude": 37.67882,
+   "longitude": 22.79104
+  },
+  {
+   "latitude": 37.67613,
+   "longitude": 22.79376
+  },
+  {
+   "latitude": 37.67426,
+   "longitude": 22.79677
+  },
+  {
+   "latitude": 37.67329,
+   "longitude": 22.80034
+  },
+  {
+   "latitude": 37.67273,
+   "longitude": 22.80432
+  },
+  {
+   "latitude": 37.67238,
+   "longitude": 22.80867
+  },
+  {
+   "latitude": 37.67131,
+   "longitude": 22.81251
+  },
+  {
+   "latitude": 37.66956,
+   "longitude": 22.81576
+  },
+  {
+   "latitude": 37.66638,
+   "longitude": 22.81725
+  },
+  {
+   "latitude": 37.66347,
+   "longitude": 22.819
+  },
+  {
+   "latitude": 37.66071,
+   "longitude": 22.82088
+  },
+  {
+   "latitude": 37.65775,
+   "longitude": 22.8219
+  },
+  {
+   "latitude": 37.65396,
+   "longitude": 22.82111
+  },
+  {
+   "latitude": 37.65049,
+   "longitude": 22.82084
+  },
+  {
+   "latitude": 37.64842,
+   "longitude": 22.82347
+  },
+  {
+   "latitude": 37.64658,
+   "longitude": 22.82644
+  },
+  {
+   "latitude": 37.64414,
+   "longitude": 22.82795
+  },
+  {
+   "latitude": 37.64126,
+   "longitude": 22.82835
+  },
+  {
+   "latitude": 37.63874,
+   "longitude": 22.83017
+  },
+  {
+   "latitude": 37.6363,
+   "longitude": 22.83264
+  },
+  {
+   "latitude": 37.6336,
+   "longitude": 22.83349
+  },
+  {
+   "latitude": 37.6307,
+   "longitude": 22.83291
+  },
+  {
+   "latitude": 37.62778,
+   "longitude": 22.83278
+  },
+  {
+   "latitude": 37.62499,
+   "longitude": 22.83266
+  },
+  {
+   "latitude": 37.62228,
+   "longitude": 22.83215
+  },
+  {
+   "latitude": 37.61949,
+   "longitude": 22.83124
+  },
+  {
+   "latitude": 37.61647,
+   "longitude": 22.83243
+  },
+  {
+   "latitude": 37.61326,
+   "longitude": 22.83446
+  },
+  {
+   "latitude": 37.60992,
+   "longitude": 22.83604
+  },
+  {
+   "latitude": 37.60634,
+   "longitude": 22.83733
+  },
+  {
+   "latitude": 37.60253,
+   "longitude": 22.83875
+  },
+  {
+   "latitude": 37.59595,
+   "longitude": 22.84645
+  },
+  {
+   "latitude": 37.59598,
+   "longitude": 22.83808
+  },
+  {
+   "latitude": 37.59671,
+   "longitude": 22.82877
+  },
+  {
+   "latitude": 37.60002,
+   "longitude": 22.81358
+  },
+  {
+   "latitude": 37.57857,
+   "longitude": 22.84238
+  },
+  {
+   "latitude": 37.56903,
+   "longitude": 22.85141
+  },
+  {
+   "latitude": 37.56052,
+   "longitude": 22.8577
+  },
+  {
+   "latitude": 37.57052,
+   "longitude": 22.83405
+  },
+  {
+   "latitude": 37.56754,
+   "longitude": 22.83038
+  },
+  {
+   "latitude": 37.57548,
+   "longitude": 22.81689
+  },
+  {
+   "latitude": 37.58297,
+   "longitude": 22.80471
+  },
+  {
+   "latitude": 37.58234,
+   "longitude": 22.7991
+  },
+  {
+   "latitude": 37.58059,
+   "longitude": 22.79749
+  },
+  {
+   "latitude": 37.57987,
+   "longitude": 22.79494
+  },
+  {
+   "latitude": 37.58911,
+   "longitude": 22.78525
+  },
+  {
+   "latitude": 37.58911,
+   "longitude": 22.78251
+  },
+  {
+   "latitude": 37.59034,
+   "longitude": 22.77936
+  },
+  {
+   "latitude": 37.59091,
+   "longitude": 22.77661
+  },
+  {
+   "latitude": 37.59128,
+   "longitude": 22.77406
+  },
+  {
+   "latitude": 37.59079,
+   "longitude": 22.77187
+  },
+  {
+   "latitude": 37.59055,
+   "longitude": 22.76957
+  },
+  {
+   "latitude": 37.59008,
+   "longitude": 22.76729
+  },
+  {
+   "latitude": 37.5897,
+   "longitude": 22.76499
+  },
+  {
+   "latitude": 37.58925,
+   "longitude": 22.76261
+  },
+  {
+   "latitude": 37.58972,
+   "longitude": 22.76033
+  },
+  {
+   "latitude": 37.58899,
+   "longitude": 22.75774
+  },
+  {
+   "latitude": 37.58821,
+   "longitude": 22.75498
+  },
+  {
+   "latitude": 37.58673,
+   "longitude": 22.75197
+  },
+  {
+   "latitude": 37.5873,
+   "longitude": 22.74953
+  },
+  {
+   "latitude": 37.58693,
+   "longitude": 22.74643
+  },
+  {
+   "latitude": 37.58656,
+   "longitude": 22.74319
+  },
+  {
+   "latitude": 37.58598,
+   "longitude": 22.73983
+  },
+  {
+   "latitude": 37.58567,
+   "longitude": 22.73615
+  },
+  {
+   "latitude": 37.58446,
+   "longitude": 22.73141
+  },
+  {
+   "latitude": 37.58406,
+   "longitude": 22.72731
+  },
+  {
+   "latitude": 37.57681,
+   "longitude": 22.71474
+  },
+  {
+   "latitude": 37.57073,
+   "longitude": 22.70205
+  },
+  {
+   "latitude": 37.5761,
+   "longitude": 22.70467
+  },
+  {
+   "latitude": 37.59125,
+   "longitude": 22.71953
+  },
+  {
+   "latitude": 37.595,
+   "longitude": 22.7163
+  },
+  {
+   "latitude": 37.58806,
+   "longitude": 22.69865
+  },
+  {
+   "latitude": 37.58081,
+   "longitude": 22.67918
+  },
+  {
+   "latitude": 37.58636,
+   "longitude": 22.68055
+  },
+  {
+   "latitude": 37.59187,
+   "longitude": 22.68323
+  },
+  {
+   "latitude": 37.59708,
+   "longitude": 22.68614
+  },
+  {
+   "latitude": 37.60189,
+   "longitude": 22.68908
+  },
+  {
+   "latitude": 37.60556,
+   "longitude": 22.68944
+  },
+  {
+   "latitude": 37.60921,
+   "longitude": 22.69071
+  },
+  {
+   "latitude": 37.61328,
+   "longitude": 22.69704
+  },
+  {
+   "latitude": 37.61711,
+   "longitude": 22.70406
+  },
+  {
+   "latitude": 37.62041,
+   "longitude": 22.71008
+  },
+  {
+   "latitude": 37.62273,
+   "longitude": 22.71048
+  },
+  {
+   "latitude": 37.62498,
+   "longitude": 22.71104
+  },
+  {
+   "latitude": 37.6272,
+   "longitude": 22.71153
+  },
+  {
+   "latitude": 37.62931,
+   "longitude": 22.7128
+  },
+  {
+   "latitude": 37.63114,
+   "longitude": 22.71523
+  },
+  {
+   "latitude": 37.63287,
+   "longitude": 22.71777
+  },
+  {
+   "latitude": 37.63462,
+   "longitude": 22.7196
+  },
+  {
+   "latitude": 37.63659,
+   "longitude": 22.7199
+  },
+  {
+   "latitude": 37.63876,
+   "longitude": 22.71976
+  },
+  {
+   "latitude": 37.64027,
+   "longitude": 22.72146
+  },
+  {
+   "latitude": 37.64164,
+   "longitude": 22.72346
+  },
+  {
+   "latitude": 37.64273,
+   "longitude": 22.72612
+  },
+  {
+   "latitude": 37.64784,
+   "longitude": 22.7212
+  },
+  {
+   "latitude": 37.6542,
+   "longitude": 22.71499
+  },
+  {
+   "latitude": 37.66515,
+   "longitude": 22.7031
+  },
+  {
+   "latitude": 37.67364,
+   "longitude": 22.69734
+  },
+  {
+   "latitude": 37.68181,
+   "longitude": 22.69323
+  },
+  {
+   "latitude": 37.6863,
+   "longitude": 22.69525
+  },
+  {
+   "latitude": 37.68984,
+   "longitude": 22.69856
+  },
+  {
+   "latitude": 37.69345,
+   "longitude": 22.70209
+  },
+  {
+   "latitude": 37.69667,
+   "longitude": 22.70617
+  },
+  {
+   "latitude": 37.70059,
+   "longitude": 22.70983
+  },
+  {
+   "latitude": 37.70121,
+   "longitude": 22.7157
+  },
+  {
+   "latitude": 37.70053,
+   "longitude": 22.72218
+  },
+  {
+   "latitude": 37.69835,
+   "longitude": 22.72925
+  },
+  {
+   "latitude": 37.69863,
+   "longitude": 22.73469
+  },
+  {
+   "latitude": 37.69915,
+   "longitude": 22.73985
+  },
+  {
+   "latitude": 37.69926,
+   "longitude": 22.74494
+  },
+  {
+   "latitude": 37.69834,
+   "longitude": 22.75021
+  },
+  {
+   "latitude": 37.69703,
+   "longitude": 22.75535
+  },
+  {
+   "latitude": 37.69484,
+   "longitude": 22.76023
+  }
+ ]
+}

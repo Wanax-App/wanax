@@ -43,6 +43,7 @@ struct GuideMap: View {
     @State private var location = LocationAccess()
     @AppStorage("showRoads") private var showRoads = true
     @AppStorage("showCoast") private var showCoast = true
+    @AppStorage("showPlain") private var showPlain = true
 
     /// Below this width in degrees, every feature is shown, not just the main sites.
     private let featureZoom = 0.12
@@ -50,6 +51,14 @@ struct GuideMap: View {
     var body: some View {
         Map(position: $position, selection: $selection) {
             UserAnnotation()
+            // The Argive plain: a thin white line on a dark underlay, so it reads on the grey map.
+            if showPlain && !store.plain.isEmpty {
+                let ring = store.plain.map(\.location) + [store.plain[0].location]
+                MapPolyline(coordinates: ring)
+                    .stroke(Color.black.opacity(0.35), lineWidth: 4)
+                MapPolyline(coordinates: ring)
+                    .stroke(Color.white, style: StrokeStyle(lineWidth: 1.5, lineCap: .round, lineJoin: .round))
+            }
             // Shoreline of about 1250 BC: dotted, a reconstruction.
             if showCoast && !store.coast.isEmpty {
                 MapPolyline(coordinates: store.coast.map(\.location))

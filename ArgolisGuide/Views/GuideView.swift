@@ -260,9 +260,11 @@ struct TimelineBar: View {
 struct LayersMenu: View {
     @AppStorage("showRoads") private var showRoads = true
     @AppStorage("showCoast") private var showCoast = true
+    @AppStorage("showPlain") private var showPlain = true
 
     var body: some View {
         Menu {
+            Toggle(String(localized: "Argive plain"), isOn: $showPlain)
             Toggle(String(localized: "Mycenaean roads"), isOn: $showRoads)
             Toggle(String(localized: "Shoreline about 1250 BC"), isOn: $showCoast)
         } label: {

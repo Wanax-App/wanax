@@ -219,6 +219,16 @@
         }
       }
     },
+    "Argive plain": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аргосская равнина"
+          }
+        }
+      }
+    },
     "Argolid": {
       "localizations": {
         "ru": {
@@ -260,6 +270,7 @@
       }
     },
     "Byzantine and Venetian sites are marked with the first letter of the Greek word, in the Greek alphabet.": {
+      "extractionState": "stale",
       "localizations": {
         "ru": {
           "stringUnit": {
