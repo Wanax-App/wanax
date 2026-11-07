@@ -17,6 +17,10 @@ struct SignLegendView: View {
                     .font(.reading)
                     .lineSpacing(4)
                     .listRowSeparator(.hidden)
+                Text("Byzantine and Venetian sites are marked with the first letter of the Greek word, in the Greek alphabet.")
+                    .font(.reading)
+                    .lineSpacing(4)
+                    .listRowSeparator(.hidden)
             }
             Section {
                 Text("Dashed: Mycenaean road, reconstructed. Only its bridges and culverts survive; they are marked as points.")

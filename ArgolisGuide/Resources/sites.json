@@ -3197,5 +3197,530 @@
     "bibliography": [
       "Lord L. E. The 'Pyramids' of Argolis // Hesperia 7 (1938)."
     ]
+  },
+  {
+    "id": "enyalios",
+    "parent": "mycenae",
+    "kind": "sanctuary",
+    "period": "classical",
+    "latitude": 37.73864,
+    "longitude": 22.75242,
+    "greekName": null,
+    "name": {
+      "ru": "Святилище Эниалия",
+      "en": "Sanctuary of Enyalios"
+    },
+    "dating": {
+      "ru": "Историческое время",
+      "en": "Historical period"
+    },
+    "summary": {
+      "ru": "Святилище бога войны к северу от цитадели.",
+      "en": "A war god's sanctuary north of the citadel."
+    },
+    "description": {
+      "ru": [
+        "Святилище бога войны Эниалия к северу от цитадели Микен, действовавшее в историческое время; среди посвящений — бронзовое оружие и доспехи, часть которых выставлена в музее Микен.",
+        "Имя Эниалия засвидетельствовано уже в табличках линейного письма Б из Кносса (e-nu-wa-ri-jo), что делает его одним из немногих божеств, культ которых прослеживается от бронзового века до классики."
+      ],
+      "en": [
+        "A sanctuary of the war god Enyalios north of the citadel of Mycenae, active in historical times; its offerings include bronze arms and armour, some shown in the Mycenae museum.",
+        "Enyalios is already named on Linear B tablets from Knossos (e-nu-wa-ri-jo), one of the few deities whose cult can be traced from the Bronze Age into Classical times."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": [
+      "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956.",
+      "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
+    ]
+  },
+  {
+    "id": "evangelistria",
+    "parent": null,
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 37.56387,
+    "longitude": 22.81278,
+    "greekName": null,
+    "name": {
+      "ru": "Некрополь Эвангелистрии",
+      "en": "Evangelistria cemetery"
+    },
+    "dating": {
+      "ru": "Позднеэлладский период",
+      "en": "Late Helladic"
+    },
+    "summary": {
+      "ru": "Микенские камерные гробницы у Нафплиона.",
+      "en": "Mycenaean chamber tombs by Nafplio."
+    },
+    "description": {
+      "ru": [
+        "Микенский некрополь камерных гробниц на холме Эвангелистрия к востоку от Нафплиона (точное положение отдельных гробниц не указано). Погребения позднеэлладского времени дали керамику, украшения и печати, выставленные в Археологическом музее Нафплиона.",
+        "Некрополь свидетельствует о микенском поселении на месте будущей Навплии — гавани Аргоса в историческое время."
+      ],
+      "en": [
+        "A Mycenaean chamber-tomb cemetery on the Evangelistria hill east of Nafplio (individual tombs are not marked). Its Late Helladic burials yielded pottery, jewellery and seals now in the Archaeological Museum of Nafplio.",
+        "It attests a Mycenaean settlement at the site of later Nauplia, the harbour of Argos in historical times."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": [
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ]
+  },
+  {
+    "id": "palaia-epidavros",
+    "parent": null,
+    "kind": "city",
+    "period": "mycenaean",
+    "latitude": 37.63789,
+    "longitude": 23.15699,
+    "greekName": "Παλαιά Επίδαυρος",
+    "name": {
+      "ru": "Палеа-Эпидаврос",
+      "en": "Palaia Epidavros"
+    },
+    "dating": {
+      "ru": "С микенского времени до римской эпохи",
+      "en": "Mycenaean to Roman"
+    },
+    "summary": {
+      "ru": "Древний Эпидавр на Сароническом заливе: микенский некрополь и малый театр.",
+      "en": "Ancient Epidaurus on the Saronic Gulf: Mycenaean cemetery and Little Theatre."
+    },
+    "description": {
+      "ru": [
+        "Древний город Эпидавр на берегу Саронического залива — порт, через который шли паломники к святилищу Асклепия. Гомер упоминает «виноносный Эпидавр» в Каталоге кораблей.",
+        "К северо-западу от города исследован микенский некрополь вырубленных в скале камерных гробниц; акрополь занимал небольшой полуостров. Систематические раскопки начаты в 1970-х; кроме того, известны храм Артемиды, малый театр и римские постройки, частично ушедшие под воду."
+      ],
+      "en": [
+        "The ancient town of Epidaurus on the Saronic Gulf, the harbour through which pilgrims reached the sanctuary of Asclepius. Homer names \"vine-rich Epidaurus\" in the Catalogue of Ships.",
+        "A Mycenaean cemetery of rock-cut chamber tombs has been explored north-west of the town; the acropolis occupied a small peninsula. Systematic excavation began in the 1970s; a temple of Artemis, the Little Theatre and partly submerged Roman buildings are also known."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Homer. Iliad II.559–568 (Catalogue of Ships).",
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ]
+  },
+  {
+    "id": "little-theatre",
+    "parent": "palaia-epidavros",
+    "kind": "theatre",
+    "period": "classical",
+    "latitude": 37.6334,
+    "longitude": 23.1601,
+    "greekName": null,
+    "name": {
+      "ru": "Малый театр Эпидавра",
+      "en": "Little Theatre of Epidaurus"
+    },
+    "dating": {
+      "ru": "IV в. до н. э.",
+      "en": "4th century BC"
+    },
+    "summary": {
+      "ru": "Небольшой театр Диониса примерно на 2000 мест.",
+      "en": "A small theatre of Dionysus for about 2,000."
+    },
+    "description": {
+      "ru": [
+        "Театр IV в. до н. э. примерно на 2000 зрителей у древнего города Эпидавра, связанный с культом Диониса. Расчищен с 1970-х; летом в нём проходит музыкальный фестиваль."
+      ],
+      "en": [
+        "A 4th-century BC theatre for about 2,000 spectators by the ancient town of Epidaurus, linked with the cult of Dionysus. Cleared from the 1970s, it hosts a music festival in summer."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": []
+  },
+  {
+    "id": "merbaka",
+    "parent": null,
+    "kind": "church",
+    "period": "byzantine",
+    "latitude": 37.63454,
+    "longitude": 22.80279,
+    "greekName": "Κοίμηση της Θεοτόκου, Μέρμπακα",
+    "name": {
+      "ru": "Церковь Панагии в Мербаке",
+      "en": "Panagia church at Merbaka"
+    },
+    "dating": {
+      "ru": "Конец XII — начало XIII в.",
+      "en": "Late 12th–early 13th century"
+    },
+    "summary": {
+      "ru": "Крестово-купольный храм элладской школы с античными сполиями.",
+      "en": "A cross-in-square church of the Helladic school with ancient spolia."
+    },
+    "description": {
+      "ru": [
+        "Церковь Успения Богородицы в Мербаке (совр. Агия Триада) — крестово-купольный храм конца XII — начала XIII в., выдающийся образец «элладской школы» средневизантийской архитектуры. Кладка клуазонне, обильный керамопластический декор и вмурованные античные блоки и рельефы — характерные черты храма.",
+        "Название деревни традиционно связывают с Вильгельмом из Мёрбеке, латинским архиепископом Коринфа в 1278–1286 гг.; ему иногда приписывают и строительство, однако архитектура указывает на работу византийских мастеров. Датировка обсуждается со времён работы Меговя (1931–1932)."
+      ],
+      "en": [
+        "The church of the Dormition at Merbaka (modern Agia Triada) is a cross-in-square church of the late 12th–early 13th century, an outstanding example of the Middle Byzantine \"Helladic school\". Cloisonné masonry, rich ceramic decoration and built-in ancient blocks and reliefs mark it out.",
+        "The village name is traditionally linked with William of Moerbeke, Latin archbishop of Corinth in 1278–1286, sometimes credited with the building, though the architecture points to Byzantine masons. Its date has been debated since Megaw (1931–1932)."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Megaw A. H. S. The Chronology of Some Middle-Byzantine Churches // Annual of the British School at Athens 32 (1931–1932).",
+      "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
+    ]
+  },
+  {
+    "id": "agia-moni",
+    "parent": null,
+    "kind": "monastery",
+    "period": "byzantine",
+    "latitude": 37.5635,
+    "longitude": 22.8306,
+    "greekName": "Αγία Μονή Άριας",
+    "name": {
+      "ru": "Монастырь Агия Мони",
+      "en": "Agia Moni monastery"
+    },
+    "dating": {
+      "ru": "1149 г.",
+      "en": "1149"
+    },
+    "summary": {
+      "ru": "Монастырь XII в. у источника Канаф.",
+      "en": "A 12th-century monastery by the Kanathos spring."
+    },
+    "description": {
+      "ru": [
+        "Монастырь Агия Мони у Арии близ Нафплиона. Его католикон Богородицы — крестово-купольный храм, основанный, согласно надписи, в 1149 г. Львом, епископом Аргоса и Нафплиона; один из точно датированных памятников средневизантийской Арголиды.",
+        "Рядом источник, отождествляемый с Канафом, где, по Павсанию (II.38.2), Гера ежегодно омывалась и вновь становилась девой, — пример преемственности священного места от античности к христианству."
+      ],
+      "en": [
+        "The monastery of Agia Moni at Areia near Nafplio. Its katholikon of the Virgin is a cross-in-square church founded, by its inscription, in 1149 by Leo, bishop of Argos and Nafplio, one of the securely dated Middle Byzantine monuments of the Argolid.",
+        "Nearby is the spring identified with Kanathos, where according to Pausanias (II.38.2) Hera bathed each year and became a virgin again, a case of a sacred place continuing from antiquity into Christianity."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
+      "Megaw A. H. S. The Chronology of Some Middle-Byzantine Churches // Annual of the British School at Athens 32 (1931–1932).",
+      "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
+    ]
+  },
+  {
+    "id": "chonika",
+    "parent": null,
+    "kind": "church",
+    "period": "byzantine",
+    "latitude": 37.67108,
+    "longitude": 22.77364,
+    "greekName": "Κοίμηση της Θεοτόκου, Χώνικα",
+    "name": {
+      "ru": "Церковь Панагии в Хониках",
+      "en": "Panagia church at Chonika"
+    },
+    "dating": {
+      "ru": "Конец XI — XII в.",
+      "en": "Late 11th–12th century"
+    },
+    "summary": {
+      "ru": "Один из ранних средневизантийских храмов Арголиды.",
+      "en": "One of the early Middle Byzantine churches of the Argolid."
+    },
+    "description": {
+      "ru": [
+        "Церковь Успения Богородицы в Хониках (совр. Нео-Ирео), крестово-купольный храм средневизантийского времени, датируемый концом XI — XII в. Вместе с Мербакой и Агия Мони образует группу храмов, по которым изучается развитие «элладской школы»."
+      ],
+      "en": [
+        "The church of the Dormition at Chonika (modern Neo Ireo), a Middle Byzantine cross-in-square church dated to the late 11th–12th century. With Merbaka and Agia Moni it forms the group through which the \"Helladic school\" is studied."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Megaw A. H. S. The Chronology of Some Middle-Byzantine Churches // Annual of the British School at Athens 32 (1931–1932).",
+      "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
+    ]
+  },
+  {
+    "id": "platanitis",
+    "parent": null,
+    "kind": "church",
+    "period": "byzantine",
+    "latitude": 37.65116,
+    "longitude": 22.79592,
+    "greekName": "Ναός Σωτήρος, Πλατανίτης",
+    "name": {
+      "ru": "Церковь Спасителя у Платаниты",
+      "en": "Church of the Saviour at Platanitis"
+    },
+    "dating": {
+      "ru": "Около XII в.",
+      "en": "About 12th century"
+    },
+    "summary": {
+      "ru": "Небольшой средневизантийский храм у Хоников.",
+      "en": "A small Middle Byzantine church near Chonika."
+    },
+    "description": {
+      "ru": [
+        "Небольшая церковь Спасителя средневизантийского времени (около XII в.) у Платаниты, в округе Хоников."
+      ],
+      "en": [
+        "A small Middle Byzantine church of the Saviour (about 12th century) at Platanitis, near Chonika."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": [
+      "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
+    ]
+  },
+  {
+    "id": "ligourio-church",
+    "parent": null,
+    "kind": "church",
+    "period": "byzantine",
+    "latitude": 37.61171,
+    "longitude": 23.04475,
+    "greekName": "Άγιος Ιωάννης Ελεήμων",
+    "name": {
+      "ru": "Церковь Иоанна Милостивого в Лигурио",
+      "en": "St John the Merciful, Ligourio"
+    },
+    "dating": {
+      "ru": "Средневизантийское время",
+      "en": "Middle Byzantine"
+    },
+    "summary": {
+      "ru": "Средневизантийская церковь на пути в Эпидавр.",
+      "en": "A Middle Byzantine church on the way to Epidaurus."
+    },
+    "description": {
+      "ru": [
+        "Средневизантийская церковь Иоанна Милостивого в Лигурио, на дороге из Аргоса и Нафплиона к святилищу Асклепия."
+      ],
+      "en": [
+        "The Middle Byzantine church of St John the Merciful at Ligourio, on the road from Argos and Nafplio to the sanctuary of Asclepius."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": [
+      "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
+    ]
+  },
+  {
+    "id": "argos-basilica",
+    "parent": "argos",
+    "kind": "basilica",
+    "period": "byzantine",
+    "latitude": 37.62908,
+    "longitude": 22.7275,
+    "greekName": null,
+    "name": {
+      "ru": "Раннехристианская базилика Аргоса",
+      "en": "Early Christian basilica of Argos"
+    },
+    "dating": {
+      "ru": "V–VI вв.",
+      "en": "5th–6th centuries"
+    },
+    "summary": {
+      "ru": "Остатки базилики ранневизантийского времени.",
+      "en": "Remains of an Early Byzantine basilica."
+    },
+    "description": {
+      "ru": [
+        "Остатки раннехристианской базилики V–VI вв. — свидетельство христианизации Аргоса в ранневизантийское время, когда город оставался епископским центром."
+      ],
+      "en": [
+        "Remains of an Early Christian basilica of the 5th–6th centuries, evidence of the Christianisation of Argos in Early Byzantine times, when the city remained a bishop's seat."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": [
+      "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+    ]
+  },
+  {
+    "id": "acronauplia",
+    "parent": null,
+    "kind": "castle",
+    "period": "byzantine",
+    "latitude": 37.56418,
+    "longitude": 22.79636,
+    "greekName": "Ακροναυπλία",
+    "name": {
+      "ru": "Акронавплия",
+      "en": "Acronauplia"
+    },
+    "dating": {
+      "ru": "Античность — XVIII в.",
+      "en": "Antiquity to the 18th century"
+    },
+    "summary": {
+      "ru": "Скалистый полуостров Нафплиона с античными, византийскими и венецианскими стенами.",
+      "en": "Nafplio's rocky peninsula with ancient, Byzantine and Venetian walls."
+    },
+    "description": {
+      "ru": [
+        "Скалистый полуостров старого Нафплиона, укреплённый с античности: в основании стен сохранилась полигональная кладка, выше — византийские, франкские и венецианские участки.",
+        "Византийская крепость Навплия была взята франками в 1212 г., в 1389 г. перешла к Венеции, в 1540 г. — к османам. До постройки Паламиди Акронавплия оставалась главной цитаделью города."
+      ],
+      "en": [
+        "The rocky peninsula of old Nafplio, fortified since antiquity: polygonal masonry survives at the base of the walls, with Byzantine, Frankish and Venetian work above.",
+        "The Byzantine fortress of Nauplia fell to the Franks in 1212, passed to Venice in 1389 and to the Ottomans in 1540. Until Palamidi was built, Acronauplia remained the town's main citadel."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Andrews K. Castles of the Morea. Princeton, 1953."
+    ]
+  },
+  {
+    "id": "bourtzi",
+    "parent": null,
+    "kind": "castle",
+    "period": "byzantine",
+    "latitude": 37.56972,
+    "longitude": 22.79056,
+    "greekName": "Μπούρτζι",
+    "name": {
+      "ru": "Бурдзи",
+      "en": "Bourtzi"
+    },
+    "dating": {
+      "ru": "1473 г.",
+      "en": "1473"
+    },
+    "summary": {
+      "ru": "Венецианская крепость на острове у входа в гавань.",
+      "en": "A Venetian island fort at the harbour mouth."
+    },
+    "description": {
+      "ru": [
+        "Островная крепость в гавани Нафплиона, построенная венецианцами в 1473 г. (архитектор Антонио Гамбелло) для защиты входа в гавань; цепь связывала её с берегом."
+      ],
+      "en": [
+        "An island fort in Nafplio harbour, built by the Venetians in 1473 (architect Antonio Gambello) to guard the harbour mouth; a chain linked it to the shore."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Andrews K. Castles of the Morea. Princeton, 1953."
+    ]
+  },
+  {
+    "id": "palamidi",
+    "parent": null,
+    "kind": "castle",
+    "period": "byzantine",
+    "latitude": 37.56194,
+    "longitude": 22.80417,
+    "greekName": "Παλαμήδι",
+    "name": {
+      "ru": "Паламиди",
+      "en": "Palamidi"
+    },
+    "dating": {
+      "ru": "1711–1714 гг.",
+      "en": "1711–1714"
+    },
+    "summary": {
+      "ru": "Венецианская бастионная крепость над Нафплионом.",
+      "en": "A Venetian bastioned fortress above Nafplio."
+    },
+    "description": {
+      "ru": [
+        "Крепость на холме Паламиди (216 м), построенная венецианцами в 1711–1714 гг., — один из крупнейших образцов бастионной фортификации эпохи барокко. Уже в 1715 г. её взяли османы.",
+        "Холм назван по мифическому герою Паламеду, сыну Навплия."
+      ],
+      "en": [
+        "The fortress on Palamidi hill (216 m), built by the Venetians in 1711–1714, one of the largest examples of Baroque bastioned fortification. The Ottomans took it as early as 1715.",
+        "The hill is named after the mythical hero Palamedes, son of Nauplius."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "bibliography": [
+      "Andrews K. Castles of the Morea. Princeton, 1953."
+    ]
   }
 ]

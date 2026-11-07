@@ -31,6 +31,7 @@ enum Period: String, Codable, CaseIterable, Identifiable {
     case mycenaean
     case classical
     case hellenistic
+    case byzantine
     case museums
 
     var id: String { rawValue }
@@ -42,6 +43,7 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         case .mycenaean: "Mycenaean"
         case .classical: "Classical"
         case .hellenistic: "Hellenistic"
+        case .byzantine: "Byzantium and Venice"
         case .museums: "Museums"
         }
     }
@@ -54,6 +56,7 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         case .mycenaean: "1600–1100 BC"
         case .classical: "480–323 BC"
         case .hellenistic: "323–31 BC"
+        case .byzantine: "AD 330–1715"
         case .museums: ""
         }
     }
@@ -75,6 +78,8 @@ enum SiteKind: String, Codable, CaseIterable {
     case citadel, city, palace, gate, graveCircle, tholos, chamberTombs, settlement
     case sanctuary, temple, theatre, stadium, agora, fortification, gallery, cistern
     case bridge, dam, pyramid, museum
+    // Byzantine and Venetian sites, marked with Greek letters instead of Linear B.
+    case church, monastery, basilica, castle
 
     var sign: LinearBSign {
         switch self {
@@ -97,6 +102,10 @@ enum SiteKind: String, Codable, CaseIterable {
         case .dam: LinearBSign(glyph: "\u{10012}", reading: "ko", word: "χῶμα", meaning: "Embankment")
         case .pyramid: LinearBSign(glyph: "\u{10022}", reading: "pu", word: "πυραμίς", meaning: "Pyramid")
         case .museum: LinearBSign(glyph: "\u{10018}", reading: "mu", word: "μουσεῖον", meaning: "Museum")
+        case .church: LinearBSign(glyph: "Ν", reading: "ν", word: "ναός", meaning: "Church")
+        case .monastery: LinearBSign(glyph: "Μ", reading: "μ", word: "μονή", meaning: "Monastery")
+        case .basilica: LinearBSign(glyph: "Β", reading: "β", word: "βασιλική", meaning: "Basilica")
+        case .castle: LinearBSign(glyph: "Κ", reading: "κ", word: "κάστρο", meaning: "Castle")
         }
     }
 
@@ -122,6 +131,10 @@ enum SiteKind: String, Codable, CaseIterable {
         case .dam: "Dam"
         case .pyramid: "Pyramid"
         case .museum: "Museum"
+        case .church: "Church"
+        case .monastery: "Monastery"
+        case .basilica: "Basilica"
+        case .castle: "Castle"
         }
     }
 }

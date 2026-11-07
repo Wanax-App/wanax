@@ -157,6 +157,16 @@
         }
       }
     },
+    "AD 330–1715": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "330–1715 гг."
+          }
+        }
+      }
+    },
     "Agora": {
       "localizations": {
         "ru": {
@@ -208,12 +218,52 @@
         }
       }
     },
+    "Basilica": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Базилика"
+          }
+        }
+      }
+    },
     "Bridge": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Мост"
+          }
+        }
+      }
+    },
+    "Byzantine and Venetian sites are marked with the first letter of the Greek word, in the Greek alphabet.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Византийские и венецианские памятники обозначены первой буквой греческого слова, греческим алфавитом."
+          }
+        }
+      }
+    },
+    "Byzantium and Venice": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Византия и Венеция"
+          }
+        }
+      }
+    },
+    "Castle": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крепость"
           }
         }
       }
@@ -234,6 +284,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Колесница"
+          }
+        }
+      }
+    },
+    "Church": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Церковь"
           }
         }
       }
@@ -555,6 +615,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Средний бронзовый век"
+          }
+        }
+      }
+    },
+    "Monastery": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Монастырь"
           }
         }
       }
