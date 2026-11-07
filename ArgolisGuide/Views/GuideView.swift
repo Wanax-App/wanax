@@ -14,6 +14,9 @@ struct GuideView: View {
             Tab("Museums", systemImage: "building.columns") {
                 MuseumsTab()
             }
+            Tab("Guide", systemImage: "book.closed") {
+                ReferenceTab()
+            }
         }
         .font(.reading)
         .tint(.primary)

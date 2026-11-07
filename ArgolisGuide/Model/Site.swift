@@ -186,18 +186,21 @@ final class SiteStore {
     let museums: [Museum]
     let roads: [Road]
     let coast: [Coordinate]
+    let reference: Reference
 
-    init(sites: [Site], museums: [Museum] = [], roads: [Road] = [], coast: [Coordinate] = []) {
+    init(sites: [Site], museums: [Museum] = [], roads: [Road] = [], coast: [Coordinate] = [], reference: Reference = .empty) {
         self.sites = sites
         self.museums = museums
         self.roads = roads
         self.coast = coast
+        self.reference = reference
     }
 
     convenience init() {
         let coast: AncientCoast? = Self.loadOne("coast1250")
         self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"),
-                  roads: Self.loadBundled("roads"), coast: coast?.points ?? [])
+                  roads: Self.loadBundled("roads"), coast: coast?.points ?? [],
+                  reference: Self.loadOne("reference") ?? .empty)
     }
 
     /// The museum whose building is this point on the map.

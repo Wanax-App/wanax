@@ -2,6 +2,16 @@
   "sourceLanguage": "en",
   "strings": {
     " · ": {},
+    "%@ km": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ км"
+          }
+        }
+      }
+    },
     "%lld": {},
     "%lld exhibits": {
       "localizations": {
@@ -288,6 +298,16 @@
         }
       }
     },
+    "Chronology": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Хронология"
+          }
+        }
+      }
+    },
     "Church": {
       "localizations": {
         "ru": {
@@ -354,6 +374,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Пунктир — микенская дорога, реконструкция трассы. Сохранились только мосты и водопропуски; они отмечены точками."
+          }
+        }
+      }
+    },
+    "Day routes": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Маршруты на день"
           }
         }
       }
@@ -518,6 +548,16 @@
         }
       }
     },
+    "Glossary": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Глоссарий"
+          }
+        }
+      }
+    },
     "Grave circle": {
       "localizations": {
         "ru": {
@@ -575,6 +615,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Царь"
+          }
+        }
+      }
+    },
+    "Linear B": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Линейное письмо Б"
+          }
+        }
+      }
+    },
+    "Linear B was written from left to right in about 90 syllabic signs and many ideograms. Each sign has a Bennett number (B008) and a sound value (a). The script recorded an early form of Greek; Michael Ventris deciphered it in 1952.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Линейное письмо Б писали слева направо примерно девяноста слоговыми знаками и множеством идеограмм. У каждого знака есть номер по Беннетту (B008) и звуковое значение (a). Им записывали раннюю форму греческого языка; письмо расшифровал Майкл Вентрис в 1952 году."
           }
         }
       }
@@ -749,6 +809,16 @@
         }
       }
     },
+    "Reference": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Справка"
+          }
+        }
+      }
+    },
     "Sacred place": {
       "localizations": {
         "ru": {
@@ -865,6 +935,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Гробница"
+          }
+        }
+      }
+    },
+    "Total about %lld km in a straight line": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Всего около %lld км по прямой"
           }
         }
       }

@@ -1,0 +1,897 @@
+{
+ "syllabary": [
+  {
+   "glyph": "𐀀",
+   "number": "B008",
+   "reading": "a"
+  },
+  {
+   "glyph": "𐀁",
+   "number": "B038",
+   "reading": "e"
+  },
+  {
+   "glyph": "𐀂",
+   "number": "B028",
+   "reading": "i"
+  },
+  {
+   "glyph": "𐀃",
+   "number": "B061",
+   "reading": "o"
+  },
+  {
+   "glyph": "𐀄",
+   "number": "B010",
+   "reading": "u"
+  },
+  {
+   "glyph": "𐀅",
+   "number": "B001",
+   "reading": "da"
+  },
+  {
+   "glyph": "𐀆",
+   "number": "B045",
+   "reading": "de"
+  },
+  {
+   "glyph": "𐀇",
+   "number": "B007",
+   "reading": "di"
+  },
+  {
+   "glyph": "𐀈",
+   "number": "B014",
+   "reading": "do"
+  },
+  {
+   "glyph": "𐀉",
+   "number": "B051",
+   "reading": "du"
+  },
+  {
+   "glyph": "𐀊",
+   "number": "B057",
+   "reading": "ja"
+  },
+  {
+   "glyph": "𐀋",
+   "number": "B046",
+   "reading": "je"
+  },
+  {
+   "glyph": "𐀍",
+   "number": "B036",
+   "reading": "jo"
+  },
+  {
+   "glyph": "𐀎",
+   "number": "B065",
+   "reading": "ju"
+  },
+  {
+   "glyph": "𐀏",
+   "number": "B077",
+   "reading": "ka"
+  },
+  {
+   "glyph": "𐀐",
+   "number": "B044",
+   "reading": "ke"
+  },
+  {
+   "glyph": "𐀑",
+   "number": "B067",
+   "reading": "ki"
+  },
+  {
+   "glyph": "𐀒",
+   "number": "B070",
+   "reading": "ko"
+  },
+  {
+   "glyph": "𐀓",
+   "number": "B081",
+   "reading": "ku"
+  },
+  {
+   "glyph": "𐀔",
+   "number": "B080",
+   "reading": "ma"
+  },
+  {
+   "glyph": "𐀕",
+   "number": "B013",
+   "reading": "me"
+  },
+  {
+   "glyph": "𐀖",
+   "number": "B073",
+   "reading": "mi"
+  },
+  {
+   "glyph": "𐀗",
+   "number": "B015",
+   "reading": "mo"
+  },
+  {
+   "glyph": "𐀘",
+   "number": "B023",
+   "reading": "mu"
+  },
+  {
+   "glyph": "𐀙",
+   "number": "B006",
+   "reading": "na"
+  },
+  {
+   "glyph": "𐀚",
+   "number": "B024",
+   "reading": "ne"
+  },
+  {
+   "glyph": "𐀛",
+   "number": "B030",
+   "reading": "ni"
+  },
+  {
+   "glyph": "𐀜",
+   "number": "B052",
+   "reading": "no"
+  },
+  {
+   "glyph": "𐀝",
+   "number": "B055",
+   "reading": "nu"
+  },
+  {
+   "glyph": "𐀞",
+   "number": "B003",
+   "reading": "pa"
+  },
+  {
+   "glyph": "𐀟",
+   "number": "B072",
+   "reading": "pe"
+  },
+  {
+   "glyph": "𐀠",
+   "number": "B039",
+   "reading": "pi"
+  },
+  {
+   "glyph": "𐀡",
+   "number": "B011",
+   "reading": "po"
+  },
+  {
+   "glyph": "𐀢",
+   "number": "B050",
+   "reading": "pu"
+  },
+  {
+   "glyph": "𐀣",
+   "number": "B016",
+   "reading": "qa"
+  },
+  {
+   "glyph": "𐀤",
+   "number": "B078",
+   "reading": "qe"
+  },
+  {
+   "glyph": "𐀥",
+   "number": "B021",
+   "reading": "qi"
+  },
+  {
+   "glyph": "𐀦",
+   "number": "B032",
+   "reading": "qo"
+  },
+  {
+   "glyph": "𐀨",
+   "number": "B060",
+   "reading": "ra"
+  },
+  {
+   "glyph": "𐀩",
+   "number": "B027",
+   "reading": "re"
+  },
+  {
+   "glyph": "𐀪",
+   "number": "B053",
+   "reading": "ri"
+  },
+  {
+   "glyph": "𐀫",
+   "number": "B002",
+   "reading": "ro"
+  },
+  {
+   "glyph": "𐀬",
+   "number": "B026",
+   "reading": "ru"
+  },
+  {
+   "glyph": "𐀭",
+   "number": "B031",
+   "reading": "sa"
+  },
+  {
+   "glyph": "𐀮",
+   "number": "B009",
+   "reading": "se"
+  },
+  {
+   "glyph": "𐀯",
+   "number": "B041",
+   "reading": "si"
+  },
+  {
+   "glyph": "𐀰",
+   "number": "B012",
+   "reading": "so"
+  },
+  {
+   "glyph": "𐀱",
+   "number": "B058",
+   "reading": "su"
+  },
+  {
+   "glyph": "𐀲",
+   "number": "B059",
+   "reading": "ta"
+  },
+  {
+   "glyph": "𐀳",
+   "number": "B004",
+   "reading": "te"
+  },
+  {
+   "glyph": "𐀴",
+   "number": "B037",
+   "reading": "ti"
+  },
+  {
+   "glyph": "𐀵",
+   "number": "B005",
+   "reading": "to"
+  },
+  {
+   "glyph": "𐀶",
+   "number": "B069",
+   "reading": "tu"
+  },
+  {
+   "glyph": "𐀷",
+   "number": "B054",
+   "reading": "wa"
+  },
+  {
+   "glyph": "𐀸",
+   "number": "B075",
+   "reading": "we"
+  },
+  {
+   "glyph": "𐀹",
+   "number": "B040",
+   "reading": "wi"
+  },
+  {
+   "glyph": "𐀺",
+   "number": "B042",
+   "reading": "wo"
+  },
+  {
+   "glyph": "𐀼",
+   "number": "B017",
+   "reading": "za"
+  },
+  {
+   "glyph": "𐀽",
+   "number": "B074",
+   "reading": "ze"
+  },
+  {
+   "glyph": "𐀿",
+   "number": "B020",
+   "reading": "zo"
+  },
+  {
+   "glyph": "𐁀",
+   "number": "B025",
+   "reading": "a2"
+  },
+  {
+   "glyph": "𐁁",
+   "number": "B043",
+   "reading": "a3"
+  },
+  {
+   "glyph": "𐁂",
+   "number": "B085",
+   "reading": "au"
+  },
+  {
+   "glyph": "𐁃",
+   "number": "B071",
+   "reading": "dwe"
+  },
+  {
+   "glyph": "𐁄",
+   "number": "B090",
+   "reading": "dwo"
+  },
+  {
+   "glyph": "𐁅",
+   "number": "B048",
+   "reading": "nwa"
+  },
+  {
+   "glyph": "𐁆",
+   "number": "B029",
+   "reading": "pu2"
+  },
+  {
+   "glyph": "𐁇",
+   "number": "B062",
+   "reading": "pte"
+  },
+  {
+   "glyph": "𐁈",
+   "number": "B076",
+   "reading": "ra2"
+  },
+  {
+   "glyph": "𐁉",
+   "number": "B033",
+   "reading": "ra3"
+  },
+  {
+   "glyph": "𐁊",
+   "number": "B068",
+   "reading": "ro2"
+  },
+  {
+   "glyph": "𐁋",
+   "number": "B066",
+   "reading": "ta2"
+  },
+  {
+   "glyph": "𐁌",
+   "number": "B087",
+   "reading": "twe"
+  },
+  {
+   "glyph": "𐁍",
+   "number": "B091",
+   "reading": "two"
+  },
+  {
+   "glyph": "𐁐",
+   "number": "B018",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁑",
+   "number": "B019",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁒",
+   "number": "B022",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁓",
+   "number": "B034",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁔",
+   "number": "B047",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁕",
+   "number": "B049",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁖",
+   "number": "B056",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁗",
+   "number": "B063",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁘",
+   "number": "B064",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁙",
+   "number": "B079",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁚",
+   "number": "B082",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁛",
+   "number": "B083",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁜",
+   "number": "B086",
+   "reading": ""
+  },
+  {
+   "glyph": "𐁝",
+   "number": "B089",
+   "reading": ""
+  }
+ ],
+ "chronology": [
+  {
+   "name": {
+    "ru": "Неолит",
+    "en": "Neolithic"
+   },
+   "dates": {
+    "ru": "около 6800–3200 до н. э.",
+    "en": "about 6800–3200 BC"
+   }
+  },
+  {
+   "name": {
+    "ru": "Раннеэлладский I–III (EH)",
+    "en": "Early Helladic I–III (EH)"
+   },
+   "dates": {
+    "ru": "около 3100–2000",
+    "en": "about 3100–2000"
+   }
+  },
+  {
+   "name": {
+    "ru": "Среднеэлладский (MH)",
+    "en": "Middle Helladic (MH)"
+   },
+   "dates": {
+    "ru": "около 2000–1600",
+    "en": "about 2000–1600"
+   }
+  },
+  {
+   "name": {
+    "ru": "Позднеэлладский I (LH I)",
+    "en": "Late Helladic I (LH I)"
+   },
+   "dates": {
+    "ru": "около 1600–1500",
+    "en": "about 1600–1500"
+   }
+  },
+  {
+   "name": {
+    "ru": "Позднеэлладский II (LH II)",
+    "en": "Late Helladic II (LH II)"
+   },
+   "dates": {
+    "ru": "около 1500–1400",
+    "en": "about 1500–1400"
+   }
+  },
+  {
+   "name": {
+    "ru": "LH IIIA",
+    "en": "LH IIIA"
+   },
+   "dates": {
+    "ru": "около 1400–1300",
+    "en": "about 1400–1300"
+   }
+  },
+  {
+   "name": {
+    "ru": "LH IIIB — расцвет дворцов",
+    "en": "LH IIIB — palatial peak"
+   },
+   "dates": {
+    "ru": "около 1300–1200",
+    "en": "about 1300–1200"
+   }
+  },
+  {
+   "name": {
+    "ru": "LH IIIC — постдворцовый период",
+    "en": "LH IIIC — post-palatial"
+   },
+   "dates": {
+    "ru": "около 1200–1075",
+    "en": "about 1200–1075"
+   }
+  },
+  {
+   "name": {
+    "ru": "Субмикенский и протогеометрический",
+    "en": "Submycenaean and Protogeometric"
+   },
+   "dates": {
+    "ru": "около 1075–900",
+    "en": "about 1075–900"
+   }
+  },
+  {
+   "name": {
+    "ru": "Геометрика",
+    "en": "Geometric"
+   },
+   "dates": {
+    "ru": "около 900–700",
+    "en": "about 900–700"
+   }
+  },
+  {
+   "name": {
+    "ru": "Архаика",
+    "en": "Archaic"
+   },
+   "dates": {
+    "ru": "около 700–480",
+    "en": "about 700–480"
+   }
+  },
+  {
+   "name": {
+    "ru": "Классика",
+    "en": "Classical"
+   },
+   "dates": {
+    "ru": "480–323",
+    "en": "480–323"
+   }
+  },
+  {
+   "name": {
+    "ru": "Эллинизм",
+    "en": "Hellenistic"
+   },
+   "dates": {
+    "ru": "323–31",
+    "en": "323–31"
+   }
+  },
+  {
+   "name": {
+    "ru": "Римское время",
+    "en": "Roman"
+   },
+   "dates": {
+    "ru": "31 до н. э. — 330 н. э.",
+    "en": "31 BC–AD 330"
+   }
+  },
+  {
+   "name": {
+    "ru": "Византия",
+    "en": "Byzantine"
+   },
+   "dates": {
+    "ru": "330–1212 (Арголида)",
+    "en": "330–1212 (Argolid)"
+   }
+  },
+  {
+   "name": {
+    "ru": "Франки, Венеция, османы",
+    "en": "Franks, Venice, Ottomans"
+   },
+   "dates": {
+    "ru": "1212–1822",
+    "en": "1212–1822"
+   }
+  }
+ ],
+ "glossary": [
+  {
+   "term": {
+    "ru": "Толос",
+    "en": "Tholos"
+   },
+   "text": {
+    "ru": "Купольная гробница: круглая камера с ложным сводом под земляным курганом, к которой ведёт дромос.",
+    "en": "A beehive tomb: a round corbel-vaulted chamber under an earth mound, reached by a dromos."
+   }
+  },
+  {
+   "term": {
+    "ru": "Дромос",
+    "en": "Dromos"
+   },
+   "text": {
+    "ru": "Открытый коридор, ведущий к входу в толос или камерную гробницу.",
+    "en": "The open passage leading to the door of a tholos or chamber tomb."
+   }
+  },
+  {
+   "term": {
+    "ru": "Стомион",
+    "en": "Stomion"
+   },
+   "text": {
+    "ru": "Дверной проём гробницы между дромосом и камерой; после погребения закладывался камнем.",
+    "en": "The tomb doorway between dromos and chamber, walled up after a burial."
+   }
+  },
+  {
+   "term": {
+    "ru": "Камерная гробница",
+    "en": "Chamber tomb"
+   },
+   "text": {
+    "ru": "Семейная гробница, вырубленная в склоне холма, без кладки и кургана; самый распространённый тип микенского погребения.",
+    "en": "A family tomb cut into a hillside, without masonry or mound; the commonest Mycenaean burial type."
+   }
+  },
+  {
+   "term": {
+    "ru": "Шахтовая могила",
+    "en": "Shaft grave"
+   },
+   "text": {
+    "ru": "Глубокая прямоугольная яма с погребальной камерой на дне; характерна для конца среднего — начала позднего бронзового века.",
+    "en": "A deep rectangular pit with a burial chamber at the bottom, typical of the end of the Middle and start of the Late Bronze Age."
+   }
+  },
+  {
+   "term": {
+    "ru": "Ложный свод",
+    "en": "Corbelled vault"
+   },
+   "text": {
+    "ru": "Перекрытие из рядов камней, каждый из которых выступает над нижним, без настоящей арки.",
+    "en": "A roof of stone courses each projecting over the one below, without a true arch."
+   }
+  },
+  {
+   "term": {
+    "ru": "Треугольник разгрузки",
+    "en": "Relieving triangle"
+   },
+   "text": {
+    "ru": "Треугольный проём в кладке над перемычкой, снимающий с неё нагрузку; часто закрывался рельефной плитой.",
+    "en": "A triangular gap in the masonry above a lintel that takes the load off it, often closed by a carved slab."
+   }
+  },
+  {
+   "term": {
+    "ru": "Киклопическая кладка",
+    "en": "Cyclopean masonry"
+   },
+   "text": {
+    "ru": "Кладка из огромных необработанных или грубо отёсанных глыб, заполненная мелкими камнями; названа греками по киклопам.",
+    "en": "Masonry of huge unworked or roughly dressed blocks packed with small stones, named by the Greeks after the Cyclopes."
+   }
+  },
+  {
+   "term": {
+    "ru": "Мегарон",
+    "en": "Megaron"
+   },
+   "text": {
+    "ru": "Главный зал микенского дворца: портик, вестибюль и зал с круглым очагом и четырьмя колоннами.",
+    "en": "The main hall of a Mycenaean palace: porch, vestibule and a hall with round hearth and four columns."
+   }
+  },
+  {
+   "term": {
+    "ru": "Пропилон",
+    "en": "Propylon"
+   },
+   "text": {
+    "ru": "Парадный входной портик дворца или святилища.",
+    "en": "The monumental entrance porch of a palace or sanctuary."
+   }
+  },
+  {
+   "term": {
+    "ru": "Линейное письмо Б",
+    "en": "Linear B"
+   },
+   "text": {
+    "ru": "Слоговое письмо микенских дворцов (XV–XIII вв. до н. э.) для ранней формы греческого языка; расшифровано М. Вентрисом в 1952 г.",
+    "en": "The syllabic script of the Mycenaean palaces (15th–13th centuries BC) for an early form of Greek, deciphered by M. Ventris in 1952."
+   }
+  },
+  {
+   "term": {
+    "ru": "Ванакт",
+    "en": "Wanax"
+   },
+   "text": {
+    "ru": "Микенский царь (wa-na-ka), глава дворцового государства.",
+    "en": "The Mycenaean king (wa-na-ka), head of the palace state."
+   }
+  },
+  {
+   "term": {
+    "ru": "Телль",
+    "en": "Tell"
+   },
+   "text": {
+    "ru": "Холм, выросший из слоёв многовекового поселения, как в Лерне.",
+    "en": "A mound built up from the layers of a long-lived settlement, as at Lerna."
+   }
+  },
+  {
+   "term": {
+    "ru": "Стратиграфия",
+    "en": "Stratigraphy"
+   },
+   "text": {
+    "ru": "Последовательность культурных слоёв памятника, по которой строится относительная хронология.",
+    "en": "The sequence of a site's layers, on which relative chronology is built."
+   }
+  },
+  {
+   "term": {
+    "ru": "LH IIIB и т. п.",
+    "en": "LH IIIB etc."
+   },
+   "text": {
+    "ru": "Обозначения фаз позднеэлладского периода по стилю керамики; см. «Хронология».",
+    "en": "Labels for Late Helladic phases based on pottery style; see Chronology."
+   }
+  },
+  {
+   "term": {
+    "ru": "Сполии",
+    "en": "Spolia"
+   },
+   "text": {
+    "ru": "Античные блоки и рельефы, повторно использованные в более поздних постройках, например в византийских церквях.",
+    "en": "Ancient blocks and reliefs reused in later buildings, such as Byzantine churches."
+   }
+  },
+  {
+   "term": {
+    "ru": "Крестово-купольный храм",
+    "en": "Cross-in-square church"
+   },
+   "text": {
+    "ru": "Тип византийской церкви: квадрат с вписанным крестом и куполом на четырёх опорах.",
+    "en": "A Byzantine church type: a square with an inscribed cross and a dome on four supports."
+   }
+  },
+  {
+   "term": {
+    "ru": "Клуазонне",
+    "en": "Cloisonné masonry"
+   },
+   "text": {
+    "ru": "Кладка, в которой каждый камень обрамлён кирпичами; характерна для средневизантийской Греции.",
+    "en": "Masonry in which each stone is framed by bricks, typical of Middle Byzantine Greece."
+   }
+  }
+ ],
+ "routes": [
+  {
+   "id": "mycenae-day",
+   "name": {
+    "ru": "Микены и толосы",
+    "en": "Mycenae and its tholoi"
+   },
+   "summary": {
+    "ru": "Музей, цитадель, Круги могил и две парадные гробницы.",
+    "en": "Museum, citadel, grave circles and two grand tombs."
+   },
+   "stops": [
+    "mycenae-museum",
+    "lion-gate",
+    "grave-circle-a",
+    "mycenae-cult-centre",
+    "mycenae-palace",
+    "perseia-cistern",
+    "mycenae-north-gate",
+    "grave-circle-b",
+    "tomb-of-clytemnestra",
+    "treasury-of-atreus"
+   ]
+  },
+  {
+   "id": "tiryns-midea",
+   "name": {
+    "ru": "Тиринф, Мидея и Дендра",
+    "en": "Tiryns, Midea and Dendra"
+   },
+   "summary": {
+    "ru": "Две цитадели, некрополь и панцирь из Дендры в музее Нафплиона.",
+    "en": "Two citadels, a cemetery and the Dendra panoply in the Nafplio museum."
+   },
+   "stops": [
+    "tiryns-east-entrance",
+    "tiryns-galleries",
+    "tiryns-palace",
+    "tiryns-west-bastion",
+    "midea-east-gate",
+    "midea-megaron",
+    "dendra",
+    "nafplio-museum"
+   ]
+  },
+  {
+   "id": "argos-lerna",
+   "name": {
+    "ru": "Аргос и Лерна",
+    "en": "Argos and Lerna"
+   },
+   "summary": {
+    "ru": "Музей, агора и театр, акрополи Ларисы и Асписа, Дейра и Дом черепиц.",
+    "en": "Museum, agora and theatre, the Larisa and Aspis acropolises, the Deiras and the House of the Tiles."
+   },
+   "stops": [
+    "argos-museum",
+    "argos-agora",
+    "argos-theatre",
+    "argos-odeion",
+    "larisa",
+    "deiras",
+    "aspis",
+    "house-of-the-tiles"
+   ]
+  },
+  {
+   "id": "road-epidaurus",
+   "name": {
+    "ru": "Микенской дорогой в Эпидавр",
+    "en": "Along the Mycenaean road to Epidaurus"
+   },
+   "summary": {
+    "ru": "Мосты и толос у Казармы, затем святилище Асклепия.",
+    "en": "Bridges and the tholos at Kazarma, then the sanctuary of Asclepius."
+   },
+   "stops": [
+    "tiryns",
+    "asprochoma-bridge",
+    "arkadiko-bridge",
+    "kazarma-tholos",
+    "arkadiko-east-bridge",
+    "epidaurus-theatre",
+    "asklepios-temple",
+    "epidaurus-tholos",
+    "epidaurus-museum"
+   ]
+  },
+  {
+   "id": "byzantine",
+   "name": {
+    "ru": "Византийская Арголида",
+    "en": "Byzantine Argolid"
+   },
+   "summary": {
+    "ru": "Храмы элладской школы и крепости Нафплиона.",
+    "en": "Churches of the Helladic school and the fortresses of Nafplio."
+   },
+   "stops": [
+    "chonika",
+    "platanitis",
+    "merbaka",
+    "agia-moni",
+    "acronauplia",
+    "bourtzi",
+    "palamidi"
+   ]
+  }
+ ]
+}
