@@ -1,19 +1,16 @@
 import CoreText
 import SwiftUI
 
-/// Shared look: black and white, Didone display type, a 19th-century book face for reading.
+/// Shared look: black and white, Didone display type, the system serif for reading.
 enum Theme {
     /// Default UI spring: critically damped, no overshoot (apple-design skill).
     static let spring = Animation.spring(response: 0.35, dampingFraction: 1)
 
-    /// Bundled OFL fonts. Playfair Display (a Didone in the Bodoni and Didot line) sets titles;
-    /// Old Standard sets text. Both cover Latin and Cyrillic; the iOS Bodoni and Didot do not.
+    /// Playfair Display (OFL, a Didone in the Bodoni and Didot line, with Cyrillic) sets titles;
+    /// text is set in New York, the system serif.
     enum Typeface {
         static let display = "PlayfairDisplay-Regular"
         static let displaySemibold = "PlayfairDisplayRoman-SemiBold"
-        static let text = "OldStandardTT-Regular"
-        static let textItalic = "OldStandardTT-Italic"
-        static let textBold = "OldStandardTT-Bold"
     }
 
     /// Registers the bundled fonts for this process; call once at launch.
@@ -31,8 +28,9 @@ extension Font {
         .custom(semibold ? Theme.Typeface.displaySemibold : Theme.Typeface.display, size: size, relativeTo: style)
     }
 
+    /// Reading text in New York, the system serif: sturdier and more open than a Didone at small sizes.
     static func text(_ size: CGFloat, relativeTo style: TextStyle) -> Font {
-        .custom(Theme.Typeface.text, size: size, relativeTo: style)
+        .system(style, design: .serif)
     }
 
     static let siteTitle = display(36, relativeTo: .largeTitle)
@@ -42,7 +40,7 @@ extension Font {
     static let reading = text(18, relativeTo: .body)
     static let detail = text(15, relativeTo: .subheadline)
     static let label = text(12, relativeTo: .caption)
-    static let italicDetail = Font.custom(Theme.Typeface.textItalic, size: 16, relativeTo: .subheadline)
+    static let italicDetail = Font.system(.subheadline, design: .serif).italic()
 }
 
 extension View {

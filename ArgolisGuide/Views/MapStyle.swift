@@ -41,6 +41,8 @@ struct GuideMap: View {
     var period: Period?
     @State private var longitudeSpan = MKCoordinateRegion.argolid.span.longitudeDelta
     @State private var location = LocationAccess()
+    @AppStorage("showRoads") private var showRoads = true
+    @AppStorage("showCoast") private var showCoast = true
 
     /// Below this width in degrees, every feature is shown, not just the main sites.
     private let featureZoom = 0.12
@@ -49,12 +51,12 @@ struct GuideMap: View {
         Map(position: $position, selection: $selection) {
             UserAnnotation()
             // Shoreline of about 1250 BC: dotted, a reconstruction.
-            if !store.coast.isEmpty {
+            if showCoast && !store.coast.isEmpty {
                 MapPolyline(coordinates: store.coast.map(\.location))
                     .stroke(Color.primary.opacity(0.55), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, dash: [0.5, 6]))
             }
             // Mycenaean roads: dashed, because only bridges and culverts survive; those are markers.
-            ForEach(store.roads) { road in
+            ForEach(showRoads ? store.roads : []) { road in
                 MapPolyline(coordinates: road.points.map(\.location))
                     .stroke(Color.primary.opacity(0.7), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [7, 6]))
             }
@@ -81,8 +83,9 @@ struct GuideMap: View {
                         .font(.title3)
                         .frame(width: 32, height: 32)
                 }
-                .buttonStyle(.glass)
-                .buttonBorderShape(.circle)
+                .buttonStyle(.plain)
+                .background(Circle().fill(Color(uiColor: .systemBackground)))
+                .overlay(Circle().strokeBorder(Color.primary.opacity(0.2), lineWidth: 1))
                 .accessibilityLabel(Text("Show my location"))
                 .padding(.trailing, 10)
             }

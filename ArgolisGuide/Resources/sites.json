@@ -66,7 +66,11 @@
     ],
     "alsoIn": [
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Слои среднего бронзового века частично видны: апсидальные дома и могилы у Дома черепиц.",
+      "en": "Middle Bronze Age remains are partly visible: apsidal houses and graves by the House of the Tiles."
+    }
   },
   {
     "id": "mycenae",
@@ -145,7 +149,11 @@
     "alsoIn": [
       "earlyBronze",
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Ранне- и среднеэлладские слои известны по раскопкам; из среднего бронзового века на виду только Круг могил Б.",
+      "en": "Early and Middle Helladic levels are known from excavation; of the Middle Bronze Age only Grave Circle B is on view."
+    }
   },
   {
     "id": "tiryns",
@@ -221,7 +229,11 @@
     "alsoIn": [
       "earlyBronze",
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Слои раннего и среднего бронзового века лежат под дворцом и на месте не видны.",
+      "en": "Early and Middle Bronze Age levels lie under the palace and cannot be seen on site."
+    }
   },
   {
     "id": "midea",
@@ -290,7 +302,11 @@
     ],
     "alsoIn": [
       "earlyBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Укрепления раннего бронзового века найдены на верхнем акрополе в 2006 году; на месте почти не видны.",
+      "en": "Early Bronze Age defences found on the upper acropolis in 2006 are barely visible on site."
+    }
   },
   {
     "id": "dendra",
@@ -349,7 +365,8 @@
       "Persson A. W. New Tombs at Dendra near Midea. Lund, 1942.",
       "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-dam",
@@ -408,7 +425,8 @@
       "Zangger E. Landscape Changes around Tiryns during the Bronze Age // American Journal of Archaeology 98 (1994).",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "arkadiko-bridge",
@@ -466,7 +484,8 @@
       "Jansen A. G. A Study of the Remains of Mycenaean Roads and Stations of Bronze-Age Greece. Lewiston, 2002.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "asine",
@@ -532,7 +551,11 @@
     "alsoIn": [
       "earlyBronze",
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Остатки среднеэлладского поселения в нижнем городе видны лишь фрагментарно.",
+      "en": "Remains of the Middle Helladic settlement in the lower town are only fragmentary."
+    }
   },
   {
     "id": "heraion",
@@ -603,7 +626,11 @@
     "alsoIn": [
       "middleBronze",
       "mycenaean"
-    ]
+    ],
+    "remains": {
+      "ru": "Элладское поселение Просимны под святилищем известно только по раскопкам.",
+      "en": "The Helladic settlement of Prosymna under the sanctuary is known only from excavation."
+    }
   },
   {
     "id": "larisa",
@@ -663,7 +690,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epidaurus",
@@ -730,7 +758,8 @@
       "LiDonnici L. R. The Epidaurian Miracle Inscriptions. Atlanta, 1995.",
       "Edelstein E. J., Edelstein L. Asclepius: Collection and Interpretation of the Testimonies. Baltimore, 1945."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epidaurus-theatre",
@@ -792,7 +821,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "hellinikon-pyramid",
@@ -851,7 +881,8 @@
       "Lord L. E. The 'Pyramids' of Argolis // Hesperia 7 (1938).",
       "Theocaris P. S., Liritzis I., Galloway R. B. Dating of Two Hellenic Pyramids by a Novel Application of Thermoluminescence // Journal of Archaeological Science 24 (1997)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "argos",
@@ -922,7 +953,11 @@
     ],
     "alsoIn": [
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Среднеэлладские слои видны на Асписе; в самом городе они известны только по раскопкам.",
+      "en": "Middle Helladic remains are visible on Aspis; in the town itself they are known only from excavation."
+    }
   },
   {
     "id": "argos-theatre",
@@ -984,7 +1019,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "lion-gate",
@@ -1028,7 +1064,8 @@
       "Wace A. J. B. Mycenae: An Archaeological History and Guide. Princeton, 1949.",
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "grave-circle-a",
@@ -1075,7 +1112,8 @@
     ],
     "alsoIn": [
       "middleBronze"
-    ]
+    ],
+    "remains": null
   },
   {
     "id": "mycenae-palace",
@@ -1119,7 +1157,8 @@
       "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966.",
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "mycenae-cult-centre",
@@ -1163,7 +1202,8 @@
       "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966.",
       "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "mycenae-north-gate",
@@ -1204,7 +1244,8 @@
       "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966.",
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "perseia-cistern",
@@ -1249,7 +1290,8 @@
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "mycenae-museum",
@@ -1291,7 +1333,8 @@
     "bibliography": [
       "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "grave-circle-b",
@@ -1337,7 +1380,11 @@
     ],
     "alsoIn": [
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Видимый памятник среднего бронзового века: ограда и шахтовые могилы.",
+      "en": "A visible Middle Bronze Age monument: the enclosure and shaft graves."
+    }
   },
   {
     "id": "treasury-of-atreus",
@@ -1402,7 +1449,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976.",
       "Cavanagh W., Mee C. A Private Place: Death in Prehistoric Greece. Jonsered, 1998 (SIMA 125)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tomb-of-clytemnestra",
@@ -1444,7 +1492,8 @@
       "Mylonas G. E. Mycenae and the Mycenaean Age. Princeton, 1966.",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tomb-of-aegisthus",
@@ -1485,7 +1534,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "lion-tomb",
@@ -1526,7 +1576,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tomb-of-the-genii",
@@ -1567,7 +1618,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "kato-phournos",
@@ -1608,7 +1660,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epano-phournos",
@@ -1649,7 +1702,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "panagia-tholos",
@@ -1690,7 +1744,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "cyclopean-tomb",
@@ -1731,7 +1786,8 @@
       "Wace A. J. B. Excavations at Mycenae, 1921–1923 // Annual of the British School at Athens 25 (1921–1923).",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "mycenae-houses",
@@ -1775,7 +1831,8 @@
       "Wace A. J. B. Mycenae: An Archaeological History and Guide. Princeton, 1949.",
       "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "agamemnoneion",
@@ -1817,7 +1874,8 @@
     "bibliography": [
       "Cook J. M. The Agamemnoneion // Annual of the British School at Athens 48 (1953)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "chavos-bridge",
@@ -1858,7 +1916,8 @@
       "Jansen A. G. A Study of the Remains of Mycenaean Roads and Stations of Bronze-Age Greece. Lewiston, 2002.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-east-entrance",
@@ -1899,7 +1958,8 @@
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930.",
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-galleries",
@@ -1943,7 +2003,8 @@
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930.",
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-palace",
@@ -1987,7 +2048,8 @@
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930.",
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-lower-citadel",
@@ -2028,7 +2090,8 @@
       "Kilian K. Ausgrabungen in Tiryns 1976–1983 // Archäologischer Anzeiger (1978–1988).",
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-west-bastion",
@@ -2068,7 +2131,8 @@
     "bibliography": [
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-syringes",
@@ -2109,7 +2173,8 @@
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "tiryns-tholos",
@@ -2150,7 +2215,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976.",
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "argos-agora",
@@ -2194,7 +2260,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996.",
       "Marchetti P., Kolokotsas K. Le nymphée de l'agora d'Argos. Paris, 1995."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "argos-odeion",
@@ -2235,7 +2302,8 @@
       "Ginouvès R. Le théâtron à gradins droits et l'odéon d'Argos. Paris, 1972.",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "aphrodision",
@@ -2276,7 +2344,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "aspis",
@@ -2328,7 +2397,11 @@
       "Philippa-Touchais A., Touchais G., Voutsaki S., Wright J. (eds.) Mesohelladika: La Grèce continentale au Bronze Moyen. Athènes, 2010 (BCH Supplément 52).",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": {
+      "ru": "Слои среднего бронзового века видны: стены и дома поселения.",
+      "en": "Middle Bronze Age remains are visible: the settlement's walls and houses."
+    }
   },
   {
     "id": "deiras",
@@ -2382,7 +2455,8 @@
       "Deshayes J. Argos: les fouilles de la Deiras. Paris, 1966.",
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "argos-museum",
@@ -2424,7 +2498,8 @@
     "bibliography": [
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "prosymna-tombs",
@@ -2466,7 +2541,11 @@
     ],
     "alsoIn": [
       "middleBronze"
-    ]
+    ],
+    "remains": {
+      "ru": "Среднеэлладские могилы известны по раскопкам Блегена; на месте не видны.",
+      "en": "The Middle Helladic graves are known from Blegen's excavation and are not visible on site."
+    }
   },
   {
     "id": "prosymna-tholos",
@@ -2507,7 +2586,8 @@
       "Blegen C. W. Prosymna: The Helladic Settlement Preceding the Argive Heraeum. Cambridge, 1937.",
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "midea-east-gate",
@@ -2548,7 +2628,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133).",
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "midea-west-gate",
@@ -2589,7 +2670,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133).",
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "midea-megaron",
@@ -2629,7 +2711,8 @@
     "bibliography": [
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "house-of-the-tiles",
@@ -2673,7 +2756,8 @@
       "Shaw J. W. The Early Helladic II Corridor House: Development and Form // American Journal of Archaeology 91 (1987).",
       "Wiencke M. H. Lerna IV: The Architecture, Stratification, and Pottery of Lerna III. Princeton, 2000."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "asklepios-temple",
@@ -2714,7 +2798,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Burford A. The Greek Temple Builders at Epidauros. Liverpool, 1969."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epidaurus-tholos",
@@ -2757,7 +2842,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Burford A. The Greek Temple Builders at Epidauros. Liverpool, 1969."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epidaurus-stadium",
@@ -2797,7 +2883,8 @@
     "bibliography": [
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epidaurus-odeon",
@@ -2837,7 +2924,8 @@
     "bibliography": [
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "epidaurus-museum",
@@ -2878,7 +2966,8 @@
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891.",
       "LiDonnici L. R. The Epidaurian Miracle Inscriptions. Atlanta, 1995."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "apollo-maleatas",
@@ -2919,7 +3008,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "kazarma-tholos",
@@ -2959,7 +3049,8 @@
     "bibliography": [
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "kazarma-acropolis",
@@ -3000,7 +3091,8 @@
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "arkadiko-east-bridge",
@@ -3041,7 +3133,8 @@
       "Jansen A. G. A Study of the Remains of Mycenaean Roads and Stations of Bronze-Age Greece. Lewiston, 2002.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "asprochoma-bridge",
@@ -3082,7 +3175,8 @@
       "Jansen A. G. A Study of the Remains of Mycenaean Roads and Stations of Bronze-Age Greece. Lewiston, 2002.",
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "nafplio-museum",
@@ -3124,7 +3218,8 @@
     "bibliography": [
       "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "kokla",
@@ -3167,7 +3262,8 @@
       "Demakopoulou K. The Gold and Silver Vessels and Other Precious Finds from the Tholos Tomb at Kokla in the Argolid // Annual of the British School at Athens.",
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "berbati",
@@ -3209,7 +3305,8 @@
       "Wells B., Runnels C. (eds.) The Berbati-Limnes Archaeological Survey 1988–1990. Stockholm, 1996.",
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "zygouries",
@@ -3249,7 +3346,8 @@
     "bibliography": [
       "Blegen C. W. Zygouries: A Prehistoric Settlement in the Valley of Cleonae. Cambridge, Mass., 1928."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "ligourio-pyramid",
@@ -3289,7 +3387,8 @@
     "bibliography": [
       "Lord L. E. The 'Pyramids' of Argolis // Hesperia 7 (1938)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "enyalios",
@@ -3332,7 +3431,8 @@
       "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956.",
       "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "evangelistria",
@@ -3374,7 +3474,8 @@
     "bibliography": [
       "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "palaia-epidavros",
@@ -3417,7 +3518,8 @@
       "Homer. Iliad II.559–568 (Catalogue of Ships).",
       "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "little-theatre",
@@ -3455,7 +3557,8 @@
     "minor": true,
     "photos": [],
     "bibliography": [],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "merbaka",
@@ -3498,7 +3601,8 @@
       "Megaw A. H. S. The Chronology of Some Middle-Byzantine Churches // Annual of the British School at Athens 32 (1931–1932).",
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "agia-moni",
@@ -3542,7 +3646,8 @@
       "Megaw A. H. S. The Chronology of Some Middle-Byzantine Churches // Annual of the British School at Athens 32 (1931–1932).",
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "chonika",
@@ -3583,7 +3688,8 @@
       "Megaw A. H. S. The Chronology of Some Middle-Byzantine Churches // Annual of the British School at Athens 32 (1931–1932).",
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "platanitis",
@@ -3623,7 +3729,8 @@
     "bibliography": [
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "ligourio-church",
@@ -3663,7 +3770,8 @@
     "bibliography": [
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "argos-basilica",
@@ -3703,7 +3811,8 @@
     "bibliography": [
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "acronauplia",
@@ -3745,7 +3854,8 @@
     "bibliography": [
       "Andrews K. Castles of the Morea. Princeton, 1953."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "bourtzi",
@@ -3785,7 +3895,8 @@
     "bibliography": [
       "Andrews K. Castles of the Morea. Princeton, 1953."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
   },
   {
     "id": "palamidi",
@@ -3827,6 +3938,52 @@
     "bibliography": [
       "Andrews K. Castles of the Morea. Princeton, 1953."
     ],
-    "alsoIn": null
+    "alsoIn": null,
+    "remains": null
+  },
+  {
+    "id": "byzantine-museum",
+    "parent": null,
+    "kind": "museum",
+    "period": "museums",
+    "latitude": 37.6348,
+    "longitude": 22.72517,
+    "greekName": "Βυζαντινό Μουσείο Αργολίδας",
+    "name": {
+      "ru": "Византийский музей Арголиды",
+      "en": "Byzantine Museum of the Argolid"
+    },
+    "dating": {
+      "ru": "Аргос, казармы Каподистрии",
+      "en": "Argos, Kapodistrias barracks"
+    },
+    "summary": {
+      "ru": "Раннехристианская, византийская и поствизантийская Арголида.",
+      "en": "Early Christian, Byzantine and post-Byzantine Argolid."
+    },
+    "description": {
+      "ru": [
+        "Византийский музей Арголиды размещён в Аргосе, в восстановленных казармах эпохи Иоанна Каподистрии (первая половина XIX в.).",
+        "Экспозиция охватывает время от поздней античности до Нового времени: архитектурные детали и надписи раннехристианских базилик, фрагменты мозаик, скульптуру средневизантийских храмов Арголиды, иконы, керамику и монеты. Она дополняет на карте церкви Мербаки, Хоников и Агия Мони и крепости Аргоса и Нафплиона."
+      ],
+      "en": [
+        "The Byzantine Museum of the Argolid is in Argos, in the restored barracks of the time of Ioannis Kapodistrias (first half of the 19th century).",
+        "Its collection runs from late antiquity to modern times: architectural pieces and inscriptions from Early Christian basilicas, mosaic fragments, sculpture from the Middle Byzantine churches of the Argolid, icons, pottery and coins. It complements the churches of Merbaka, Chonika and Agia Moni and the fortresses of Argos and Nafplio on the map."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": [
+      "byzantine"
+    ],
+    "remains": null,
+    "bibliography": [
+      "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
+    ]
   }
 ]

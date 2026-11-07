@@ -78,7 +78,7 @@ enum SiteKind: String, Codable, CaseIterable {
     case citadel, city, palace, gate, graveCircle, tholos, chamberTombs, settlement
     case sanctuary, temple, theatre, stadium, agora, fortification, gallery, cistern
     case bridge, dam, pyramid, museum
-    // Byzantine and Venetian sites, marked with Greek letters instead of Linear B.
+    // Byzantine and Venetian sites, all marked with the chi-rho instead of Linear B.
     case church, monastery, basilica, castle
 
     var sign: LinearBSign {
@@ -102,10 +102,10 @@ enum SiteKind: String, Codable, CaseIterable {
         case .dam: LinearBSign(glyph: "\u{10012}", reading: "ko", word: "χῶμα", meaning: "Embankment")
         case .pyramid: LinearBSign(glyph: "\u{10022}", reading: "pu", word: "πυραμίς", meaning: "Pyramid")
         case .museum: LinearBSign(glyph: "\u{10018}", reading: "mu", word: "μουσεῖον", meaning: "Museum")
-        case .church: LinearBSign(glyph: "Ν", reading: "ν", word: "ναός", meaning: "Church")
-        case .monastery: LinearBSign(glyph: "Μ", reading: "μ", word: "μονή", meaning: "Monastery")
-        case .basilica: LinearBSign(glyph: "Β", reading: "β", word: "βασιλική", meaning: "Basilica")
-        case .castle: LinearBSign(glyph: "Κ", reading: "κ", word: "κάστρο", meaning: "Castle")
+        case .church: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "ναός", meaning: "Church")
+        case .monastery: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "μονή", meaning: "Monastery")
+        case .basilica: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "βασιλική", meaning: "Basilica")
+        case .castle: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "κάστρο", meaning: "Castle")
         }
     }
 
@@ -159,6 +159,8 @@ struct Site: Codable, Identifiable, Hashable {
     let photos: [SitePhotoInfo]
     /// Other periods with remains at the site, for the timeline filter.
     let alsoIn: [Period]?
+    /// What of the earlier phases can be seen on site today.
+    let remains: LocalizedText?
     /// Scholarly sources for the text, as full citations.
     let bibliography: [String]?
 

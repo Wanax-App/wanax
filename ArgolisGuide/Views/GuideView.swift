@@ -219,6 +219,7 @@ struct TimelineBar: View {
     var body: some View {
         ScrollView(.horizontal) {
             HStack(spacing: 6) {
+                LayersMenu()
                 chip(nil, title: String(localized: "All periods"), dates: "")
                 ForEach(Period.allCases.filter { $0 != .museums }) { item in
                     chip(item, title: String(localized: item.title), dates: String(localized: item.dates))
@@ -247,16 +248,31 @@ struct TimelineBar: View {
             .foregroundStyle(isOn ? Color(uiColor: .systemBackground) : .primary)
             .padding(.horizontal, 12)
             .padding(.vertical, 6)
-            .background {
-                // The chosen period is solid; the others sit on glass over the map.
-                if isOn {
-                    Capsule().fill(Color.primary)
-                } else {
-                    Capsule().fill(.clear).glassEffect(.regular, in: Capsule())
-                }
-            }
+            .background(Capsule().fill(isOn ? Color.primary : Color(uiColor: .systemBackground)))
+            .overlay(Capsule().strokeBorder(Color.primary.opacity(isOn ? 0 : 0.2), lineWidth: 1))
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
+}
+
+/// Shows or hides the reconstructed lines on the map.
+struct LayersMenu: View {
+    @AppStorage("showRoads") private var showRoads = true
+    @AppStorage("showCoast") private var showCoast = true
+
+    var body: some View {
+        Menu {
+            Toggle(String(localized: "Mycenaean roads"), isOn: $showRoads)
+            Toggle(String(localized: "Shoreline about 1250 BC"), isOn: $showCoast)
+        } label: {
+            Image(systemName: "square.3.layers.3d")
+                .font(.body)
+                .foregroundStyle(.primary)
+                .frame(width: 40, height: 40)
+                .background(Circle().fill(Color(uiColor: .systemBackground)))
+                .overlay(Circle().strokeBorder(Color.primary.opacity(0.2), lineWidth: 1))
+        }
+        .accessibilityLabel(Text("Map layers"))
     }
 }

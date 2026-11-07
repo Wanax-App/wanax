@@ -30,6 +30,10 @@ struct ReferenceTab: View {
                     NavigationLink { GlossaryView() } label: { Text("Glossary").font(.rowTitle) }
                     NavigationLink { SignLegendView() } label: { Text("Signs on the map").font(.rowTitle) }
                 } header: { header("Reference") }
+
+                Section {
+                    LanguagePicker()
+                } header: { header("Language") }
             }
             .listStyle(.plain)
             .displayTitle(String(localized: "Guide"))
@@ -184,5 +188,31 @@ struct GlossaryView: View {
         }
         .listStyle(.plain)
         .displayTitle(String(localized: "Glossary"))
+    }
+}
+
+/// Switches the app between Russian and English. iOS applies the choice at the next launch.
+struct LanguagePicker: View {
+    @State private var choice = AppLanguage.isRussian ? "ru" : "en"
+    @State private var changed = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Picker(String(localized: "Language"), selection: $choice) {
+                Text(verbatim: "Русский").tag("ru")
+                Text(verbatim: "English").tag("en")
+            }
+            .pickerStyle(.segmented)
+            .onChange(of: choice) { _, code in
+                UserDefaults.standard.set([code], forKey: "AppleLanguages")
+                changed = true
+            }
+            if changed {
+                Text(verbatim: "Перезапустите приложение · Restart the app to apply")
+                    .font(.label)
+                    .foregroundStyle(.secondary)
+            }
+        }
+        .padding(.vertical, 6)
     }
 }

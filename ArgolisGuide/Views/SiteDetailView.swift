@@ -88,6 +88,12 @@ struct SiteDetailView: View {
                 .padding(.vertical, 4)
             Text(site.dating.resolved)
                 .font(.detail)
+            if let remains = site.remains {
+                Text(remains.resolved)
+                    .font(.italicDetail)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
             if let parent = store.parent(of: site) {
                 NavigationLink(value: parent) {
                     Text(parent.name.resolved)

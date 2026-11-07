@@ -17,7 +17,7 @@ struct SignLegendView: View {
                     .font(.reading)
                     .lineSpacing(4)
                     .listRowSeparator(.hidden)
-                Text("Byzantine and Venetian sites are marked with the first letter of the Greek word, in the Greek alphabet.")
+                Text("Byzantine and Venetian sites are marked with the chi-rho, the early Christian monogram of Christ.")
                     .font(.reading)
                     .lineSpacing(4)
                     .listRowSeparator(.hidden)
