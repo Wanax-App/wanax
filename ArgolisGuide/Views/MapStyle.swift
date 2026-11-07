@@ -98,7 +98,7 @@ struct GuideMap: View {
 
     private var visibleSites: [Site] {
         store.sites.filter { site in
-            (period == nil || site.period == period)
+            (period.map(site.belongs(to:)) ?? true)
                 && (site.parent == nil || longitudeSpan < featureZoom || site.id == selection || period != nil)
         }
     }

@@ -157,11 +157,17 @@ struct Site: Codable, Identifiable, Hashable {
     /// Secondary points; their map labels appear only when zoomed in.
     let minor: Bool
     let photos: [SitePhotoInfo]
+    /// Other periods with remains at the site, for the timeline filter.
+    let alsoIn: [Period]?
     /// Scholarly sources for the text, as full citations.
     let bibliography: [String]?
 
     var coordinate: CLLocationCoordinate2D {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+    }
+
+    func belongs(to period: Period) -> Bool {
+        self.period == period || (alsoIn ?? []).contains(period)
     }
 }
 
