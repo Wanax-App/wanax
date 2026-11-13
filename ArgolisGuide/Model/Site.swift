@@ -161,6 +161,8 @@ struct Site: Codable, Identifiable, Hashable {
     let alsoIn: [Period]?
     /// What of the earlier phases can be seen on site today.
     let remains: LocalizedText?
+    /// Region outside the Argolid; nil for the Argolid itself.
+    let region: Region?
     /// Scholarly sources for the text, as full citations.
     let bibliography: [String]?
 
@@ -247,8 +249,13 @@ final class SiteStore {
         site.parent.flatMap(site(id:))
     }
 
+    /// Argolid sites of a period (sites elsewhere are listed by region).
     func mainSites(in period: Period) -> [Site] {
-        mainSites.filter { $0.period == period }
+        mainSites.filter { $0.period == period && $0.region == nil }
+    }
+
+    func mainSites(in region: Region) -> [Site] {
+        mainSites.filter { $0.region == region }
     }
 
     private static func loadOne<T: Decodable>(_ name: String) -> T? {
@@ -268,6 +275,34 @@ final class SiteStore {
         } catch {
             assertionFailure("\(name).json does not decode: \(error)")
             return []
+        }
+    }
+}
+
+/// Regions of Mycenaean Greece beyond the Argolid, in rough order from the Argolid outwards.
+enum Region: String, Codable, CaseIterable, Identifiable {
+    case corinthia, attica, saronic, boeotia, euboea, central, thessaly, epirus, ionian, achaea
+    case messenia, laconia, aegean, crete, anatolia
+
+    var id: String { rawValue }
+
+    var title: LocalizedStringResource {
+        switch self {
+        case .corinthia: "Corinthia"
+        case .attica: "Attica"
+        case .saronic: "Saronic Gulf"
+        case .boeotia: "Boeotia"
+        case .euboea: "Euboea"
+        case .central: "Phocis, Locris and Phthiotis"
+        case .thessaly: "Thessaly"
+        case .epirus: "Epirus"
+        case .ionian: "Ionian Islands"
+        case .achaea: "Achaea"
+        case .messenia: "Messenia"
+        case .laconia: "Laconia and Mani"
+        case .aegean: "Aegean Islands"
+        case .crete: "Crete"
+        case .anatolia: "Western Anatolia"
         }
     }
 }

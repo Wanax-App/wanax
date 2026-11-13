@@ -178,6 +178,26 @@
         }
       }
     },
+    "Achaea": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ахайя"
+          }
+        }
+      }
+    },
+    "Aegean Islands": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Острова Эгейского моря"
+          }
+        }
+      }
+    },
     "Agora": {
       "localizations": {
         "ru": {
@@ -239,12 +259,32 @@
         }
       }
     },
+    "Attica": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Аттика"
+          }
+        }
+      }
+    },
     "Basilica": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Базилика"
+          }
+        }
+      }
+    },
+    "Boeotia": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Беотия"
           }
         }
       }
@@ -380,6 +420,26 @@
         }
       }
     },
+    "Corinthia": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Коринфия"
+          }
+        }
+      }
+    },
+    "Crete": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Крит"
+          }
+        }
+      }
+    },
     "Dam": {
       "localizations": {
         "ru": {
@@ -486,6 +546,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Насыпь"
+          }
+        }
+      }
+    },
+    "Epirus": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эпир"
+          }
+        }
+      }
+    },
+    "Euboea": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эвбея"
           }
         }
       }
@@ -630,12 +710,32 @@
         }
       }
     },
+    "Ionian Islands": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ионические острова"
+          }
+        }
+      }
+    },
     "King": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Царь"
+          }
+        }
+      }
+    },
+    "Laconia and Mani": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лакония и Мани"
           }
         }
       }
@@ -710,6 +810,16 @@
         }
       }
     },
+    "Messenia": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мессения"
+          }
+        }
+      }
+    },
     "Middle Bronze Age": {
       "localizations": {
         "ru": {
@@ -770,6 +880,16 @@
         }
       }
     },
+    "Mycenaean Greece": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Микенская Греция"
+          }
+        }
+      }
+    },
     "Mycenaean roads": {
       "localizations": {
         "ru": {
@@ -816,6 +936,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Дворец"
+          }
+        }
+      }
+    },
+    "Phocis, Locris and Phthiotis": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фокида, Локрида и Фтиотида"
           }
         }
       }
@@ -886,6 +1016,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Святилище"
+          }
+        }
+      }
+    },
+    "Saronic Gulf": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Саронический залив"
           }
         }
       }
@@ -980,6 +1120,16 @@
         }
       }
     },
+    "Thessaly": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фессалия"
+          }
+        }
+      }
+    },
     "Tholos tomb": {
       "localizations": {
         "ru": {
@@ -1036,6 +1186,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Водоснабжение"
+          }
+        }
+      }
+    },
+    "Western Anatolia": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Западная Анатолия"
           }
         }
       }

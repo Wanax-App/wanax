@@ -70,7 +70,8 @@
     "remains": {
       "ru": "Слои среднего бронзового века частично видны: апсидальные дома и могилы у Дома черепиц.",
       "en": "Middle Bronze Age remains are partly visible: apsidal houses and graves by the House of the Tiles."
-    }
+    },
+    "region": null
   },
   {
     "id": "mycenae",
@@ -153,7 +154,8 @@
     "remains": {
       "ru": "Ранне- и среднеэлладские слои известны по раскопкам; из среднего бронзового века на виду только Круг могил Б.",
       "en": "Early and Middle Helladic levels are known from excavation; of the Middle Bronze Age only Grave Circle B is on view."
-    }
+    },
+    "region": null
   },
   {
     "id": "tiryns",
@@ -233,7 +235,8 @@
     "remains": {
       "ru": "Слои раннего и среднего бронзового века лежат под дворцом и на месте не видны.",
       "en": "Early and Middle Bronze Age levels lie under the palace and cannot be seen on site."
-    }
+    },
+    "region": null
   },
   {
     "id": "midea",
@@ -306,7 +309,8 @@
     "remains": {
       "ru": "Укрепления раннего бронзового века найдены на верхнем акрополе в 2006 году; на месте почти не видны.",
       "en": "Early Bronze Age defences found on the upper acropolis in 2006 are barely visible on site."
-    }
+    },
+    "region": null
   },
   {
     "id": "dendra",
@@ -366,7 +370,8 @@
       "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-dam",
@@ -426,7 +431,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "arkadiko-bridge",
@@ -485,7 +491,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "asine",
@@ -555,7 +562,8 @@
     "remains": {
       "ru": "Остатки среднеэлладского поселения в нижнем городе видны лишь фрагментарно.",
       "en": "Remains of the Middle Helladic settlement in the lower town are only fragmentary."
-    }
+    },
+    "region": null
   },
   {
     "id": "heraion",
@@ -630,7 +638,8 @@
     "remains": {
       "ru": "Элладское поселение Просимны под святилищем известно только по раскопкам.",
       "en": "The Helladic settlement of Prosymna under the sanctuary is known only from excavation."
-    }
+    },
+    "region": null
   },
   {
     "id": "larisa",
@@ -691,7 +700,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epidaurus",
@@ -759,7 +769,8 @@
       "Edelstein E. J., Edelstein L. Asclepius: Collection and Interpretation of the Testimonies. Baltimore, 1945."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epidaurus-theatre",
@@ -822,7 +833,8 @@
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "hellinikon-pyramid",
@@ -882,7 +894,8 @@
       "Theocaris P. S., Liritzis I., Galloway R. B. Dating of Two Hellenic Pyramids by a Novel Application of Thermoluminescence // Journal of Archaeological Science 24 (1997)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "argos",
@@ -957,7 +970,8 @@
     "remains": {
       "ru": "Среднеэлладские слои видны на Асписе; в самом городе они известны только по раскопкам.",
       "en": "Middle Helladic remains are visible on Aspis; in the town itself they are known only from excavation."
-    }
+    },
+    "region": null
   },
   {
     "id": "argos-theatre",
@@ -1020,7 +1034,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "lion-gate",
@@ -1065,7 +1080,8 @@
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "grave-circle-a",
@@ -1113,7 +1129,8 @@
     "alsoIn": [
       "middleBronze"
     ],
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "mycenae-palace",
@@ -1158,7 +1175,8 @@
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "mycenae-cult-centre",
@@ -1203,7 +1221,8 @@
       "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "mycenae-north-gate",
@@ -1245,7 +1264,8 @@
       "Iakovidis S. E. et al. Archaeological Atlas of Mycenae. Athens, 2003."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "perseia-cistern",
@@ -1291,7 +1311,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "mycenae-museum",
@@ -1334,7 +1355,8 @@
       "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "grave-circle-b",
@@ -1384,7 +1406,8 @@
     "remains": {
       "ru": "Видимый памятник среднего бронзового века: ограда и шахтовые могилы.",
       "en": "A visible Middle Bronze Age monument: the enclosure and shaft graves."
-    }
+    },
+    "region": null
   },
   {
     "id": "treasury-of-atreus",
@@ -1450,7 +1473,8 @@
       "Cavanagh W., Mee C. A Private Place: Death in Prehistoric Greece. Jonsered, 1998 (SIMA 125)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tomb-of-clytemnestra",
@@ -1493,7 +1517,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tomb-of-aegisthus",
@@ -1535,7 +1560,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "lion-tomb",
@@ -1577,7 +1603,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tomb-of-the-genii",
@@ -1619,7 +1646,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "kato-phournos",
@@ -1661,7 +1689,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epano-phournos",
@@ -1703,7 +1732,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "panagia-tholos",
@@ -1745,7 +1775,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "cyclopean-tomb",
@@ -1787,7 +1818,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "mycenae-houses",
@@ -1832,7 +1864,8 @@
       "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "agamemnoneion",
@@ -1875,7 +1908,8 @@
       "Cook J. M. The Agamemnoneion // Annual of the British School at Athens 48 (1953)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "chavos-bridge",
@@ -1917,7 +1951,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-east-entrance",
@@ -1959,7 +1994,8 @@
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-galleries",
@@ -2004,7 +2040,8 @@
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-palace",
@@ -2049,7 +2086,8 @@
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-lower-citadel",
@@ -2091,7 +2129,8 @@
       "Maran J. Tiryns // Cline E. H. (ed.) The Oxford Handbook of the Bronze Age Aegean. Oxford, 2010."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-west-bastion",
@@ -2132,7 +2171,8 @@
       "Müller K. Tiryns III: Die Architektur der Burg und des Palastes. Augsburg, 1930."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-syringes",
@@ -2174,7 +2214,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "tiryns-tholos",
@@ -2216,7 +2257,8 @@
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "argos-agora",
@@ -2261,7 +2303,8 @@
       "Marchetti P., Kolokotsas K. Le nymphée de l'agora d'Argos. Paris, 1995."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "argos-odeion",
@@ -2303,7 +2346,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "aphrodision",
@@ -2345,7 +2389,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "aspis",
@@ -2401,7 +2446,8 @@
     "remains": {
       "ru": "Слои среднего бронзового века видны: стены и дома поселения.",
       "en": "Middle Bronze Age remains are visible: the settlement's walls and houses."
-    }
+    },
+    "region": null
   },
   {
     "id": "deiras",
@@ -2456,7 +2502,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "argos-museum",
@@ -2499,7 +2546,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "prosymna-tombs",
@@ -2545,7 +2593,8 @@
     "remains": {
       "ru": "Среднеэлладские могилы известны по раскопкам Блегена; на месте не видны.",
       "en": "The Middle Helladic graves are known from Blegen's excavation and are not visible on site."
-    }
+    },
+    "region": null
   },
   {
     "id": "prosymna-tholos",
@@ -2587,7 +2636,8 @@
       "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "midea-east-gate",
@@ -2629,7 +2679,8 @@
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "midea-west-gate",
@@ -2671,7 +2722,8 @@
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "midea-megaron",
@@ -2712,7 +2764,8 @@
       "Walberg G. Midea: The Megaron Complex and Shrine Area. Excavations on the Lower Terraces 1994–1997. Philadelphia, 2007."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "house-of-the-tiles",
@@ -2757,7 +2810,8 @@
       "Wiencke M. H. Lerna IV: The Architecture, Stratification, and Pottery of Lerna III. Princeton, 2000."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "asklepios-temple",
@@ -2799,7 +2853,8 @@
       "Burford A. The Greek Temple Builders at Epidauros. Liverpool, 1969."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epidaurus-tholos",
@@ -2843,7 +2898,8 @@
       "Burford A. The Greek Temple Builders at Epidauros. Liverpool, 1969."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epidaurus-stadium",
@@ -2884,7 +2940,8 @@
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epidaurus-odeon",
@@ -2925,7 +2982,8 @@
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "epidaurus-museum",
@@ -2967,7 +3025,8 @@
       "LiDonnici L. R. The Epidaurian Miracle Inscriptions. Atlanta, 1995."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "apollo-maleatas",
@@ -3009,7 +3068,8 @@
       "Kavvadias P. Fouilles d'Épidaure. Athènes, 1891."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "kazarma-tholos",
@@ -3050,7 +3110,8 @@
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "kazarma-acropolis",
@@ -3092,7 +3153,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "arkadiko-east-bridge",
@@ -3134,7 +3196,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "asprochoma-bridge",
@@ -3176,7 +3239,8 @@
       "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006 (SIMA 133)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "nafplio-museum",
@@ -3219,7 +3283,8 @@
       "Åström P. The Cuirass Tomb and Other Finds at Dendra. Part 1: The Chamber Tombs. Göteborg, 1977 (SIMA 4)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "kokla",
@@ -3263,7 +3328,8 @@
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "berbati",
@@ -3306,7 +3372,8 @@
       "Dirlik N. The Tholos Tombs of Mycenaean Greece (thesis). 2012."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "zygouries",
@@ -3347,7 +3414,8 @@
       "Blegen C. W. Zygouries: A Prehistoric Settlement in the Valley of Cleonae. Cambridge, Mass., 1928."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "ligourio-pyramid",
@@ -3388,7 +3456,8 @@
       "Lord L. E. The 'Pyramids' of Argolis // Hesperia 7 (1938)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "enyalios",
@@ -3432,7 +3501,8 @@
       "French E. Mycenae: Agamemnon's Capital. The Site in Its Setting. Stroud, 2002."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "evangelistria",
@@ -3475,7 +3545,8 @@
       "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "palaia-epidavros",
@@ -3519,7 +3590,8 @@
       "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "little-theatre",
@@ -3558,7 +3630,8 @@
     "photos": [],
     "bibliography": [],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "merbaka",
@@ -3602,7 +3675,8 @@
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "agia-moni",
@@ -3647,7 +3721,8 @@
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "chonika",
@@ -3689,7 +3764,8 @@
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "platanitis",
@@ -3730,7 +3806,8 @@
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "ligourio-church",
@@ -3771,7 +3848,8 @@
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "argos-basilica",
@@ -3812,7 +3890,8 @@
       "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "acronauplia",
@@ -3855,7 +3934,8 @@
       "Andrews K. Castles of the Morea. Princeton, 1953."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "bourtzi",
@@ -3896,7 +3976,8 @@
       "Andrews K. Castles of the Morea. Princeton, 1953."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "palamidi",
@@ -3939,7 +4020,8 @@
       "Andrews K. Castles of the Morea. Princeton, 1953."
     ],
     "alsoIn": null,
-    "remains": null
+    "remains": null,
+    "region": null
   },
   {
     "id": "byzantine-museum",
@@ -3984,6 +4066,1603 @@
     "remains": null,
     "bibliography": [
       "Bouras Ch. Byzantine and Post-Byzantine Architecture in Greece. Athens, 2001."
-    ]
+    ],
+    "region": null
+  },
+  {
+    "id": "korakou",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.93249,
+    "longitude": 22.90357,
+    "greekName": null,
+    "name": {
+      "ru": "Коракоу",
+      "en": "Korakou"
+    },
+    "dating": {
+      "ru": "EH — LH IIIC",
+      "en": "EH–LH IIIC"
+    },
+    "summary": {
+      "ru": "Прибрежное поселение у Коринфа, давшее первую стратиграфию элладского периода.",
+      "en": "A coastal settlement near Corinth that gave the first Helladic stratigraphy."
+    },
+    "description": {
+      "ru": [
+        "Поселение на низком холме у старой гавани Коринфа. Раскопки К. Бледжена (1915–1916) впервые позволили разделить материковый бронзовый век на ранне-, средне- и позднеэлладский периоды — схему, которой пользуются до сих пор.",
+        "В LH III здесь стояли дома с мегароном; поселение пережило крушение дворцов и существовало в LH IIIC."
+      ],
+      "en": [
+        "A settlement on a low hill by the old harbour of Corinth. C. Blegen's excavations (1915–1916) first divided the mainland Bronze Age into Early, Middle and Late Helladic, a scheme still in use.",
+        "In LH III it had megaron houses; it outlived the fall of the palaces and lasted into LH IIIC."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Blegen C. W. Korakou: A Prehistoric Settlement near Corinth. Boston; New York, 1921.",
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "corinthia"
+  },
+  {
+    "id": "tsoungiza",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.8096,
+    "longitude": 22.70585,
+    "greekName": null,
+    "name": {
+      "ru": "Цунгиза",
+      "en": "Tsoungiza"
+    },
+    "dating": {
+      "ru": "Неолит — LH IIIB",
+      "en": "Neolithic–LH IIIB"
+    },
+    "summary": {
+      "ru": "Холм в Немейской долине с поселением бронзового века.",
+      "en": "A hill in the Nemea valley with a Bronze Age settlement."
+    },
+    "description": {
+      "ru": [
+        "Холм над Немейской долиной с поселением от неолита до LH IIIB. Исследования Немейского проекта (Дж. Райт и др.) показали, как микенский дворец в Микенах втягивал соседние долины в свою экономику; здесь найдены остатки ритуального пира LH IIIA1."
+      ],
+      "en": [
+        "A hill above the Nemea valley with a settlement from the Neolithic to LH IIIB. The Nemea Valley Archaeological Project (J. Wright and others) showed how the Mycenae palace drew neighbouring valleys into its economy; remains of an LH IIIA1 ritual feast were found here."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Wright J. C. et al. The Nemea Valley Archaeological Project: A Preliminary Report // Hesperia 59 (1990).",
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "corinthia"
+  },
+  {
+    "id": "athens-acropolis",
+    "parent": null,
+    "kind": "citadel",
+    "period": "mycenaean",
+    "latitude": 37.97167,
+    "longitude": 23.72611,
+    "greekName": "Ακρόπολη",
+    "name": {
+      "ru": "Микенский акрополь Афин",
+      "en": "Mycenaean Acropolis of Athens"
+    },
+    "dating": {
+      "ru": "LH IIIB",
+      "en": "LH IIIB"
+    },
+    "summary": {
+      "ru": "Киклопическая стена и подземный водоисточник на Акрополе.",
+      "en": "A Cyclopean wall and underground water supply on the Acropolis."
+    },
+    "description": {
+      "ru": [
+        "В LH IIIB на Акрополе возвели киклопическую стену («Пеларгикон»), участки которой видны у Пропилей и южнее Парфенона, и устроили подземный водоисточник в северной скале — по той же программе, что в Микенах и Тиринфе. Предполагаемый дворец на вершине уничтожен позднейшим строительством."
+      ],
+      "en": [
+        "In LH IIIB the Acropolis received a Cyclopean wall (the \"Pelargikon\"), stretches of which survive by the Propylaea and south of the Parthenon, and an underground water supply in the north rock, in the same programme as Mycenae and Tiryns. The presumed palace on the summit was erased by later building."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Iakovidis S. E. Late Helladic Citadels on Mainland Greece. Leiden, 1983.",
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "attica"
+  },
+  {
+    "id": "eleusis",
+    "parent": null,
+    "kind": "sanctuary",
+    "period": "mycenaean",
+    "latitude": 38.04,
+    "longitude": 23.5381,
+    "greekName": null,
+    "name": {
+      "ru": "Элевсин",
+      "en": "Eleusis"
+    },
+    "dating": {
+      "ru": "MH — LH IIIC; святилище — с геометрики",
+      "en": "MH–LH IIIC; sanctuary from the Geometric period"
+    },
+    "summary": {
+      "ru": "Микенское здание под Телестерием Деметры.",
+      "en": "A Mycenaean building beneath Demeter's Telesterion."
+    },
+    "description": {
+      "ru": [
+        "Под Телестерием — залом Элевсинских мистерий — Г. Милонас выявил мегарон LH, который часть исследователей считает ранним святилищем Деметры, хотя непрерывность культа с бронзового века спорна. Поселение и некрополь существовали со среднеэлладского времени."
+      ],
+      "en": [
+        "Beneath the Telesterion, the hall of the Eleusinian Mysteries, G. Mylonas found an LH megaron that some take for an early shrine of Demeter, though continuity of cult from the Bronze Age is debated. A settlement and cemetery existed from Middle Helladic times."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": [
+      "middleBronze",
+      "classical"
+    ],
+    "remains": null,
+    "bibliography": [
+      "Mylonas G. E. Eleusis and the Eleusinian Mysteries. Princeton, 1961.",
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "attica"
+  },
+  {
+    "id": "perati",
+    "parent": null,
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 37.8958,
+    "longitude": 24.0318,
+    "greekName": null,
+    "name": {
+      "ru": "Перати",
+      "en": "Perati"
+    },
+    "dating": {
+      "ru": "LH IIIC",
+      "en": "LH IIIC"
+    },
+    "summary": {
+      "ru": "Крупнейший некрополь постдворцовой эпохи на востоке Аттики.",
+      "en": "The largest post-palatial cemetery, in eastern Attica."
+    },
+    "description": {
+      "ru": [
+        "Около 220 камерных гробниц и кремаций LH IIIC на побережье у Порто-Рафти, раскопанных С. Яковидисом. Импорт с Крита, Кипра, из Египта и Сирии показывает, что морские связи Аттики сохранились и после крушения дворцов."
+      ],
+      "en": [
+        "Some 220 chamber tombs and cremations of LH IIIC on the coast by Porto Rafti, excavated by S. Iakovidis. Imports from Crete, Cyprus, Egypt and Syria show that Attica's sea links survived the fall of the palaces."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Iakovidis S. E. Περατή: το νεκροταφείον. Athens, 1969–1970.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "attica"
+  },
+  {
+    "id": "thorikos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 37.7395,
+    "longitude": 24.0575,
+    "greekName": null,
+    "name": {
+      "ru": "Торикос",
+      "en": "Thorikos"
+    },
+    "dating": {
+      "ru": "MH — LH; затем классика",
+      "en": "MH–LH; later Classical"
+    },
+    "summary": {
+      "ru": "Ранние толосы на холме Велатури у Лавриона (координаты приблизительны).",
+      "en": "Early tholoi on Velatouri hill near Laurion (approximate position)."
+    },
+    "description": {
+      "ru": [
+        "На холме Велатури у Лавриона находятся одни из древнейших толосов Аттики (LH I–II) с эллиптической камерой; рядом — поселение, связанное, вероятно, с серебряными и свинцовыми рудниками Лавриона. Бельгийская экспедиция исследует памятник с 1960-х."
+      ],
+      "en": [
+        "Velatouri hill near Laurion holds some of the oldest tholoi in Attica (LH I–II), one with an elliptical chamber; the settlement nearby was probably tied to the Laurion silver and lead mines. A Belgian expedition has worked here since the 1960s."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": [
+      "classical"
+    ],
+    "remains": null,
+    "bibliography": [
+      "Mussche H. F. Thorikos: A Guide to the Excavations. Brussels, 1974.",
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "attica"
+  },
+  {
+    "id": "kolonna",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.7525,
+    "longitude": 23.4245,
+    "greekName": null,
+    "name": {
+      "ru": "Колонна (Эгина)",
+      "en": "Kolonna, Aegina"
+    },
+    "dating": {
+      "ru": "EH — LH",
+      "en": "EH–LH"
+    },
+    "summary": {
+      "ru": "Укреплённый центр среднего бронзового века на Эгине (координаты приблизительны).",
+      "en": "A fortified Middle Bronze Age centre on Aegina (approximate position)."
+    },
+    "description": {
+      "ru": [
+        "Мыс у города Эгины с укреплённым поселением, особенно значимым в среднеэлладское время, когда Эгина была крупным центром торговли и керамического производства в Сароническом заливе. В микенское время её роль уменьшилась."
+      ],
+      "en": [
+        "A headland by Aegina town with a fortified settlement, especially important in the Middle Helladic, when Aegina was a major centre of trade and pottery in the Saronic Gulf. Its role declined in Mycenaean times."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": [
+      "earlyBronze",
+      "middleBronze"
+    ],
+    "remains": null,
+    "bibliography": [
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "saronic"
+  },
+  {
+    "id": "methana-shrine",
+    "parent": null,
+    "kind": "sanctuary",
+    "period": "mycenaean",
+    "latitude": 37.5934,
+    "longitude": 23.4016,
+    "greekName": null,
+    "name": {
+      "ru": "Святилище Агиос Константинос (Метана)",
+      "en": "Agios Konstantinos sanctuary, Methana"
+    },
+    "dating": {
+      "ru": "LH IIIA–IIIC",
+      "en": "LH IIIA–IIIC"
+    },
+    "summary": {
+      "ru": "Микенское святилище с сотнями фигурок.",
+      "en": "A Mycenaean shrine with hundreds of figurines."
+    },
+    "description": {
+      "ru": [
+        "Небольшое святилище на полуострове Метана, исследованное Э. Консолаки: комната со скамьями и сотни терракотовых фигурок — быков, всадников, колесниц и людей. Один из немногих хорошо сохранившихся сельских культовых памятников микенской эпохи."
+      ],
+      "en": [
+        "A small sanctuary on the Methana peninsula, excavated by E. Konsolaki: a room with benches and hundreds of terracotta figurines of bulls, riders, chariots and people. One of the few well-preserved rural cult sites of the Mycenaean age."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "saronic"
+  },
+  {
+    "id": "thebes-cadmea",
+    "parent": null,
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 38.3194,
+    "longitude": 23.3167,
+    "greekName": "Καδμεία",
+    "name": {
+      "ru": "Кадмея (Фивы)",
+      "en": "Cadmea, Thebes"
+    },
+    "dating": {
+      "ru": "LH IIIA–IIIB",
+      "en": "LH IIIA–IIIB"
+    },
+    "summary": {
+      "ru": "Дворцовый центр под современными Фивами; таблички линейного письма Б.",
+      "en": "A palace centre under modern Thebes; Linear B tablets."
+    },
+    "description": {
+      "ru": [
+        "Микенский дворец на холме Кадмея известен по фрагментам, раскопанным под городскими кварталами: «Дом Кадма», мастерские, сокровищница с лазуритовыми цилиндрическими печатями с Востока и несколько сотен табличек линейного письма Б, упоминающих поставки и божеств.",
+        "Фивы — главный кандидат на столицу микенской Беотии; в мифах это город Кадма и Эдипа."
+      ],
+      "en": [
+        "The Mycenaean palace on the Cadmea hill is known from fragments dug beneath the city blocks: the \"House of Cadmus\", workshops, a treasury with lapis lazuli cylinder seals from the East, and several hundred Linear B tablets recording deliveries and deities.",
+        "Thebes is the leading candidate for the capital of Mycenaean Boeotia; in myth it is the city of Cadmus and Oedipus."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Aravantinos V., Godart L., Sacconi A. Thèbes: fouilles de la Cadmée I. Pisa; Roma, 2001.",
+      "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956.",
+      "Iakovidis S. E. Late Helladic Citadels on Mainland Greece. Leiden, 1983."
+    ],
+    "region": "boeotia"
+  },
+  {
+    "id": "proitid-gate",
+    "parent": "thebes-cadmea",
+    "kind": "gate",
+    "period": "mycenaean",
+    "latitude": 38.3211,
+    "longitude": 23.3198,
+    "greekName": null,
+    "name": {
+      "ru": "Ворота Проитиды",
+      "en": "Proitid Gate"
+    },
+    "dating": {
+      "ru": "LH IIIB",
+      "en": "LH IIIB"
+    },
+    "summary": {
+      "ru": "Микенская фортификация у предполагаемых ворот Проитиды.",
+      "en": "Mycenaean fortification at the possible Proitid Gate."
+    },
+    "description": {
+      "ru": [
+        "Остатки микенской стены у места, отождествляемого с Проитидскими воротами — одними из семи ворот Фив в мифе."
+      ],
+      "en": [
+        "Remains of a Mycenaean wall at the spot identified with the Proitid Gate, one of the seven gates of Thebes in myth."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Iakovidis S. E. Late Helladic Citadels on Mainland Greece. Leiden, 1983."
+    ],
+    "region": "boeotia"
+  },
+  {
+    "id": "gla",
+    "parent": null,
+    "kind": "citadel",
+    "period": "mycenaean",
+    "latitude": 38.4833,
+    "longitude": 23.1819,
+    "greekName": "Γλας",
+    "name": {
+      "ru": "Гла",
+      "en": "Gla"
+    },
+    "dating": {
+      "ru": "LH IIIB",
+      "en": "LH IIIB"
+    },
+    "summary": {
+      "ru": "Крупнейшая микенская крепость на острове бывшего озера Копаида.",
+      "en": "The largest Mycenaean fortress, on an island in former Lake Kopais."
+    },
+    "description": {
+      "ru": [
+        "Крепость на скалистом острове в бывшем озере Копаида: стены длиной около 2,8 км окружают площадь около 20 га — вдесятеро больше Микен. Внутри — дворцовое здание (так называемый мегарон) и ряды складов.",
+        "Гла связывают с микенской программой осушения Копаиды системой дамб и каналов. Крепость существовала недолго и была разрушена и покинута около 1200 г. до н. э. (Iakovidis 2001)."
+      ],
+      "en": [
+        "A fortress on a rocky island in former Lake Kopais: walls about 2.8 km long enclose some 20 ha, ten times the area of Mycenae. Inside are a palatial building (the so-called megaron) and rows of storerooms.",
+        "Gla is linked with the Mycenaean drainage of the Kopais by dykes and canals. It was short-lived, destroyed and abandoned around 1200 BC (Iakovidis 2001)."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Iakovidis S. E. Gla and the Kopais in the 13th Century BC. Athens, 2001.",
+      "Hope Simpson R., Hagel D. K. Mycenaean Fortifications, Highways, Dams and Canals. Sävedalen, 2006."
+    ],
+    "region": "boeotia"
+  },
+  {
+    "id": "orchomenos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 38.48333,
+    "longitude": 22.98333,
+    "greekName": "Ορχομενός",
+    "name": {
+      "ru": "Орхомен и «Сокровищница Миния»",
+      "en": "Orchomenos and the Treasury of Minyas"
+    },
+    "dating": {
+      "ru": "LH IIIA–IIIB",
+      "en": "LH IIIA–IIIB"
+    },
+    "summary": {
+      "ru": "Толос, соперничающий с Сокровищницей Атрея.",
+      "en": "A tholos rivalling the Treasury of Atreus."
+    },
+    "description": {
+      "ru": [
+        "Орхомен — микенский центр на западном берегу Копаиды, связанный в мифе с богатыми минийцами. Толос, известный как «Сокровищница Миния» (раскопан Шлиманом в 1880–1881 гг.), по размерам близок к Сокровищнице Атрея; в боковой камере сохранился потолок из зелёного сланца с резными спиралями и розетками."
+      ],
+      "en": [
+        "Orchomenos was a Mycenaean centre on the west shore of the Kopais, linked in myth with the wealthy Minyans. The tholos known as the Treasury of Minyas (excavated by Schliemann in 1880–1881) is close in size to the Treasury of Atreus; its side chamber keeps a green schist ceiling carved with spirals and rosettes."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Schliemann H. Orchomenos. Leipzig, 1881.",
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "boeotia"
+  },
+  {
+    "id": "lefkandi",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 38.4125,
+    "longitude": 23.67528,
+    "greekName": null,
+    "name": {
+      "ru": "Лефканди",
+      "en": "Lefkandi"
+    },
+    "dating": {
+      "ru": "LH IIIC — ранний железный век",
+      "en": "LH IIIC–Early Iron Age"
+    },
+    "summary": {
+      "ru": "Поселение на мысу Ксеропполи, ключ к переходу от бронзы к железу.",
+      "en": "A settlement on Xeropolis, key to the transition from bronze to iron."
+    },
+    "description": {
+      "ru": [
+        "Поселение на мысу Ксеропполи на Эвбее процветало в LH IIIC и непрерывно продолжилось в ранний железный век; знаменитое «героон» X в. до н. э. на соседнем некрополе Тумба показывает богатство элиты после микенской эпохи."
+      ],
+      "en": [
+        "The settlement on the Xeropolis headland of Euboea flourished in LH IIIC and carried on unbroken into the Early Iron Age; the famous 10th-century BC \"heroon\" in the nearby Toumba cemetery shows the wealth of the post-Mycenaean elite."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Popham M. R., Sackett L. H. (eds.) Lefkandi I: The Iron Age. London, 1980.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "euboea"
+  },
+  {
+    "id": "kynos",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 38.7234,
+    "longitude": 23.0622,
+    "greekName": null,
+    "name": {
+      "ru": "Кинос (Ливанатес)",
+      "en": "Kynos (Livanates)"
+    },
+    "dating": {
+      "ru": "LH IIIC",
+      "en": "LH IIIC"
+    },
+    "summary": {
+      "ru": "Порт Локриды с изображениями кораблей LH IIIC.",
+      "en": "A Locrian harbour with LH IIIC ship pictures."
+    },
+    "description": {
+      "ru": [
+        "Холм Пиргос у Ливанатеса в Локриде, отождествляемый с гомеровским Киносом. Раскопки Ф. Дакоронии дали сосуды LH IIIC с изображениями военных кораблей и воинов — важнейший источник по морскому делу постдворцовой эпохи."
+      ],
+      "en": [
+        "The Pyrgos hill at Livanates in Locris, identified with Homer's Kynos. F. Dakoronia's excavations yielded LH IIIC vessels painted with warships and warriors, a key source for seafaring after the palaces."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "central"
+  },
+  {
+    "id": "amphissa-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 38.513,
+    "longitude": 22.402,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Амфиссы",
+      "en": "Amphissa tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский толос к юго-востоку от Амфиссы.",
+      "en": "A Mycenaean tholos south-east of Amphissa."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос, найденный к юго-востоку от Амфиссы в Фокиде; свидетельство микенской элиты в долине под Дельфами."
+      ],
+      "en": [
+        "A Mycenaean tholos found south-east of Amphissa in Phocis, evidence of a Mycenaean elite in the valley below Delphi."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "central"
+  },
+  {
+    "id": "kombotades",
+    "parent": null,
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 38.8828,
+    "longitude": 22.3435,
+    "greekName": null,
+    "name": {
+      "ru": "Профитис-Илиас (Комботадес)",
+      "en": "Profitis Ilias, Kombotades"
+    },
+    "dating": {
+      "ru": "Микенское время и позже",
+      "en": "Mycenaean and later"
+    },
+    "summary": {
+      "ru": "Некрополь на холме над долиной Сперхея.",
+      "en": "A cemetery on a hill above the Spercheios valley."
+    },
+    "description": {
+      "ru": [
+        "Микенский и более поздний некрополь на холме над долиной Сперхея во Фтиотиде — северная периферия микенского мира."
+      ],
+      "en": [
+        "A Mycenaean and later cemetery on a hill above the Spercheios valley in Phthiotis, on the northern edge of the Mycenaean world."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "central"
+  },
+  {
+    "id": "dimini",
+    "parent": null,
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 39.35,
+    "longitude": 22.88333,
+    "greekName": null,
+    "name": {
+      "ru": "Димини",
+      "en": "Dimini"
+    },
+    "dating": {
+      "ru": "Неолит; LH IIIA–IIIB",
+      "en": "Neolithic; LH IIIA–IIIB"
+    },
+    "summary": {
+      "ru": "Неолитическое поселение и микенский дворцовый комплекс у Волоса.",
+      "en": "A Neolithic settlement and a Mycenaean palatial complex near Volos."
+    },
+    "description": {
+      "ru": [
+        "Знаменитое неолитическое поселение с концентрическими оградами; у его подножия в 1990-х раскопан микенский комплекс LH IIIA–IIIB с мегаронами и складами, а также два толоса. Комплекс связывают с гомеровским Иолком — центром мифа об аргонавтах."
+      ],
+      "en": [
+        "A famous Neolithic settlement with concentric enclosures; at its foot a Mycenaean complex of LH IIIA–IIIB with megara and storerooms was excavated in the 1990s, together with two tholoi. It is linked with Homeric Iolkos, home of the Argonaut myth."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52).",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "thessaly"
+  },
+  {
+    "id": "krannon-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 39.4933,
+    "longitude": 22.3053,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Б в Кранноне",
+      "en": "Krannon tholos B"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский толос в Фессалийской равнине.",
+      "en": "A Mycenaean tholos in the Thessalian plain."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос у Краннона в фессалийской равнине."
+      ],
+      "en": [
+        "A Mycenaean tholos near Krannon in the Thessalian plain."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "thessaly"
+  },
+  {
+    "id": "georgiko-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 39.3276,
+    "longitude": 21.852,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Георгико — Ксиронери",
+      "en": "Georgiko–Xironeri tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский толос на западе Фессалии.",
+      "en": "A Mycenaean tholos in western Thessaly."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос на западной окраине Фессалии."
+      ],
+      "en": [
+        "A Mycenaean tholos on the western edge of Thessaly."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "thessaly"
+  },
+  {
+    "id": "kiperi-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 39.2871,
+    "longitude": 20.4318,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Кипери",
+      "en": "Kiperi tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский толос к востоку от Парги в Эпире.",
+      "en": "A Mycenaean tholos east of Parga in Epirus."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос к востоку от Парги — один из самых северо-западных памятников микенской погребальной архитектуры."
+      ],
+      "en": [
+        "A Mycenaean tholos east of Parga, one of the most north-westerly examples of Mycenaean funerary architecture."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "epirus"
+  },
+  {
+    "id": "ithaca-agios-athanasios",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 38.4606,
+    "longitude": 20.6378,
+    "greekName": null,
+    "name": {
+      "ru": "Агиос Афанасиос (Итака)",
+      "en": "Agios Athanasios, Ithaca"
+    },
+    "dating": {
+      "ru": "Микенское время и позже",
+      "en": "Mycenaean and later"
+    },
+    "summary": {
+      "ru": "Памятник на Итаке, связываемый с «дворцом Одиссея».",
+      "en": "A site on Ithaca linked with the \"palace of Odysseus\"."
+    },
+    "description": {
+      "ru": [
+        "Памятник на севере Итаки, известный как «Школа Гомера»; раскопки выявили микенские и более поздние постройки, которые местная традиция связывает с дворцом Одиссея. Отождествление гомеровской Итаки остаётся дискуссионным."
+      ],
+      "en": [
+        "A site in northern Ithaca known as the \"School of Homer\"; excavation found Mycenaean and later buildings that local tradition links with the palace of Odysseus. The identification of Homeric Ithaca remains debated."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "ionian"
+  },
+  {
+    "id": "tzannata",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 38.14167,
+    "longitude": 20.75,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Тзанната (Кефалония)",
+      "en": "Tzannata tholos, Kephalonia"
+    },
+    "dating": {
+      "ru": "LH IIIA–IIIC",
+      "en": "LH IIIA–IIIC"
+    },
+    "summary": {
+      "ru": "Крупнейший толос Ионических островов.",
+      "en": "The largest tholos of the Ionian Islands."
+    },
+    "description": {
+      "ru": [
+        "Хорошо сохранившийся толос у Порос на Кефалонии, раскопанный Л. Колонас в 1990-х; использовался с LH IIIA до LH IIIC. Указывает на значимый микенский центр на юго-востоке острова."
+      ],
+      "en": [
+        "A well-preserved tholos near Poros on Kephalonia, excavated by L. Kolonas in the 1990s and used from LH IIIA to LH IIIC. It points to an important Mycenaean centre in the island's south-east."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "ionian"
+  },
+  {
+    "id": "mitopoli",
+    "parent": null,
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 38.0573,
+    "longitude": 21.6745,
+    "greekName": null,
+    "name": {
+      "ru": "Некрополь Митополи",
+      "en": "Mitopoli cemetery"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский некрополь в Ахайе.",
+      "en": "A Mycenaean cemetery in Achaea."
+    },
+    "description": {
+      "ru": [
+        "Микенский некрополь камерных гробниц в Ахайе. Западная Ахайя особенно богата погребениями LH IIIC с оружием — свидетельство воинской элиты постдворцовой эпохи."
+      ],
+      "en": [
+        "A Mycenaean chamber-tomb cemetery in Achaea. Western Achaea is especially rich in LH IIIC burials with weapons, evidence of a warrior elite after the palaces."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "achaea"
+  },
+  {
+    "id": "pylos",
+    "parent": null,
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 37.0272,
+    "longitude": 21.695,
+    "greekName": "Ανάκτορο του Νέστορα",
+    "name": {
+      "ru": "Дворец Нестора (Пилос)",
+      "en": "Palace of Nestor, Pylos"
+    },
+    "dating": {
+      "ru": "LH IIIB, разрушен около 1180 г. до н. э.",
+      "en": "LH IIIB, destroyed about 1180 BC"
+    },
+    "summary": {
+      "ru": "Лучше всего сохранившийся микенский дворец и его архив табличек.",
+      "en": "The best-preserved Mycenaean palace and its tablet archive."
+    },
+    "description": {
+      "ru": [
+        "Дворец на холме Энглианос, раскопанный К. Бледженом с 1939 г. Здесь сохранились мегарон с расписным очагом, тронное место, ванная комната с терракотовой ванной, склады масла и вина и архив из более чем 1000 табличек линейного письма Б, обожжённых при пожаре около 1180 г. до н. э.",
+        "Таблички описывают царство «Пу-ро» с двумя провинциями, налоги, ремесленников, жертвы богам и тревожные военные распоряжения накануне катастрофы. Рядом найдена гробница «грифонового воина» (2015) с инвентарём LH II. Дворец укрыт защитной крышей."
+      ],
+      "en": [
+        "The palace on the Englianos hill, excavated by C. Blegen from 1939. It preserves a megaron with a painted hearth, a throne emplacement, a bathroom with a terracotta tub, oil and wine stores and an archive of over 1,000 Linear B tablets baked in the fire of about 1180 BC.",
+        "The tablets describe the kingdom of \"Pu-ro\" with two provinces, taxes, craftsmen, offerings to gods and anxious military orders on the eve of the disaster. The tomb of the \"Griffin Warrior\" (2015) with LH II goods was found nearby. The palace is under a protective roof."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Blegen C. W., Rawson M. The Palace of Nestor at Pylos in Western Messenia I. Princeton, 1966.",
+      "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956."
+    ],
+    "region": "messenia"
+  },
+  {
+    "id": "iklaina",
+    "parent": null,
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 36.995,
+    "longitude": 21.72333,
+    "greekName": null,
+    "name": {
+      "ru": "Иклайна",
+      "en": "Iklaina"
+    },
+    "dating": {
+      "ru": "LH I–IIIB",
+      "en": "LH I–IIIB"
+    },
+    "summary": {
+      "ru": "Второстепенный центр, поглощённый царством Пилоса; ранняя табличка.",
+      "en": "A secondary centre absorbed by the kingdom of Pylos; an early tablet."
+    },
+    "description": {
+      "ru": [
+        "Поселение в нескольких километрах от Пилоса, раскопанное М. Космопулосом: киклопические террасы, монументальные постройки, водостоки и фрагмент таблички линейного письма Б LH IIIA — одной из древнейших на материке. Иклайну считают отдельным центром, позднее включённым в царство Пилоса."
+      ],
+      "en": [
+        "A settlement a few kilometres from Pylos, excavated by M. Cosmopoulos: Cyclopean terraces, monumental buildings, drains and a fragment of an LH IIIA Linear B tablet, one of the earliest on the mainland. Iklaina is seen as an independent centre later absorbed into the kingdom of Pylos."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "messenia"
+  },
+  {
+    "id": "nichoria",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.0022,
+    "longitude": 21.9142,
+    "greekName": null,
+    "name": {
+      "ru": "Никория",
+      "en": "Nichoria"
+    },
+    "dating": {
+      "ru": "MH — ранний железный век",
+      "en": "MH–Early Iron Age"
+    },
+    "summary": {
+      "ru": "Опорный памятник для истории Мессении от бронзы к железу.",
+      "en": "A reference site for Messenia from bronze to iron."
+    },
+    "description": {
+      "ru": [
+        "Холм у Мессенского залива, раскопанный американской экспедицией (1969–1975): поселение и толосы MH–LH, а затем дом правителя раннего железного века. Отождествляется, возможно, с центром «дальней провинции» Пилосского царства."
+      ],
+      "en": [
+        "A ridge above the Messenian Gulf excavated by an American expedition (1969–1975): an MH–LH settlement and tholoi, then a ruler's house of the Early Iron Age. Possibly a centre of the \"Further Province\" of the Pylian kingdom."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": [
+      "middleBronze"
+    ],
+    "remains": null,
+    "bibliography": [
+      "McDonald W. A., Wilkie N. C. (eds.) Excavations at Nichoria in Southwest Greece II. Minneapolis, 1992.",
+      "Hope Simpson R., Dickinson O. T. P. K. A Gazetteer of Aegean Civilisation in the Bronze Age. Vol. I: The Mainland and Islands. Göteborg, 1979 (SIMA 52)."
+    ],
+    "region": "messenia"
+  },
+  {
+    "id": "thrasymedes-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 36.966,
+    "longitude": 21.661,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Фрасимеда (Воидокилия)",
+      "en": "Tholos of Thrasymedes, Voidokilia"
+    },
+    "dating": {
+      "ru": "MH — LH I",
+      "en": "MH–LH I"
+    },
+    "summary": {
+      "ru": "Ранний толос, встроенный в среднеэлладский курган (координаты приблизительны).",
+      "en": "An early tholos set into a Middle Helladic tumulus (approximate position)."
+    },
+    "description": {
+      "ru": [
+        "Толос над бухтой Воидокилия у Пилоса, встроенный в курган среднеэлладского времени, — пример ранней формы монументальных погребений. По местной традиции назван гробницей Фрасимеда, сына Нестора."
+      ],
+      "en": [
+        "A tholos above Voidokilia bay near Pylos, set into a Middle Helladic tumulus, an example of early monumental burial. Local tradition names it the tomb of Thrasymedes, son of Nestor."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": [
+      "middleBronze"
+    ],
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "messenia"
+  },
+  {
+    "id": "ayios-vasileios",
+    "parent": null,
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 36.9792,
+    "longitude": 22.4775,
+    "greekName": null,
+    "name": {
+      "ru": "Агиос Василиос",
+      "en": "Ayios Vasileios"
+    },
+    "dating": {
+      "ru": "LH IIB — LH IIIB",
+      "en": "LH IIB–LH IIIB"
+    },
+    "summary": {
+      "ru": "Дворец Лаконии с табличками линейного письма Б, найденный в 2008 году.",
+      "en": "The Laconian palace with Linear B tablets, found in 2008."
+    },
+    "description": {
+      "ru": [
+        "Холм к югу от Спарты, где с 2008 г. раскапывается дворцовый центр (А. Василогамвру): портики, двор и архив табличек линейного письма Б LH IIIA — первое такое свидетельство из Лаконии. Памятник меняет представление о «царстве Менелая»."
+      ],
+      "en": [
+        "A hill south of Sparta where a palatial centre has been excavated since 2008 (A. Vasilogamvrou): porticoes, a court and an archive of LH IIIA Linear B tablets, the first such evidence from Laconia. It reshapes the picture of \"Menelaus's kingdom\"."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "laconia"
+  },
+  {
+    "id": "menelaion",
+    "parent": null,
+    "kind": "palace",
+    "period": "mycenaean",
+    "latitude": 37.0635,
+    "longitude": 22.4533,
+    "greekName": null,
+    "name": {
+      "ru": "Менелайон (Ферапна)",
+      "en": "Menelaion, Therapne"
+    },
+    "dating": {
+      "ru": "LH IIA–IIIB; святилище — с VIII в.",
+      "en": "LH IIA–IIIB; shrine from the 8th century"
+    },
+    "summary": {
+      "ru": "Микенские «особняки» под святилищем Менелая и Елены (координаты приблизительны).",
+      "en": "Mycenaean \"mansions\" beneath the shrine of Menelaus and Helen (approximate position)."
+    },
+    "description": {
+      "ru": [
+        "На хребте над Эвротом стоит святилище героя Менелая и Елены (с VIII в. до н. э.); под ним британские раскопки Х. Катлинга выявили микенские здания LH IIA–IIIB, включая одни из древнейших «особняков» с мегароном."
+      ],
+      "en": [
+        "On a ridge above the Eurotas stands the hero shrine of Menelaus and Helen (from the 8th century BC); beneath it H. Catling's British excavations found Mycenaean buildings of LH IIA–IIIB, among them some of the earliest megaron \"mansions\"."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": [
+      "classical"
+    ],
+    "remains": null,
+    "bibliography": [
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "laconia"
+  },
+  {
+    "id": "kambos-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 36.9377,
+    "longitude": 22.1984,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Камбос",
+      "en": "Kambos tholos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский толос в Западной Мани.",
+      "en": "A Mycenaean tholos in West Mani."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос у Камбоса в Западной Мани, на пути из Мессении в Лаконию."
+      ],
+      "en": [
+        "A Mycenaean tholos at Kambos in West Mani, on the route from Messenia to Laconia."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "laconia"
+  },
+  {
+    "id": "ialysos",
+    "parent": null,
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 36.41667,
+    "longitude": 28.15,
+    "greekName": null,
+    "name": {
+      "ru": "Ялис (Родос)",
+      "en": "Ialysos, Rhodes"
+    },
+    "dating": {
+      "ru": "LH IIIA–IIIC",
+      "en": "LH IIIA–IIIC"
+    },
+    "summary": {
+      "ru": "Крупный микенский некрополь на Родосе (координаты приблизительны).",
+      "en": "A large Mycenaean cemetery on Rhodes (approximate position)."
+    },
+    "description": {
+      "ru": [
+        "Некрополи камерных гробниц у Ялиса (холмы Макра-Вуни и Мосху-Вунара) с богатым инвентарём LH IIIA–IIIC. Родос был важнейшим микенским форпостом на пути в Анатолию, на Кипр и в Левант."
+      ],
+      "en": [
+        "Chamber-tomb cemeteries at Ialysos (Makra Vounara and Moschou Vounara) with rich LH IIIA–IIIC goods. Rhodes was a key Mycenaean outpost on the routes to Anatolia, Cyprus and the Levant."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Benzi M. Rodi e la civiltà micenea. Roma, 1992.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "aegean"
+  },
+  {
+    "id": "amorgos-xylokeratidi",
+    "parent": null,
+    "kind": "chamberTombs",
+    "period": "mycenaean",
+    "latitude": 36.8326,
+    "longitude": 25.8656,
+    "greekName": null,
+    "name": {
+      "ru": "Некрополь Ксилокератиди (Аморгос)",
+      "en": "Xylokeratidi cemetery, Amorgos"
+    },
+    "dating": {
+      "ru": "Микенское время",
+      "en": "Mycenaean"
+    },
+    "summary": {
+      "ru": "Микенский некрополь на Аморгосе.",
+      "en": "A Mycenaean cemetery on Amorgos."
+    },
+    "description": {
+      "ru": [
+        "Микенский некрополь на Аморгосе — свидетельство микенского присутствия на Кикладах в позднем бронзовом веке."
+      ],
+      "en": [
+        "A Mycenaean cemetery on Amorgos, evidence of Mycenaean presence in the Cyclades in the Late Bronze Age."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "aegean"
+  },
+  {
+    "id": "stylos-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 35.4495,
+    "longitude": 24.1272,
+    "greekName": null,
+    "name": {
+      "ru": "Толос в Стилосе (Крит)",
+      "en": "Stylos tholos, Crete"
+    },
+    "dating": {
+      "ru": "LM III",
+      "en": "LM III"
+    },
+    "summary": {
+      "ru": "Толос микенского типа у Ханьи.",
+      "en": "A Mycenaean-type tholos near Chania."
+    },
+    "description": {
+      "ru": [
+        "Толос микенского типа у Стилоса близ Ханьи (древней Кидонии), где найдены и таблички линейного письма Б. После середины XV в. до н. э. Крит был под властью микенских правителей, что отразилось в погребальной архитектуре."
+      ],
+      "en": [
+        "A Mycenaean-type tholos at Stylos near Chania (ancient Kydonia), where Linear B tablets have also been found. After the mid-15th century BC Crete came under Mycenaean rulers, as its tombs show."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976.",
+      "Ventris M., Chadwick J. Documents in Mycenaean Greek. Cambridge, 1956."
+    ],
+    "region": "crete"
+  },
+  {
+    "id": "margarites-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 35.3661,
+    "longitude": 24.6927,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Маргаритес (Крит)",
+      "en": "Margarites tholos, Crete"
+    },
+    "dating": {
+      "ru": "LM III",
+      "en": "LM III"
+    },
+    "summary": {
+      "ru": "Микенский толос к западу от Перамы.",
+      "en": "A Mycenaean tholos west of Perama."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос к западу от Перамы на Крите."
+      ],
+      "en": [
+        "A Mycenaean tholos west of Perama in Crete."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "crete"
+  },
+  {
+    "id": "apodoulou-tholos",
+    "parent": null,
+    "kind": "tholos",
+    "period": "mycenaean",
+    "latitude": 35.1604,
+    "longitude": 24.7331,
+    "greekName": null,
+    "name": {
+      "ru": "Толос Аподулу (Крит)",
+      "en": "Apodoulou tholos, Crete"
+    },
+    "dating": {
+      "ru": "LM III",
+      "en": "LM III"
+    },
+    "summary": {
+      "ru": "Микенский толос в Амари.",
+      "en": "A Mycenaean tholos in Amari."
+    },
+    "description": {
+      "ru": [
+        "Микенский толос у Аподулу в долине Амари на Крите."
+      ],
+      "en": [
+        "A Mycenaean tholos at Apodoulou in the Amari valley, Crete."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Pelon O. Tholoi, tumuli et cercles funéraires. Paris, 1976."
+    ],
+    "region": "crete"
+  },
+  {
+    "id": "miletus",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.53028,
+    "longitude": 27.27833,
+    "greekName": "Μίλητος",
+    "name": {
+      "ru": "Милет (Миллаванда)",
+      "en": "Miletus (Millawanda)"
+    },
+    "dating": {
+      "ru": "LH IIIA–IIIC",
+      "en": "LH IIIA–IIIC"
+    },
+    "summary": {
+      "ru": "Микенский плацдарм в Анатолии, «Миллаванда» хеттских текстов.",
+      "en": "A Mycenaean foothold in Anatolia, the \"Millawanda\" of Hittite texts."
+    },
+    "description": {
+      "ru": [
+        "Под классическим Милетом раскопаны слои сначала минойского, а затем микенского поселения (LH IIIA–IIIC) с фортификацией, гончарными печами и камерными гробницами. Милет обычно отождествляют с Миллавандой хеттских текстов, подвластной царю Аххиявы — вероятно, микенской Греции."
+      ],
+      "en": [
+        "Under Classical Miletus lie levels first of a Minoan and then of a Mycenaean settlement (LH IIIA–IIIC) with a fortification, pottery kilns and chamber tombs. Miletus is usually identified with Millawanda of the Hittite texts, under the king of Ahhiyawa, probably Mycenaean Greece."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": false,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Niemeier W.-D. The Mycenaeans in Western Anatolia and the Problem of the Origins of the Sea Peoples // Gitin S., Mazar A., Stern E. (eds.) Mediterranean Peoples in Transition. Jerusalem, 1998.",
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "anatolia"
+  },
+  {
+    "id": "iasos",
+    "parent": null,
+    "kind": "settlement",
+    "period": "mycenaean",
+    "latitude": 37.278,
+    "longitude": 27.586,
+    "greekName": null,
+    "name": {
+      "ru": "Иасос",
+      "en": "Iasos"
+    },
+    "dating": {
+      "ru": "Минойский и микенский период",
+      "en": "Minoan and Mycenaean"
+    },
+    "summary": {
+      "ru": "Поселение бронзового века в Карии (координаты приблизительны).",
+      "en": "A Bronze Age settlement in Caria (approximate position)."
+    },
+    "description": {
+      "ru": [
+        "Город на полуострове в Карии; итальянские раскопки выявили под позднейшими слоями поселение бронзового века с минойским, а затем микенским материалом — ещё один пункт микенского присутствия на анатолийском побережье."
+      ],
+      "en": [
+        "A town on a peninsula in Caria; Italian excavations found beneath later levels a Bronze Age settlement with Minoan and then Mycenaean material, another point of Mycenaean presence on the Anatolian coast."
+      ]
+    },
+    "highlights": {
+      "ru": [],
+      "en": []
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "alsoIn": null,
+    "remains": null,
+    "bibliography": [
+      "Dickinson O. T. P. K. The Aegean Bronze Age. Cambridge, 1994."
+    ],
+    "region": "anatolia"
   }
 ]
