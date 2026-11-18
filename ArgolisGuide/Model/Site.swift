@@ -297,7 +297,7 @@ enum Region: String, Codable, CaseIterable, Identifiable {
         case .thessaly: "Thessaly"
         case .epirus: "Epirus"
         case .ionian: "Ionian Islands"
-        case .achaea: "Achaea"
+        case .achaea: "Achaea and Elis"
         case .messenia: "Messenia"
         case .laconia: "Laconia and Mani"
         case .aegean: "Aegean Islands"

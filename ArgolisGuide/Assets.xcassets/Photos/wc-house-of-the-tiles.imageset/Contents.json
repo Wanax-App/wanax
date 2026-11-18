@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "wc-house-of-the-tiles.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

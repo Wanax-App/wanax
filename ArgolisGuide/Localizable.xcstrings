@@ -188,6 +188,16 @@
         }
       }
     },
+    "Achaea and Elis": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ахайя и Элида"
+          }
+        }
+      }
+    },
     "Aegean Islands": {
       "localizations": {
         "ru": {
@@ -460,6 +470,16 @@
         }
       }
     },
+    "Data": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Данные"
+          }
+        }
+      }
+    },
     "Day routes": {
       "localizations": {
         "ru": {
@@ -596,6 +616,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Находки в музеях"
+          }
+        }
+      }
+    },
+    "Fonts": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Шрифты"
           }
         }
       }
@@ -760,6 +790,16 @@
         }
       }
     },
+    "Linear B signs and the app icon. © Google. SIL Open Font License 1.1.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Знаки линейного письма Б и иконка приложения. © Google. Лицензия SIL Open Font License 1.1."
+          }
+        }
+      }
+    },
     "Linear B was written from left to right in about 90 syllabic signs and many ideograms. Each sign has a Bennett number (B008) and a sound value (a). The script recorded an early form of Greek; Michael Ventris deciphered it in 1952.": {
       "localizations": {
         "ru": {
@@ -806,6 +846,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Слои карты"
+          }
+        }
+      }
+    },
+    "Map tiles and directions © Apple and its data providers.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Картография и маршруты © Apple и её поставщики данных."
           }
         }
       }
@@ -970,6 +1020,26 @@
         }
       }
     },
+    "Photos": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фотографии"
+          }
+        }
+      }
+    },
+    "Photos come from Wikimedia Commons under CC0, CC BY or CC BY-SA, shown in black and white. The author, licence and a link to the original are given under each photo.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фотографии взяты с Wikimedia Commons по лицензиям CC0, CC BY или CC BY-SA и показаны в чёрно-белом виде. Автор, лицензия и ссылка на оригинал указаны под каждым снимком."
+          }
+        }
+      }
+    },
     "Plan": {
       "localizations": {
         "ru": {
@@ -1080,12 +1150,32 @@
         }
       }
     },
+    "Site coordinates from Wikidata (CC0).": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Координаты памятников — Wikidata (CC0)."
+          }
+        }
+      }
+    },
     "Sites": {
       "localizations": {
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Памятники"
+          }
+        }
+      }
+    },
+    "Sources and licences": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Источники и лицензии"
           }
         }
       }
@@ -1106,6 +1196,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Храм"
+          }
+        }
+      }
+    },
+    "The plain outline and the shoreline of about 1250 BC are derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Контур равнины и береговая линия около 1250 г. до н. э. построены по Copernicus WorldDEM-30 © DLR e.V. 2010–2014 и © Airbus Defence and Space GmbH 2014–2018, предоставлено в рамках COPERNICUS Европейским союзом и ЕКА; все права защищены. Организации, отвечающие за программу Copernicus, не несут ответственности за любое использование данных."
           }
         }
       }
@@ -1206,6 +1306,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Что посмотреть"
+          }
+        }
+      }
+    },
+    "© The Playfair Display Project Authors. SIL Open Font License 1.1.": {
+      "localizations": {
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "© The Playfair Display Project Authors. Лицензия SIL Open Font License 1.1."
           }
         }
       }

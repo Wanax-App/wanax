@@ -29,6 +29,7 @@ struct ReferenceTab: View {
                     NavigationLink { SyllabaryView() } label: { Text("Linear B").font(.rowTitle) }
                     NavigationLink { GlossaryView() } label: { Text("Glossary").font(.rowTitle) }
                     NavigationLink { SignLegendView() } label: { Text("Signs on the map").font(.rowTitle) }
+                    NavigationLink { CreditsView() } label: { Text("Sources and licences").font(.rowTitle) }
                 } header: { header("Reference") }
 
                 Section {
@@ -214,5 +215,36 @@ struct LanguagePicker: View {
             }
         }
         .padding(.vertical, 6)
+    }
+}
+
+/// Attributions the licences require: map data, elevation model, fonts and photos.
+struct CreditsView: View {
+    var body: some View {
+        List {
+            Section {
+                credit("Apple Maps", "Map tiles and directions © Apple and its data providers.")
+                credit("Copernicus DEM GLO-30", "The plain outline and the shoreline of about 1250 BC are derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data.")
+                credit("Wikidata", "Site coordinates from Wikidata (CC0).")
+            } header: { Text("Data").font(.sectionTitle).textCase(nil) }
+            Section {
+                credit("Playfair Display", "© The Playfair Display Project Authors. SIL Open Font License 1.1.")
+                credit("Noto Sans Linear B", "Linear B signs and the app icon. © Google. SIL Open Font License 1.1.")
+            } header: { Text("Fonts").font(.sectionTitle).textCase(nil) }
+            Section {
+                Text("Photos come from Wikimedia Commons under CC0, CC BY or CC BY-SA, shown in black and white. The author, licence and a link to the original are given under each photo.")
+                    .font(.detail)
+            } header: { Text("Photos").font(.sectionTitle).textCase(nil) }
+        }
+        .listStyle(.plain)
+        .displayTitle(String(localized: "Sources and licences"))
+    }
+
+    private func credit(_ title: String, _ text: LocalizedStringResource) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(verbatim: title).font(.rowTitle)
+            Text(text).font(.detail).foregroundStyle(.secondary)
+        }
+        .padding(.vertical, 4)
     }
 }
