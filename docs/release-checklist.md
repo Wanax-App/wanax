@@ -10,7 +10,7 @@
 - Манифест конфиденциальности `PrivacyInfo.xcprivacy`: трекинга нет, данные не собираются, причина доступа к UserDefaults — CA92.1.
 - Текст запроса геолокации на двух языках.
 - Экран «Источники и лицензии»: Apple Maps, Copernicus DEM, Wikidata, шрифты OFL, фото Wikimedia.
-- Политика конфиденциальности: `docs/privacy-policy.md`.
+- Политика конфиденциальности: `docs/privacy.html` (GitHub Pages).
 
 ## Нужно сделать вам
 1. **Apple Developer Program** (99 $ в год) и выбрать платную команду в Signing & Capabilities.

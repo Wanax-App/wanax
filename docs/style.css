@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; --fg: #111; --bg: #fff; --muted: #666; --rule: #ddd; }
+@media (prefers-color-scheme: dark) { :root { --fg: #eee; --bg: #000; --muted: #999; --rule: #333; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.6 "New York", Georgia, "Times New Roman", serif; }
+main { max-width: 640px; margin: 0 auto; padding: 48px 16px 80px; }
+h1 { font-weight: 400; font-size: 2.2em; line-height: 1.15; margin: 0 0 8px; letter-spacing: .01em; }
+h2 { font-weight: 400; font-size: 1.4em; margin: 40px 0 8px; }
+.caption { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.sign { font-size: 40px; line-height: 1; margin-bottom: 16px; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
+a { color: inherit; }
+ul { padding-left: 1.2em; }
+nav { font-size: 15px; color: var(--muted); margin-bottom: 40px; }
+nav a { margin-right: 16px; }
