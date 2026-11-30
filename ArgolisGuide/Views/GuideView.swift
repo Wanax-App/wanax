@@ -153,7 +153,7 @@ struct SiteBrowser: View {
             }
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: Text("Search sites"))
-        .displayTitle(String(localized: "Argolid"))
+        .displayTitle(String(localized: "Sites"))
     }
 
     /// Every site and feature, in either language or Greek.

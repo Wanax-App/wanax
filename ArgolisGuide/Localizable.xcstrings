@@ -1,15 +1,8 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "" : {
-
-    },
-    " · " : {
-
-    },
-    "·" : {
-
-    },
+    "" : {},
+    " · " : {},
     "%@ km" : {
       "localizations" : {
         "ru" : {
@@ -20,9 +13,7 @@
         }
       }
     },
-    "%lld" : {
-
-    },
+    "%lld" : {},
     "%lld exhibits" : {
       "localizations" : {
         "en" : {
@@ -127,36 +118,6 @@
         }
       }
     },
-    "© The Playfair Display Project Authors. SIL Open Font License 1.1." : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© The Playfair Display Project Authors. Лицензия SIL Open Font License 1.1."
-          }
-        }
-      }
-    },
-    "323–31 BC" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "323–31 до н. э."
-          }
-        }
-      }
-    },
-    "480–323 BC" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "480–323 до н. э."
-          }
-        }
-      }
-    },
     "1600–1100 BC" : {
       "localizations" : {
         "ru" : {
@@ -187,6 +148,46 @@
         }
       }
     },
+    "323–31 BC" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "323–31 до н. э."
+          }
+        }
+      }
+    },
+    "480–323 BC" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "480–323 до н. э."
+          }
+        }
+      }
+    },
+    "A guide to Mycenaean Greece" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путеводитель по микенской Греции"
+          }
+        }
+      }
+    },
+    "AD 330–1715" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "330–1715 гг."
+          }
+        }
+      }
+    },
     "Achaea" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -204,16 +205,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ахайя и Элида"
-          }
-        }
-      }
-    },
-    "AD 330–1715" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "330–1715 гг."
           }
         }
       }
@@ -1290,6 +1281,16 @@
         }
       }
     },
+    "Wanax" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ванакт"
+          }
+        }
+      }
+    },
     "Water jar" : {
       "localizations" : {
         "ru" : {
@@ -1330,9 +1331,18 @@
         }
       }
     },
-    "𐀀𐀏𐀹𐀊" : {
-
-    }
+    "© The Playfair Display Project Authors. SIL Open Font License 1.1." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© The Playfair Display Project Authors. Лицензия SIL Open Font License 1.1."
+          }
+        }
+      }
+    },
+    "·" : {},
+    "𐀀𐀏𐀹𐀊" : {}
   },
   "version" : "1.0"
 }

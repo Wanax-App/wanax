@@ -27,16 +27,16 @@ struct ContentView: View {
 struct CoverView: View {
     var body: some View {
         VStack(spacing: 20) {
-            // a-ka-wi-ja: Achaea, as the Mycenaean tablets spell it.
-            Text("\u{10000}\u{1000F}\u{10039}\u{1000A}")
+            // wa-na-ka: wanax, the king, as the Mycenaean tablets spell it.
+            Text("\u{10037}\u{10019}\u{1000F}")
                 .font(.system(size: 30))
                 .tracking(6)
                 .accessibilityHidden(true)
-            Text("Argolid")
+            Text("Wanax")
                 .font(.display(54, relativeTo: .largeTitle))
             Rectangle()
                 .frame(width: 40, height: 1)
-            CaptionLabel(text: String(localized: "Archaeological guide"))
+            CaptionLabel(text: String(localized: "A guide to Mycenaean Greece"))
         }
         .foregroundStyle(.primary)
         .frame(maxWidth: .infinity, maxHeight: .infinity)

@@ -1,4 +1,4 @@
-# Argolis — a guide to Mycenaean Greece
+# Wanax — a guide to Mycenaean Greece
 
 An iOS guide to the archaeological sites of the Argolid and of Mycenaean Greece and western
 Anatolia, in Russian and English. Black and white, with Linear B signs as map markers.
@@ -28,7 +28,7 @@ iOS 27 simulator or device. There are no package dependencies.
 
 ## Corrections
 
-Found a wrong date, coordinate or reference? [Open an issue](../../issues).
+Found a wrong date, coordinate or reference? [Open an issue](https://github.com/Wanax-App/wanax/issues).
 
-- [Privacy policy](https://ORG.github.io/REPO/privacy.html)
-- [Support](https://ORG.github.io/REPO/)
+- [Privacy policy](https://wanax-app.github.io/wanax/privacy.html)
+- [Support](https://wanax-app.github.io/wanax/)
