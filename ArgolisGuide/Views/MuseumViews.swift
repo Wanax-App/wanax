@@ -12,9 +12,10 @@ extension View {
 /// Third tab: the museums of the Argolid.
 struct MuseumsTab: View {
     @Environment(SiteStore.self) private var store
+    @State private var path = NavigationPath()
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 44) {
                     ForEach(store.museums) { museum in
@@ -26,6 +27,14 @@ struct MuseumsTab: View {
             }
             .displayTitle(String(localized: "Museums"))
             .guideDestinations()
+        }
+        .onAppear {
+            if ScreenshotScene.current == .panoply, path.isEmpty,
+               let museum = store.museums.first(where: { $0.id == "museum-nafplio" }),
+               let exhibit = museum.exhibits.first(where: { $0.id == "naf-panoply" }) {
+                path.append(museum)
+                path.append(exhibit)
+            }
         }
     }
 }

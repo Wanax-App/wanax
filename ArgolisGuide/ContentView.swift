@@ -2,7 +2,7 @@ import SwiftUI
 
 struct ContentView: View {
     @Environment(SiteStore.self) private var store
-    @State private var showsCover = true
+    @State private var showsCover = ScreenshotScene.current == nil
 
     var body: some View {
         ZStack {

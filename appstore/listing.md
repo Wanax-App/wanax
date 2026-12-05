@@ -171,4 +171,6 @@ Wanax is an offline archaeological guide to Mycenaean Greece. No account or logi
 | 7 | Силлабарий линейного письма Б | Знаки линейного письма Б | Signs of Linear B |
 | 8 | Тёмная тема: карта или страница памятника | Тёмная тема и работа без сети | Dark mode, works offline |
 
-Снять кадры можно автоматически: навык screenshot-automation собирает UI-тесты, которые проходят по этим экранам на обоих языках и сохраняют PNG нужного размера.
+Готовые кадры лежат в `appstore/screenshots/ru` и `appstore/screenshots/en` (1320 × 2868, без прозрачности), по порядку 1–8.
+
+Как переснять: отладочная сборка открывает нужный экран по аргументу запуска `-screenshot <сцена>` (сцены: `map`, `mycenae`, `plan`, `middleBronze`, `panoply`, `route`, `syllabary`; в релизной сборке аргумент не действует). Снимки делаются в симуляторе iPhone 18 Pro Max (`xcrun simctl io … screenshot`), затем на белое поле добавляется подпись шрифтом Playfair Display.

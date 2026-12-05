@@ -5,9 +5,10 @@ import SwiftUI
 /// Fourth tab: day routes and reference material.
 struct ReferenceTab: View {
     @Environment(SiteStore.self) private var store
+    @State private var path = NavigationPath()
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             List {
                 Section {
                     ForEach(store.reference.routes) { route in
@@ -53,7 +54,16 @@ struct ReferenceTab: View {
             .listStyle(.plain)
             .displayTitle(String(localized: "Guide"))
             .navigationDestination(for: Route.self) { RouteView(route: $0) }
+            .navigationDestination(for: ReferencePage.self) { _ in SyllabaryView() }
             .guideDestinations()
+        }
+        .onAppear {
+            guard path.isEmpty else { return }
+            switch ScreenshotScene.current {
+            case .route: if let route = store.reference.routes.first { path.append(route) }
+            case .syllabary: path.append(ReferencePage.syllabary)
+            default: break
+            }
         }
     }
 
@@ -103,7 +113,7 @@ struct RouteView: View {
                 VStack(alignment: .leading, spacing: 0) {
                     ForEach(Array(stops.enumerated()), id: \.element.id) { index, site in
                         if index > 0 {
-                            Text("\(String(format: "%.1f", distance(stops[index - 1], site))) km")
+                            distanceLabel(distance(stops[index - 1], site))
                                 .font(.label)
                                 .foregroundStyle(.secondary)
                                 .padding(.leading, 66)
@@ -121,6 +131,15 @@ struct RouteView: View {
             .padding(.vertical, 24)
         }
         .displayTitle(route.name.resolved)
+    }
+
+    /// Metres, rounded to ten, under a kilometre; tenths of a kilometre above.
+    private func distanceLabel(_ kilometres: Double) -> Text {
+        if kilometres < 1 {
+            Text("\(max(10, Int((kilometres * 100).rounded()) * 10)) m")
+        } else {
+            Text("\(String(format: "%.1f", kilometres)) km")
+        }
     }
 
     private func distance(_ a: Site, _ b: Site) -> Double {

@@ -3,18 +3,20 @@ import SwiftUI
 
 /// Two tabs: the map, and the list of sites with their pages and plans.
 struct GuideView: View {
+    @State private var tab = ScreenshotScene.current?.tab ?? 0
+
     var body: some View {
-        TabView {
-            Tab("Map", systemImage: "map") {
+        TabView(selection: $tab) {
+            Tab("Map", systemImage: "map", value: 0) {
                 MapTab()
             }
-            Tab("Sites", systemImage: "list.bullet") {
+            Tab("Sites", systemImage: "list.bullet", value: 1) {
                 SitesTab()
             }
-            Tab("Museums", systemImage: "building.columns") {
+            Tab("Museums", systemImage: "building.columns", value: 2) {
                 MuseumsTab()
             }
-            Tab("Guide", systemImage: "book.closed") {
+            Tab("Guide", systemImage: "book.closed", value: 3) {
                 ReferenceTab()
             }
         }
@@ -27,8 +29,8 @@ struct GuideView: View {
 private struct MapTab: View {
     @Environment(SiteStore.self) private var store
     @State private var position: MapCameraPosition = .region(.argolid)
-    @State private var selection: Site.ID?
-    @State private var period: Period?
+    @State private var selection: Site.ID? = ScreenshotScene.current == .plan ? "mycenae" : nil
+    @State private var period: Period? = ScreenshotScene.current == .middleBronze ? .middleBronze : nil
 
     private static let half = PresentationDetent.fraction(0.45)
 
@@ -48,6 +50,10 @@ private struct MapTab: View {
                 guard let site = id.flatMap(store.site(id:)) else { return }
                 focus(on: site)
             }
+            .onAppear {
+                // A site preselected for a screenshot is framed like a tapped one.
+                if let site = selection.flatMap(store.site(id:)) { focus(on: site) }
+            }
     }
 
     private var selectedSite: Binding<Site?> {
@@ -64,10 +70,12 @@ private struct MapTab: View {
 }
 
 private struct SitesTab: View {
+    @Environment(SiteStore.self) private var store
     @State private var showsLegend = false
+    @State private var path = NavigationPath()
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             SiteBrowser()
                 .guideDestinations()
                 .toolbar {
@@ -83,6 +91,11 @@ private struct SitesTab: View {
         .sheet(isPresented: $showsLegend) {
             NavigationStack { SignLegendView() }
                 .tint(.primary)
+        }
+        .onAppear {
+            if ScreenshotScene.current == .mycenae, path.isEmpty, let site = store.site(id: "mycenae") {
+                path.append(site)
+            }
         }
     }
 }
