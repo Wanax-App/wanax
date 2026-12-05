@@ -41,6 +41,9 @@ struct GuideMap: View {
     var period: Period?
     @State private var longitudeSpan = MKCoordinateRegion.argolid.span.longitudeDelta
     @State private var location = LocationAccess()
+    @State private var network = NetworkStatus()
+    @State private var showsLocationHelp = false
+    @Environment(\.openURL) private var openURL
     @AppStorage("showRoads") private var showRoads = true
     @AppStorage("showCoast") private var showCoast = true
     @AppStorage("showPlain") private var showPlain = true
@@ -98,7 +101,9 @@ struct GuideMap: View {
         .overlay(alignment: .topTrailing) {
             // The system button cannot ask for permission, so it stands in until access is granted.
             if !location.isAuthorized {
-                Button(action: location.request) {
+                Button {
+                    if location.isDenied { showsLocationHelp = true } else { location.request() }
+                } label: {
                     Image(systemName: "location")
                         .font(.title3)
                         .frame(width: 32, height: 32)
@@ -109,6 +114,29 @@ struct GuideMap: View {
                 .accessibilityLabel(Text("Show my location"))
                 .padding(.trailing, 10)
             }
+        }
+        .overlay(alignment: .bottom) {
+            // Texts and photos are bundled; only the map tiles need the network.
+            if !network.isOnline {
+                Text("No connection. The map may not load; texts and photos work offline.")
+                    .font(.detail)
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 8)
+                    .background(Capsule().fill(Color(uiColor: .systemBackground)))
+                    .overlay(Capsule().strokeBorder(Color.primary.opacity(0.2), lineWidth: 1))
+                    .padding(.horizontal, 20)
+                    .padding(.bottom, 36)
+                    .transition(.opacity)
+            }
+        }
+        .alert(String(localized: "Location is off"), isPresented: $showsLocationHelp) {
+            Button(String(localized: "Open Settings")) {
+                if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+            }
+            Button(String(localized: "Cancel"), role: .cancel) {}
+        } message: {
+            Text("Allow Wanax to use your location in Settings to see where you are among the sites.")
         }
         .onChange(of: location.isAuthorized) { _, isAuthorized in
             guard isAuthorized else { return }

@@ -1,11 +1,23 @@
 import SwiftUI
 
 struct ContentView: View {
+    @Environment(SiteStore.self) private var store
     @State private var showsCover = true
 
     var body: some View {
         ZStack {
-            GuideView()
+            if store.sites.isEmpty {
+                // The bundled data should always load; if it does not, say so instead of an empty map.
+                ContentUnavailableView {
+                    Label(String(localized: "The guide could not load"), systemImage: "exclamationmark.triangle")
+                } description: {
+                    Text("Try reinstalling the app. If it happens again, please report it.")
+                } actions: {
+                    Link(String(localized: "Report an error"), destination: GuideLinks.issues)
+                }
+            } else {
+                GuideView()
+            }
             if showsCover {
                 CoverView()
                     .transition(.opacity)

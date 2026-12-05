@@ -35,6 +35,20 @@ struct ReferenceTab: View {
                 Section {
                     LanguagePicker()
                 } header: { header("Language") }
+
+                Section {
+                    Link(destination: GuideLinks.issues) {
+                        Label(String(localized: "Report an error"), systemImage: "exclamationmark.bubble")
+                            .font(.rowTitle)
+                    }
+                    Link(destination: GuideLinks.privacy) {
+                        Label(String(localized: "Privacy policy"), systemImage: "hand.raised")
+                            .font(.rowTitle)
+                    }
+                    Text("Version \(GuideLinks.version)")
+                        .font(.detail)
+                        .foregroundStyle(.secondary)
+                } header: { header("About") }
             }
             .listStyle(.plain)
             .displayTitle(String(localized: "Guide"))
@@ -246,5 +260,15 @@ struct CreditsView: View {
             Text(text).font(.detail).foregroundStyle(.secondary)
         }
         .padding(.vertical, 4)
+    }
+}
+
+/// Addresses outside the app: the project's issue tracker and its GitHub Pages site.
+enum GuideLinks {
+    static let issues = URL(string: "https://github.com/Wanax-App/wanax/issues")!
+    static let privacy = URL(string: "https://wanax-app.github.io/wanax/privacy.html")!
+
+    static var version: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
     }
 }

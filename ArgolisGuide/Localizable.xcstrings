@@ -240,13 +240,12 @@
         }
       }
     },
-    "Achaea" : {
-      "extractionState" : "stale",
+    "About" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ахайя"
+            "value" : "О приложении"
           }
         }
       }
@@ -291,23 +290,22 @@
         }
       }
     },
+    "Allow Wanax to use your location in Settings to see where you are among the sites." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешите приложению «Ванакт» доступ к геопозиции в Настройках, чтобы видеть себя среди памятников."
+          }
+        }
+      }
+    },
     "Archaeological guide" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Археологический путеводитель"
-          }
-        }
-      }
-    },
-    "Archaeological guide to the Argive plain" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Археологический путеводитель по Аргосской равнине"
           }
         }
       }
@@ -382,23 +380,22 @@
         }
       }
     },
-    "Byzantine and Venetian sites are marked with the first letter of the Greek word, in the Greek alphabet." : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Византийские и венецианские памятники обозначены первой буквой греческого слова, греческим алфавитом."
-          }
-        }
-      }
-    },
     "Byzantium and Venice" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Византия и Венеция"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
           }
         }
       }
@@ -893,6 +890,16 @@
         }
       }
     },
+    "Location is off" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Геолокация выключена"
+          }
+        }
+      }
+    },
     "Map" : {
       "localizations" : {
         "ru" : {
@@ -1013,6 +1020,16 @@
         }
       }
     },
+    "No connection. The map may not load; texts and photos work offline." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет сети. Карта может не загрузиться; тексты и фото доступны без интернета."
+          }
+        }
+      }
+    },
     "On site" : {
       "localizations" : {
         "ru" : {
@@ -1029,6 +1046,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "На карте"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть Настройки"
           }
         }
       }
@@ -1113,6 +1140,16 @@
         }
       }
     },
+    "Privacy policy" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Политика конфиденциальности"
+          }
+        }
+      }
+    },
     "Pyramid" : {
       "localizations" : {
         "ru" : {
@@ -1129,6 +1166,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Справка"
+          }
+        }
+      }
+    },
+    "Report an error" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сообщить об ошибке"
           }
         }
       }
@@ -1263,6 +1310,16 @@
         }
       }
     },
+    "The guide could not load" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось загрузить путеводитель"
+          }
+        }
+      }
+    },
     "The plain outline and the shoreline of about 1250 BC are derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data." : {
       "localizations" : {
         "ru" : {
@@ -1323,12 +1380,32 @@
         }
       }
     },
+    "Try reinstalling the app. If it happens again, please report it." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Попробуйте переустановить приложение. Если ошибка повторится, сообщите о ней."
+          }
+        }
+      }
+    },
     "Vault" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Свод"
+          }
+        }
+      }
+    },
+    "Version %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версия %@"
           }
         }
       }

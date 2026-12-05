@@ -12,6 +12,11 @@ final class LocationAccess: NSObject, CLLocationManagerDelegate {
         status == .authorizedWhenInUse || status == .authorizedAlways
     }
 
+    /// iOS will not ask again after a refusal; only Settings can grant access then.
+    var isDenied: Bool {
+        status == .denied || status == .restricted
+    }
+
     override init() {
         status = manager.authorizationStatus
         super.init()
