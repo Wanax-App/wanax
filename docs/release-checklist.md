@@ -1,7 +1,7 @@
 # Выпуск в App Store — чек-лист
 
 ## Уже сделано в проекте
-- Bundle ID `com.olegzorinpersonalteam.ArgolisGuide`, версия 1.0 (сборка 1).
+- Bundle ID `app.wanax.guide`, версия 1.0 (сборка 1). Его же нужно указать при создании приложения в App Store Connect.
 - Только iPhone, портретная ориентация (iPad, visionOS и Mac убраны; iPad можно добавить в обновлении).
 - Имя на экране: «Арголида» / Argolis.
 - Иконка 1024 × 1024 (светлая и тёмная).
