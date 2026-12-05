@@ -69,10 +69,21 @@ struct GuideMap: View {
                 MapPolyline(coordinates: road.points.map(\.location))
                     .stroke(Color.primary.opacity(0.7), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [7, 6]))
             }
-            ForEach(visibleSites) { site in
-                Marker(site.name.resolved, monogram: Text(site.kind.sign.glyph), coordinate: site.coordinate)
-                    .tint(Color.primary)
-                    .tag(site.id)
+            ForEach(clusters) { cluster in
+                if cluster.members.count == 1 {
+                    Marker(cluster.lead.name.resolved, monogram: Text(cluster.lead.kind.sign.glyph), coordinate: cluster.lead.coordinate)
+                        .tint(Color.primary)
+                        .tag(cluster.lead.id)
+                } else {
+                    Annotation(cluster.lead.name.resolved, coordinate: cluster.lead.coordinate, anchor: .center) {
+                        Button { zoom(into: cluster) } label: {
+                            ClusterBadge(count: cluster.members.count, title: cluster.lead.name.resolved)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel(Text("\(cluster.lead.name.resolved) and \(cluster.members.count - 1) more sites"))
+                    }
+                    .annotationTitles(.hidden)
+                }
             }
         }
         .monochromeMap()
@@ -82,7 +93,7 @@ struct GuideMap: View {
             }
             MapCompass()
             MapScaleView()
-            MapPitchToggle()
+            // No pitch toggle: it sat under the location button; two fingers still tilt the map.
         }
         .overlay(alignment: .topTrailing) {
             // The system button cannot ask for permission, so it stands in until access is granted.
@@ -106,6 +117,42 @@ struct GuideMap: View {
         .onMapCameraChange { context in
             longitudeSpan = context.region.span.longitudeDelta
         }
+        // Moves made in code (a tapped site, a tapped cluster) are not reported above.
+        .onChange(of: position) { _, newPosition in
+            if let region = newPosition.region { longitudeSpan = region.span.longitudeDelta }
+        }
+    }
+
+    /// Markers closer on screen than this share of the map width merge into one numbered circle.
+    private let clusterShare = 0.13
+    /// Closer than this, every marker stands alone: features of one site can lie metres apart.
+    private let clusterZoom = 0.03
+
+    /// Greedy clustering in screen space: the most important sites claim their neighbours first,
+    /// so a cluster is named after its main site. The selected site always stands alone.
+    private var clusters: [SiteCluster] {
+        let sites = visibleSites.sorted { $0.rank < $1.rank }
+        guard longitudeSpan >= clusterZoom else { return sites.map { SiteCluster(lead: $0) } }
+        let radius = longitudeSpan * clusterShare
+        var result: [SiteCluster] = []
+        for site in sites {
+            if site.id != selection,
+               let index = result.firstIndex(where: { $0.lead.id != selection && $0.lead.screenDistance(to: site) < radius }) {
+                result[index].members.append(site)
+            } else {
+                result.append(SiteCluster(lead: site))
+            }
+        }
+        return result
+    }
+
+    /// Frames the cluster's sites, which then separate into their own markers.
+    private func zoom(into cluster: SiteCluster) {
+        var region = MKCoordinateRegion.fitting(cluster.members)
+        // Zoom in at least far enough for the cluster to break up.
+        region.span.longitudeDelta = min(region.span.longitudeDelta, longitudeSpan / 3)
+        region.span.latitudeDelta = min(region.span.latitudeDelta, longitudeSpan / 3)
+        withAnimation(Theme.spring) { position = .region(region) }
     }
 
     private var visibleSites: [Site] {
@@ -113,5 +160,65 @@ struct GuideMap: View {
             (period.map(site.belongs(to:)) ?? true)
                 && (site.parent == nil || longitudeSpan < featureZoom || site.id == selection || period != nil)
         }
+    }
+}
+
+/// Sites drawn as one marker at the current zoom.
+struct SiteCluster: Identifiable {
+    let lead: Site
+    var members: [Site]
+
+    init(lead: Site) {
+        self.lead = lead
+        members = [lead]
+    }
+
+    var id: Site.ID { lead.id }
+}
+
+extension Site {
+    /// Which site names a cluster: main sites before features and minor points, UNESCO sites first,
+    /// ancient sites before churches and museums.
+    var rank: Int {
+        (parent == nil ? 0 : 8) + (minor ? 4 : 0) + ([.byzantine, .museums].contains(period) ? 2 : 0) + (unesco ? 0 : 1)
+    }
+
+    /// Distance as it appears on a Mercator map, in degrees of longitude.
+    func screenDistance(to other: Site) -> Double {
+        let dLon = longitude - other.longitude
+        let dLat = (latitude - other.latitude) / cos(latitude * .pi / 180)
+        return (dLon * dLon + dLat * dLat).squareRoot()
+    }
+}
+
+/// A black disc with the number of sites it stands for, named after the main one like a map label.
+struct ClusterBadge: View {
+    let count: Int
+    let title: String
+    @ScaledMetric(relativeTo: .footnote) private var size: CGFloat = 34
+
+    var body: some View {
+        // The name hangs below the disc without changing its frame, so the disc stays centred on the point.
+        disc.overlay(alignment: .bottom) {
+            Text(title)
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(.primary)
+                .shadow(color: Color(uiColor: .systemBackground), radius: 1)
+                .shadow(color: Color(uiColor: .systemBackground), radius: 1)
+                .fixedSize()
+                .alignmentGuide(.bottom) { $0[.top] + (max(size, 44) - size) / 2 - 2 }
+        }
+    }
+
+    private var disc: some View {
+        Text("\(count)")
+            .font(.display(15, semibold: true, relativeTo: .footnote))
+            .monospacedDigit()
+            .foregroundStyle(Color(uiColor: .systemBackground))
+            .frame(width: size, height: size)
+            .background(Circle().fill(Color.primary))
+            .overlay(Circle().strokeBorder(Color(uiColor: .systemBackground), lineWidth: 2))
+            .frame(width: max(size, 44), height: max(size, 44))
+            .contentShape(Rectangle())
     }
 }

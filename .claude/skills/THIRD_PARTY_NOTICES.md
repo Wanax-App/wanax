@@ -31,3 +31,8 @@ These Claude Code skills are copied from open-source repositories, unmodified.
     LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE.
+
+## release-review, rejection-handler, originality-check, app-description-writer, keyword-optimizer, screenshot-planner, screenshot-automation
+- Source: https://github.com/rshankras/claude-code-apple-skills (commit f958982; from skills/release-review, skills/app-store/*, skills/generators/screenshot-automation)
+- License: MIT, Copyright (c) 2025 Ravishankar (full text above)
+
