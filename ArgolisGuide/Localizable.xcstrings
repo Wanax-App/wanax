@@ -710,12 +710,12 @@
         }
       }
     },
-    "Found: " : {
+    "Found: %@" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Найдено: "
+            "value" : "Найдено: %@"
           }
         }
       }
@@ -980,12 +980,12 @@
         }
       }
     },
-    "Museum: " : {
+    "Museum: %@" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Музей: "
+            "value" : "Музей: %@"
           }
         }
       }

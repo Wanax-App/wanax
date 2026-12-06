@@ -124,7 +124,7 @@ struct RouteView: View {
                                 .padding(.horizontal, 20)
                                 .padding(.vertical, 10)
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(PressableStyle())
                     }
                 }
             }
@@ -197,6 +197,7 @@ struct SyllabaryView: View {
                         }
                         .frame(maxWidth: .infinity)
                         .accessibilityElement(children: .combine)
+                        .edgeFade()
                     }
                 }
             }

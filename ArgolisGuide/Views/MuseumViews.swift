@@ -20,7 +20,8 @@ struct MuseumsTab: View {
                 LazyVStack(alignment: .leading, spacing: 44) {
                     ForEach(store.museums) { museum in
                         NavigationLink(value: museum) { MuseumCard(museum: museum) }
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableStyle())
+                            .reveal()
                     }
                 }
                 .padding(.vertical, 24)
@@ -83,6 +84,7 @@ struct MuseumView: View {
                     CaptionLabel(text: museum.city.resolved)
                     Text(museum.name.resolved)
                         .font(.siteTitle)
+                        .reveal()
                         .fixedSize(horizontal: false, vertical: true)
                     Rectangle()
                         .frame(width: 36, height: 1)
@@ -110,7 +112,8 @@ struct MuseumView: View {
                     LazyVGrid(columns: columns, spacing: 28) {
                         ForEach(museum.exhibits) { exhibit in
                             NavigationLink(value: exhibit) { ExhibitCard(exhibit: exhibit) }
-                                .buttonStyle(.plain)
+                                .buttonStyle(PressableStyle())
+                                .edgeFade()
                         }
                     }
                 }
@@ -134,7 +137,7 @@ struct ExhibitCard: View {
                 .aspectRatio(1, contentMode: .fit)
                 .overlay {
                     if let photo = exhibit.photos.first {
-                        SitePhoto(asset: photo.asset)
+                        SitePhoto(asset: photo.asset, pixels: 600)
                     }
                 }
                 .clipped()
@@ -162,6 +165,7 @@ struct ExhibitView: View {
                     CaptionLabel(text: exhibit.material.resolved + " · " + exhibit.dating.resolved)
                     Text(exhibit.name.resolved)
                         .font(.siteTitle)
+                        .reveal()
                         .fixedSize(horizontal: false, vertical: true)
                     Rectangle()
                         .frame(width: 36, height: 1)
@@ -169,7 +173,7 @@ struct ExhibitView: View {
                     findSpot
                     if let museum = store.museum(holding: exhibit) {
                         NavigationLink(value: museum) {
-                            (Text("Museum: ") + Text(museum.name.resolved))
+                            Text("Museum: \(museum.name.resolved)")
                                 .font(.detail)
                                 .underline()
                         }
@@ -197,12 +201,12 @@ struct ExhibitView: View {
     @ViewBuilder private var findSpot: some View {
         if let site = exhibit.foundAt.flatMap(store.site(id:)) {
             NavigationLink(value: site) {
-                (Text("Found: ") + Text(site.name.resolved))
+                Text("Found: \(site.name.resolved)")
                     .font(.detail)
                     .underline()
             }
         } else if let place = exhibit.findSpot {
-            (Text("Found: ") + Text(place.resolved))
+            Text("Found: \(place.resolved)")
                 .font(.detail)
         }
     }
@@ -225,7 +229,8 @@ struct FindsInMuseums: View {
                                 ExhibitCard(exhibit: exhibit)
                                     .frame(width: 150)
                             }
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableStyle())
+                            .edgeFade()
                         }
                     }
                     .padding(.horizontal, 20)

@@ -40,10 +40,14 @@ struct GuideMap: View {
     /// Shows only this period's sites when set.
     var period: Period?
     @State private var longitudeSpan = MKCoordinateRegion.argolid.span.longitudeDelta
+    /// Recomputed only when zoom, period or selection change, not on every render of the map.
+    @State private var clusters: [SiteCluster] = []
     @State private var location = LocationAccess()
     @State private var network = NetworkStatus()
     @State private var showsLocationHelp = false
+    @State private var locationTaps = 0
     @Environment(\.openURL) private var openURL
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @AppStorage("showRoads") private var showRoads = true
     @AppStorage("showCoast") private var showCoast = true
     @AppStorage("showPlain") private var showPlain = true
@@ -55,21 +59,20 @@ struct GuideMap: View {
         Map(position: $position, selection: $selection) {
             UserAnnotation()
             // The Argive plain: a thin white line on a dark underlay, so it reads on the grey map.
-            if showPlain && !store.plain.isEmpty {
-                let ring = store.plain.map(\.location) + [store.plain[0].location]
-                MapPolyline(coordinates: ring)
+            if showPlain && !store.plainRing.isEmpty {
+                MapPolyline(coordinates: store.plainRing)
                     .stroke(Color.black.opacity(0.35), lineWidth: 4)
-                MapPolyline(coordinates: ring)
+                MapPolyline(coordinates: store.plainRing)
                     .stroke(Color.white, style: StrokeStyle(lineWidth: 1.5, lineCap: .round, lineJoin: .round))
             }
             // Shoreline of about 1250 BC: dotted, a reconstruction.
-            if showCoast && !store.coast.isEmpty {
-                MapPolyline(coordinates: store.coast.map(\.location))
+            if showCoast && !store.coastLine.isEmpty {
+                MapPolyline(coordinates: store.coastLine)
                     .stroke(Color.primary.opacity(0.55), style: StrokeStyle(lineWidth: 2.5, lineCap: .round, dash: [0.5, 6]))
             }
             // Mycenaean roads: dashed, because only bridges and culverts survive; those are markers.
-            ForEach(showRoads ? store.roads : []) { road in
-                MapPolyline(coordinates: road.points.map(\.location))
+            ForEach(showRoads ? store.roadLines : [], id: \.id) { road in
+                MapPolyline(coordinates: road.points)
                     .stroke(Color.primary.opacity(0.7), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [7, 6]))
             }
             ForEach(clusters) { cluster in
@@ -102,10 +105,12 @@ struct GuideMap: View {
             // The system button cannot ask for permission, so it stands in until access is granted.
             if !location.isAuthorized {
                 Button {
+                    locationTaps += 1
                     if location.isDenied { showsLocationHelp = true } else { location.request() }
                 } label: {
                     Image(systemName: "location")
                         .font(.title3)
+                        .symbolEffect(.bounce, value: locationTaps)
                         .frame(width: 32, height: 32)
                 }
                 .buttonStyle(.plain)
@@ -149,6 +154,17 @@ struct GuideMap: View {
         .onChange(of: position) { _, newPosition in
             if let region = newPosition.region { longitudeSpan = region.span.longitudeDelta }
         }
+        .onAppear { clusters = makeClusters() }
+        .onChange(of: longitudeSpan) { _, _ in updateClusters() }
+        .onChange(of: period) { _, _ in updateClusters() }
+        .onChange(of: selection) { _, _ in updateClusters() }
+    }
+
+    /// Swaps in new clusters only when they differ, so a small pan does not redraw every marker.
+    private func updateClusters() {
+        let next = makeClusters()
+        guard next != clusters else { return }
+        withAnimation(reduceMotion ? nil : Theme.spring) { clusters = next }
     }
 
     /// Markers closer on screen than this share of the map width merge into one numbered circle.
@@ -158,8 +174,9 @@ struct GuideMap: View {
 
     /// Greedy clustering in screen space: the most important sites claim their neighbours first,
     /// so a cluster is named after its main site. The selected site always stands alone.
-    private var clusters: [SiteCluster] {
-        let sites = visibleSites.sorted { $0.rank < $1.rank }
+    private func makeClusters() -> [SiteCluster] {
+        // Sorted by importance once at launch (SiteStore.sitesByRank), so only filtering runs here.
+        let sites = store.sitesByRank.filter(isVisible)
         guard longitudeSpan >= clusterZoom else { return sites.map { SiteCluster(lead: $0) } }
         let radius = longitudeSpan * clusterShare
         var result: [SiteCluster] = []
@@ -183,16 +200,14 @@ struct GuideMap: View {
         withAnimation(Theme.spring) { position = .region(region) }
     }
 
-    private var visibleSites: [Site] {
-        store.sites.filter { site in
-            (period.map(site.belongs(to:)) ?? true)
-                && (site.parent == nil || longitudeSpan < featureZoom || site.id == selection || period != nil)
-        }
+    private func isVisible(_ site: Site) -> Bool {
+        (period.map(site.belongs(to:)) ?? true)
+            && (site.parent == nil || longitudeSpan < featureZoom || site.id == selection || period != nil)
     }
 }
 
 /// Sites drawn as one marker at the current zoom.
-struct SiteCluster: Identifiable {
+struct SiteCluster: Identifiable, Equatable {
     let lead: Site
     var members: [Site]
 
@@ -202,6 +217,10 @@ struct SiteCluster: Identifiable {
     }
 
     var id: Site.ID { lead.id }
+
+    static func == (a: SiteCluster, b: SiteCluster) -> Bool {
+        a.lead.id == b.lead.id && a.members.map(\.id) == b.members.map(\.id)
+    }
 }
 
 extension Site {
@@ -224,10 +243,16 @@ struct ClusterBadge: View {
     let count: Int
     let title: String
     @ScaledMetric(relativeTo: .footnote) private var size: CGFloat = 34
+    @State private var appeared = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         // The name hangs below the disc without changing its frame, so the disc stays centred on the point.
-        disc.overlay(alignment: .bottom) {
+        disc
+            .scaleEffect(appeared || reduceMotion ? 1 : 0.6)
+            .opacity(appeared || reduceMotion ? 1 : 0)
+            .onAppear { withAnimation(Theme.spring) { appeared = true } }
+            .overlay(alignment: .bottom) {
             Text(title)
                 .font(.caption.weight(.semibold))
                 .foregroundStyle(.primary)
@@ -240,6 +265,7 @@ struct ClusterBadge: View {
 
     private var disc: some View {
         Text("\(count)")
+            .contentTransition(.numericText(value: Double(count)))
             .font(.display(15, semibold: true, relativeTo: .footnote))
             .monospacedDigit()
             .foregroundStyle(Color(uiColor: .systemBackground))

@@ -15,6 +15,7 @@ struct SiteDetailView: View {
             VStack(alignment: .leading, spacing: 32) {
                 photo
                 header
+                    .reveal()
                 VStack(alignment: .leading, spacing: 16) {
                     ForEach(site.description.resolved, id: \.self) { paragraph in
                         Text(paragraph)
@@ -24,6 +25,7 @@ struct SiteDetailView: View {
                     }
                 }
                 .padding(.horizontal, 20)
+                .reveal(delay: 0.06)
                 museumLink
                 plan
                 featureList
@@ -63,7 +65,7 @@ struct SiteDetailView: View {
                 .overlay(alignment: .bottom) { Divider() }
                 .contentShape(Rectangle())
             }
-            .buttonStyle(.plain)
+            .buttonStyle(PressableStyle())
             .padding(.horizontal, 20)
         }
     }
@@ -147,28 +149,10 @@ struct SiteDetailView: View {
                             .padding(.horizontal, 20)
                             .padding(.vertical, 14)
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(PressableStyle())
                     Divider().padding(.leading, 66)
                 }
             }
-        }
-    }
-
-    @ViewBuilder private var highlights: some View {
-        let items = site.highlights.resolved
-        if features.isEmpty && !items.isEmpty {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("What to see")
-                    .font(.sectionTitle)
-                ForEach(items, id: \.self) { item in
-                    HStack(alignment: .firstTextBaseline, spacing: 10) {
-                        Text("·")
-                        Text(item)
-                    }
-                    .font(.reading)
-                }
-            }
-            .padding(.horizontal, 20)
         }
     }
 

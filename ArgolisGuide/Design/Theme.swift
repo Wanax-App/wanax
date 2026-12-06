@@ -86,3 +86,40 @@ struct SignBadge: View {
             .accessibilityHidden(true)
     }
 }
+
+/// Fades content in and lifts it a few points the first time it appears, like ink settling on a
+/// page. Under Reduce Motion it simply appears.
+struct Reveal: ViewModifier {
+    var delay: Double = 0
+    @State private var shown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func body(content: Content) -> some View {
+        content
+            .opacity(shown || reduceMotion ? 1 : 0)
+            .offset(y: shown || reduceMotion ? 0 : 8)
+            .onAppear {
+                guard !shown, !reduceMotion else { return }
+                withAnimation(Theme.spring.delay(delay)) { shown = true }
+            }
+    }
+}
+
+/// Items ease back slightly as they scroll in or out at the edges; still under Reduce Motion.
+struct EdgeFade: ViewModifier {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func body(content: Content) -> some View {
+        let still = reduceMotion
+        return content.scrollTransition(.animated(Theme.spring)) { view, phase in
+            view
+                .opacity(phase.isIdentity || still ? 1 : 0.55)
+                .scaleEffect(phase.isIdentity || still ? 1 : 0.96)
+        }
+    }
+}
+
+extension View {
+    func reveal(delay: Double = 0) -> some View { modifier(Reveal(delay: delay)) }
+    func edgeFade() -> some View { modifier(EdgeFade()) }
+}

@@ -7,21 +7,21 @@ struct LocalizedText: Codable, Hashable {
     let ru: String
     let en: String
 
-    var resolved: String { AppLanguage.isRussian ? ru : en }
+    nonisolated var resolved: String { AppLanguage.isRussian ? ru : en }
 }
 
 struct LocalizedList: Codable, Hashable {
     let ru: [String]
     let en: [String]
 
-    var resolved: [String] { AppLanguage.isRussian ? ru : en }
+    nonisolated var resolved: [String] { AppLanguage.isRussian ? ru : en }
 }
 
 enum AppLanguage {
-    /// Follows the language iOS chose for this app (system or per-app setting).
-    static var isRussian: Bool {
+    /// Follows the language iOS chose for this app (system or per-app setting). iOS applies a
+    /// change of language only at launch, so it is read once instead of on every text lookup.
+    nonisolated static let isRussian: Bool =
         Bundle.main.preferredLocalizations.first?.hasPrefix("ru") == true
-    }
 }
 
 /// Historical periods in chronological order, plus museums as their own group.
@@ -200,6 +200,23 @@ final class SiteStore {
     let plain: [Coordinate]
     let reference: Reference
 
+    // Lookups built once at launch. Views ask for a site's features, parent or museum finds on
+    // every render; scanning all sites each time cost a pass over 174 entries per question.
+    @ObservationIgnored private let byId: [Site.ID: Site]
+    @ObservationIgnored private let featuresByParent: [Site.ID: [Site]]
+    @ObservationIgnored private let exhibitsByPlace: [Site.ID: [Exhibit]]
+    @ObservationIgnored private let museumBySite: [Site.ID: Museum]
+    @ObservationIgnored private let museumByExhibit: [Exhibit.ID: Museum]
+    /// Top-level sites, and sites in the order the map clusters them (most important first).
+    @ObservationIgnored let mainSites: [Site]
+    @ObservationIgnored let sitesByRank: [Site]
+    @ObservationIgnored private let argolidByPeriod: [Period: [Site]]
+    @ObservationIgnored private let byRegion: [Region: [Site]]
+    /// Map lines as coordinates, converted once instead of on every map render.
+    @ObservationIgnored let plainRing: [CLLocationCoordinate2D]
+    @ObservationIgnored let coastLine: [CLLocationCoordinate2D]
+    @ObservationIgnored let roadLines: [(id: Road.ID, points: [CLLocationCoordinate2D])]
+
     init(sites: [Site], museums: [Museum] = [], roads: [Road] = [], coast: [Coordinate] = [], plain: [Coordinate] = [], reference: Reference = .empty) {
         self.sites = sites
         self.museums = museums
@@ -207,6 +224,27 @@ final class SiteStore {
         self.coast = coast
         self.plain = plain
         self.reference = reference
+        let main = sites.filter { $0.parent == nil }
+        byId = Dictionary(sites.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
+        featuresByParent = Dictionary(grouping: sites.filter { $0.parent != nil }, by: { $0.parent! })
+        mainSites = main
+        argolidByPeriod = Dictionary(grouping: main.filter { $0.region == nil }, by: \.period)
+        byRegion = Dictionary(grouping: main.filter { $0.region != nil }, by: { $0.region! })
+        sitesByRank = sites.enumerated().sorted { ($0.element.rank, $0.offset) < ($1.element.rank, $1.offset) }.map(\.element)
+        var places: [Site.ID: [Exhibit]] = [:]
+        var holders: [Exhibit.ID: Museum] = [:]
+        for museum in museums {
+            for exhibit in museum.exhibits {
+                holders[exhibit.id] = museum
+                if let place = exhibit.foundAt { places[place, default: []].append(exhibit) }
+            }
+        }
+        exhibitsByPlace = places
+        museumByExhibit = holders
+        museumBySite = Dictionary(museums.map { ($0.siteId, $0) }, uniquingKeysWith: { first, _ in first })
+        plainRing = plain.isEmpty ? [] : plain.map(\.location) + [plain[0].location]
+        coastLine = coast.map(\.location)
+        roadLines = roads.map { (id: $0.id, points: $0.points.map(\.location)) }
     }
 
     convenience init() {
@@ -219,30 +257,24 @@ final class SiteStore {
 
     /// The museum whose building is this point on the map.
     func museum(at site: Site) -> Museum? {
-        museums.first { $0.siteId == site.id }
+        museumBySite[site.id]
     }
 
     func museum(holding exhibit: Exhibit) -> Museum? {
-        museums.first { $0.exhibits.contains(exhibit) }
+        museumByExhibit[exhibit.id]
     }
 
-    /// Exhibits found at this site or at one of its features.
+    /// Exhibits found at this site or at one of its features, in catalogue order.
     func exhibits(foundAt site: Site) -> [Exhibit] {
-        let places = Set([site.id] + features(of: site).map(\.id))
-        return museums.flatMap(\.exhibits).filter { $0.foundAt.map(places.contains) ?? false }
-    }
-
-    /// Top-level sites: everything that is not a feature of another site.
-    var mainSites: [Site] {
-        sites.filter { $0.parent == nil }
+        ([site] + features(of: site)).flatMap { exhibitsByPlace[$0.id] ?? [] }
     }
 
     func site(id: Site.ID) -> Site? {
-        sites.first { $0.id == id }
+        byId[id]
     }
 
     func features(of site: Site) -> [Site] {
-        sites.filter { $0.parent == site.id }
+        featuresByParent[site.id] ?? []
     }
 
     func parent(of site: Site) -> Site? {
@@ -251,11 +283,11 @@ final class SiteStore {
 
     /// Argolid sites of a period (sites elsewhere are listed by region).
     func mainSites(in period: Period) -> [Site] {
-        mainSites.filter { $0.period == period && $0.region == nil }
+        argolidByPeriod[period] ?? []
     }
 
     func mainSites(in region: Region) -> [Site] {
-        mainSites.filter { $0.region == region }
+        byRegion[region] ?? []
     }
 
     private static func loadOne<T: Decodable>(_ name: String) -> T? {

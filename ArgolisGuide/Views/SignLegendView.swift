@@ -41,7 +41,7 @@ struct SignLegendView: View {
                                 .font(.rowTitle)
                             Text(kind.sign.word)
                                 .font(.system(.subheadline, design: .serif).italic())
-                            Text(kind.sign.reading) + Text(" · ") + Text(kind.sign.meaning)
+                            Text("\(kind.sign.reading) · \(Text(kind.sign.meaning))")
                         }
                         .font(.detail)
                         .foregroundStyle(.primary)

@@ -219,7 +219,7 @@ struct SiteListRow: View {
                     } else {
                         let count = store.features(of: site).count
                         if count > 0 {
-                            Text(site.dating.resolved) + Text(" · ") + Text("\(count) features")
+                            Text("\(site.dating.resolved) · \(Text("\(count) features"))")
                         } else {
                             Text(site.dating.resolved)
                         }
@@ -252,6 +252,8 @@ extension Site {
 /// Timeline across the top of the map: picks one period, or all.
 struct TimelineBar: View {
     @Binding var period: Period?
+    /// The black capsule slides from the old period to the new one.
+    @Namespace private var chips
 
     var body: some View {
         ScrollView(.horizontal) {
@@ -266,6 +268,7 @@ struct TimelineBar: View {
         }
         .scrollIndicators(.hidden)
         .padding(.vertical, 4)
+        .sensoryFeedback(.selection, trigger: period)
     }
 
     private func chip(_ value: Period?, title: String, dates: String) -> some View {
@@ -285,7 +288,15 @@ struct TimelineBar: View {
             .foregroundStyle(isOn ? Color(uiColor: .systemBackground) : .primary)
             .padding(.horizontal, 12)
             .padding(.vertical, 6)
-            .background(Capsule().fill(isOn ? Color.primary : Color(uiColor: .systemBackground)))
+            .background {
+                ZStack {
+                    Capsule().fill(Color(uiColor: .systemBackground))
+                    if isOn {
+                        Capsule().fill(Color.primary)
+                            .matchedGeometryEffect(id: "selected", in: chips)
+                    }
+                }
+            }
             .overlay(Capsule().strokeBorder(Color.primary.opacity(isOn ? 0 : 0.2), lineWidth: 1))
         }
         .buttonStyle(.plain)
@@ -307,6 +318,7 @@ struct LayersMenu: View {
         } label: {
             Image(systemName: "square.3.layers.3d")
                 .font(.body)
+                .symbolEffect(.bounce, value: [showPlain, showRoads, showCoast])
                 .foregroundStyle(.primary)
                 .frame(width: 40, height: 40)
                 .background(Circle().fill(Color(uiColor: .systemBackground)))
