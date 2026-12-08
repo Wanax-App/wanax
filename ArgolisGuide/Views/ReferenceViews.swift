@@ -189,8 +189,10 @@ struct SyllabaryView: View {
                         VStack(spacing: 4) {
                             Text(sign.glyph)
                                 .font(.system(size: 30))
-                            Text(sign.reading)
+                            // Signs without a sound value are still undeciphered.
+                            Text(sign.reading.isEmpty ? "?" : sign.reading)
                                 .font(.display(15, semibold: true, relativeTo: .subheadline))
+                                .foregroundStyle(sign.reading.isEmpty ? .secondary : .primary)
                             Text(sign.number)
                                 .font(.label)
                                 .foregroundStyle(.secondary)

@@ -14,6 +14,16 @@ Anatolia, in Russian and English. Black and white, with Linear B signs as map ma
 Open `ArgolisGuide.xcodeproj` in Xcode 27 or later and run the `ArgolisGuide` scheme on an
 iOS 27 simulator or device. There are no package dependencies.
 
+## Data check
+
+`scripts/check_data.py` checks the bundled data: every field the app needs is present, links
+between sites, features, museums, exhibits and routes point somewhere, every photo exists and is
+credited under an open licence, coordinates lie on the map, and the Russian and English texts have
+the same paragraphs. It runs on every Xcode build (the "Check data" phase stops the build on an
+error) and on GitHub for every push.
+
+    python3 scripts/check_data.py
+
 ## Licences
 
 | Part | Licence |
