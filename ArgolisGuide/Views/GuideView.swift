@@ -100,33 +100,27 @@ private struct SitesTab: View {
     }
 }
 
-/// Search plus main sites grouped by period.
+/// Search plus main sites grouped by period, with a quick-jump index down the side.
 struct SiteBrowser: View {
     @Environment(SiteStore.self) private var store
     @State private var query = ""
 
     var body: some View {
+        let found = store.search(query)
         List {
             if query.isEmpty {
                 ForEach(Period.allCases) { period in
                     let sites = store.mainSites(in: period)
                     if !sites.isEmpty {
                         Section {
-                            ForEach(sites) { site in
-                                NavigationLink(value: site) { SiteListRow(site: site) }
-                                // Every feature on the map is listed under its site, numbered as on the plan.
-                                ForEach(Array(store.features(of: site).enumerated()), id: \.element.id) { index, feature in
-                                    NavigationLink(value: feature) {
-                                        FeatureListRow(number: index + 1, site: feature)
-                                    }
-                                }
-                            }
+                            rows(for: sites)
                         } header: {
                             Text(period.title)
                                 .font(.sectionTitle)
                                 .foregroundStyle(.primary)
                                 .textCase(nil)
                         }
+                        .sectionIndexLabel(Text(period.indexLabel))
                     }
                 }
                 // Mycenaean Greece beyond the Argolid, region by region.
@@ -134,14 +128,7 @@ struct SiteBrowser: View {
                     let sites = store.mainSites(in: region)
                     if !sites.isEmpty {
                         Section {
-                            ForEach(sites) { site in
-                                NavigationLink(value: site) { SiteListRow(site: site) }
-                                ForEach(Array(store.features(of: site).enumerated()), id: \.element.id) { index, feature in
-                                    NavigationLink(value: feature) {
-                                        FeatureListRow(number: index + 1, site: feature)
-                                    }
-                                }
-                            }
+                            rows(for: sites)
                         } header: {
                             VStack(alignment: .leading, spacing: 2) {
                                 CaptionLabel(text: String(localized: "Mycenaean Greece"))
@@ -151,27 +138,36 @@ struct SiteBrowser: View {
                             }
                             .textCase(nil)
                         }
+                        .sectionIndexLabel(Text(region.indexLabel))
                     }
                 }
             } else {
-                ForEach(results) { site in
+                ForEach(found) { site in
                     NavigationLink(value: site) { SiteListRow(site: site) }
                 }
             }
         }
         .listStyle(.plain)
+        .listSectionIndexVisibility(query.isEmpty ? .visible : .hidden)
         .overlay {
-            if !query.isEmpty && results.isEmpty {
+            if !query.isEmpty && found.isEmpty {
                 ContentUnavailableView.search(text: query)
             }
         }
-        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: Text("Search sites"))
+        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: Text("Name, type or region"))
         .displayTitle(String(localized: "Sites"))
     }
 
-    /// Every site and feature, in either language or Greek.
-    private var results: [Site] {
-        store.sites.filter { $0.matches(query) }
+    /// A site, then every feature of it numbered as on the plan.
+    @ViewBuilder private func rows(for sites: [Site]) -> some View {
+        ForEach(sites) { site in
+            NavigationLink(value: site) { SiteListRow(site: site) }
+            ForEach(Array(store.features(of: site).enumerated()), id: \.element.id) { index, feature in
+                NavigationLink(value: feature) {
+                    FeatureListRow(number: index + 1, site: feature)
+                }
+            }
+        }
     }
 }
 
@@ -234,15 +230,6 @@ struct SiteListRow: View {
     }
 }
 
-extension Site {
-    func matches(_ query: String) -> Bool {
-        let needle = query.trimmingCharacters(in: .whitespaces)
-        guard !needle.isEmpty else { return true }
-        return [name.ru, name.en, greekName ?? ""].contains {
-            $0.range(of: needle, options: [.caseInsensitive, .diacriticInsensitive]) != nil
-        }
-    }
-}
 
 #Preview {
     GuideView()

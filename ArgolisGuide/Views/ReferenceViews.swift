@@ -94,6 +94,8 @@ struct RouteView: View {
                     Text("Total about \(Int(totalKilometres.rounded())) km in a straight line")
                         .font(.label)
                         .tracking(1.2)
+                    RouteLinks(stops: stops)
+                        .padding(.top, 6)
                 }
                 .padding(.horizontal, 20)
 

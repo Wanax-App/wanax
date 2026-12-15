@@ -48,6 +48,19 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         }
     }
 
+    /// Short label for the quick-jump index beside the list of sites.
+    var indexLabel: LocalizedStringResource {
+        switch self {
+        case .earlyBronze: "EB"
+        case .middleBronze: "MB"
+        case .mycenaean: "Myc"
+        case .classical: "Cl"
+        case .hellenistic: "Hel"
+        case .byzantine: "Byz"
+        case .museums: "Mus"
+        }
+    }
+
     /// Approximate span, for the timeline.
     var dates: LocalizedStringResource {
         switch self {
@@ -210,6 +223,9 @@ final class SiteStore {
     /// Top-level sites, and sites in the order the map clusters them (most important first).
     @ObservationIgnored let mainSites: [Site]
     @ObservationIgnored let sitesByRank: [Site]
+    /// For each site, its names plus its kind, period and region in both languages, folded for
+    /// search, so «толос», «Мессения» or "gate" find what they name.
+    @ObservationIgnored private let searchKeys: [Site.ID: String]
     @ObservationIgnored private let argolidByPeriod: [Period: [Site]]
     @ObservationIgnored private let byRegion: [Region: [Site]]
     /// Map lines as coordinates, converted once instead of on every map render.
@@ -230,6 +246,7 @@ final class SiteStore {
         mainSites = main
         argolidByPeriod = Dictionary(grouping: main.filter { $0.region == nil }, by: \.period)
         byRegion = Dictionary(grouping: main.filter { $0.region != nil }, by: { $0.region! })
+        searchKeys = Self.searchKeys(for: sites)
         sitesByRank = sites.enumerated().sorted { ($0.element.rank, $0.offset) < ($1.element.rank, $1.offset) }.map(\.element)
         var places: [Site.ID: [Exhibit]] = [:]
         var holders: [Exhibit.ID: Museum] = [:]
@@ -267,6 +284,39 @@ final class SiteStore {
     /// Exhibits found at this site or at one of its features, in catalogue order.
     func exhibits(foundAt site: Site) -> [Exhibit] {
         ([site] + features(of: site)).flatMap { exhibitsByPlace[$0.id] ?? [] }
+    }
+
+    /// Sites and features matching every word of the query, in list order.
+    func search(_ query: String) -> [Site] {
+        let words = Self.fold(query).split(separator: " ").map(String.init)
+        guard !words.isEmpty else { return [] }
+        return sites.filter { site in
+            guard let key = searchKeys[site.id] else { return false }
+            return words.allSatisfy(key.contains)
+        }
+    }
+
+    private static func fold(_ text: String) -> String {
+        text.folding(options: [.caseInsensitive, .diacriticInsensitive, .widthInsensitive], locale: nil)
+    }
+
+    private static func searchKeys(for sites: [Site]) -> [Site.ID: String] {
+        // Titles in both languages, whichever the app is showing: the English key, and Russian
+        // from the compiled catalogue.
+        let russian = Bundle.main.path(forResource: "ru", ofType: "lproj").flatMap(Bundle.init(path:))
+        func both(_ title: LocalizedStringResource) -> String {
+            let english = title.key
+            return english + " " + (russian?.localizedString(forKey: english, value: english, table: nil) ?? "")
+        }
+        let names = Dictionary(sites.map { ($0.id, $0.name) }, uniquingKeysWith: { first, _ in first })
+        var keys: [Site.ID: String] = [:]
+        for site in sites {
+            var parts = [site.name.ru, site.name.en, site.greekName ?? "", both(site.kind.title), both(site.period.title)]
+            parts.append(both(site.region?.title ?? "Argolid"))
+            if let parent = site.parent.flatMap({ names[$0] }) { parts += [parent.ru, parent.en] }
+            keys[site.id] = fold(parts.joined(separator: " "))
+        }
+        return keys
     }
 
     func site(id: Site.ID) -> Site? {
@@ -317,6 +367,27 @@ enum Region: String, Codable, CaseIterable, Identifiable {
     case messenia, laconia, aegean, crete, anatolia
 
     var id: String { rawValue }
+
+    /// Short label for the quick-jump index beside the list of sites.
+    var indexLabel: LocalizedStringResource {
+        switch self {
+        case .corinthia: "Cor"
+        case .attica: "Att"
+        case .saronic: "Sar"
+        case .boeotia: "Boe"
+        case .euboea: "Eub"
+        case .central: "Pho"
+        case .thessaly: "The"
+        case .epirus: "Epi"
+        case .ionian: "Ion"
+        case .achaea: "Ach"
+        case .messenia: "Mes"
+        case .laconia: "Lac"
+        case .aegean: "Aeg"
+        case .crete: "Cre"
+        case .anatolia: "Ana"
+        }
+    }
 
     var title: LocalizedStringResource {
         switch self {

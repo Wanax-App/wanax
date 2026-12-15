@@ -119,6 +119,10 @@ struct MuseumView: View {
                 }
                 .padding(.horizontal, 20)
 
+                if let site = store.site(id: museum.siteId) {
+                    DirectionsButton(site: site)
+                }
+
                 LiteratureList(sources: museum.bibliography)
             }
             .padding(.bottom, 48)

@@ -126,7 +126,11 @@
 			);
 			name = "Check data";
 			shellPath = /bin/sh;
-			shellScript = "# Fails the build if the guide data is broken: see scripts/check_data.py.\n/usr/bin/python3 \"$SRCROOT/scripts/check_data.py\"\n";
+			shellScript = (
+				"# Fails the build if the guide data is broken: see scripts/check_data.py.",
+				"/usr/bin/python3 \"$SRCROOT/scripts/check_data.py\"",
+				"",
+			);
 		};
 /* End PBXShellScriptBuildPhase section */
 

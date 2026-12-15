@@ -30,12 +30,15 @@ struct SiteDetailView: View {
                 plan
                 featureList
                 FindsInMuseums(exhibits: store.exhibits(foundAt: site))
-                directionsButton
+                DirectionsButton(site: site)
                 LiteratureList(sources: site.bibliography ?? [])
             }
             .padding(.bottom, 48)
         }
         .displayTitle(site.name.resolved)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) { ShareSiteButton(site: site) }
+        }
         .navigationDestination(item: $planTarget) { SiteDetailView(site: $0) }
     }
 
@@ -154,27 +157,6 @@ struct SiteDetailView: View {
                 }
             }
         }
-    }
-
-    private var directionsButton: some View {
-        Button(action: openDirections) {
-            Text(String(localized: "Directions").uppercased())
-                .font(.text(13, relativeTo: .footnote))
-                .tracking(2.4)
-                .foregroundStyle(Color(uiColor: .systemBackground))
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, 18)
-                .background(Color.primary)
-                .contentShape(Rectangle())
-        }
-        .buttonStyle(PressableStyle())
-        .padding(.horizontal, 20)
-    }
-
-    private func openDirections() {
-        let item = MKMapItem(location: CLLocation(latitude: site.latitude, longitude: site.longitude), address: nil)
-        item.name = site.name.resolved
-        item.openInMaps(launchOptions: [MKLaunchOptionsDirectionsModeKey: MKLaunchOptionsDirectionsModeDriving])
     }
 }
 

@@ -260,12 +260,32 @@
         }
       }
     },
+    "Ach" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ахе"
+          }
+        }
+      }
+    },
     "Achaea and Elis" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ахайя и Элида"
+          }
+        }
+      }
+    },
+    "Aeg" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эге"
           }
         }
       }
@@ -310,6 +330,26 @@
         }
       }
     },
+    "Ana" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ана"
+          }
+        }
+      }
+    },
+    "Apple Maps" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Картах Apple"
+          }
+        }
+      }
+    },
     "Archaeological guide" : {
       "localizations" : {
         "ru" : {
@@ -340,6 +380,16 @@
         }
       }
     },
+    "Att" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Атт"
+          }
+        }
+      }
+    },
     "Attica" : {
       "localizations" : {
         "ru" : {
@@ -360,6 +410,16 @@
         }
       }
     },
+    "Boe" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бео"
+          }
+        }
+      }
+    },
     "Boeotia" : {
       "localizations" : {
         "ru" : {
@@ -376,6 +436,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Мост"
+          }
+        }
+      }
+    },
+    "Byz" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виз"
           }
         }
       }
@@ -490,6 +560,16 @@
         }
       }
     },
+    "Cl" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кл"
+          }
+        }
+      }
+    },
     "Classical" : {
       "localizations" : {
         "ru" : {
@@ -500,12 +580,32 @@
         }
       }
     },
+    "Cor" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кор"
+          }
+        }
+      }
+    },
     "Corinthia" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Коринфия"
+          }
+        }
+      }
+    },
+    "Cre" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кри"
           }
         }
       }
@@ -610,6 +710,16 @@
         }
       }
     },
+    "EB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "РБ"
+          }
+        }
+      }
+    },
     "Each kind of site is marked with a sign of Linear B, the syllabic script of the Mycenaean palaces in the 14th–13th centuries BC. The sign is the first syllable of the Greek word for the place; where the tablets record the Mycenaean word itself, it is given. The helmet and the chariot are ideograms." : {
       "localizations" : {
         "ru" : {
@@ -640,12 +750,32 @@
         }
       }
     },
+    "Epi" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эпи"
+          }
+        }
+      }
+    },
     "Epirus" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Эпир"
+          }
+        }
+      }
+    },
+    "Eub" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эвб"
           }
         }
       }
@@ -760,6 +890,16 @@
         }
       }
     },
+    "Google Maps takes the first %lld places." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Google Maps возьмёт первые %lld мест."
+          }
+        }
+      }
+    },
     "Grave circle" : {
       "localizations" : {
         "ru" : {
@@ -776,6 +916,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Путеводитель"
+          }
+        }
+      }
+    },
+    "Hel" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эл"
           }
         }
       }
@@ -810,6 +960,16 @@
         }
       }
     },
+    "Ion" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ион"
+          }
+        }
+      }
+    },
     "Ionian Islands" : {
       "localizations" : {
         "ru" : {
@@ -826,6 +986,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Царь"
+          }
+        }
+      }
+    },
+    "Lac" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лак"
           }
         }
       }
@@ -910,6 +1080,16 @@
         }
       }
     },
+    "MB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "СБ"
+          }
+        }
+      }
+    },
     "Map" : {
       "localizations" : {
         "ru" : {
@@ -936,6 +1116,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Картография и маршруты © Apple и её поставщики данных."
+          }
+        }
+      }
+    },
+    "Mes" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мес"
           }
         }
       }
@@ -970,6 +1160,16 @@
         }
       }
     },
+    "Mus" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Муз"
+          }
+        }
+      }
+    },
     "Museum" : {
       "localizations" : {
         "ru" : {
@@ -1000,6 +1200,16 @@
         }
       }
     },
+    "Myc" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мик"
+          }
+        }
+      }
+    },
     "Mycenaean" : {
       "localizations" : {
         "ru" : {
@@ -1026,6 +1236,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Микенские дороги"
+          }
+        }
+      }
+    },
+    "Name, type or region" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название, тип или регион"
           }
         }
       }
@@ -1070,6 +1290,16 @@
         }
       }
     },
+    "Open directions in" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть маршрут в"
+          }
+        }
+      }
+    },
     "Opens the photo page on Wikimedia Commons" : {
       "localizations" : {
         "ru" : {
@@ -1086,6 +1316,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Дворец"
+          }
+        }
+      }
+    },
+    "Pho" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фок"
           }
         }
       }
@@ -1190,6 +1430,16 @@
         }
       }
     },
+    "Route in Google Maps" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Маршрут в Google Maps"
+          }
+        }
+      }
+    },
     "Sacred place" : {
       "localizations" : {
         "ru" : {
@@ -1206,6 +1456,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Святилище"
+          }
+        }
+      }
+    },
+    "Sar" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сар"
           }
         }
       }
@@ -1240,12 +1500,32 @@
         }
       }
     },
+    "Share" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поделиться"
+          }
+        }
+      }
+    },
     "Shoreline about 1250 BC" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Берег около 1250 г. до н. э."
+          }
+        }
+      }
+    },
+    "Show in Apple Maps" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать в Картах Apple"
           }
         }
       }
@@ -1316,6 +1596,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Храм"
+          }
+        }
+      }
+    },
+    "The" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фес"
           }
         }
       }
@@ -1426,6 +1716,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ванакт"
+          }
+        }
+      }
+    },
+    "Wanax · A guide to Mycenaean Greece" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ванакт · путеводитель по микенской Греции"
           }
         }
       }
