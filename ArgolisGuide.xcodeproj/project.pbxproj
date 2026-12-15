@@ -122,6 +122,7 @@
 				"$(SRCROOT)/ArgolisGuide/Resources/coast1250.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/plain.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/sources.json",
+				"$(SRCROOT)/ArgolisGuide/Resources/visiting.json",
 				"$(SRCROOT)/ArgolisGuide/Assets.xcassets/Photos",
 				"$(SRCROOT)/ArgolisGuide/Assets.xcassets/Museums",
 			);

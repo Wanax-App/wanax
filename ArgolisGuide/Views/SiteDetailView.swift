@@ -17,6 +17,9 @@ struct SiteDetailView: View {
                 header
                     .reveal()
                 PlaceMarkBar(site: site)
+                VisitStatusLine(site: site)
+                    .padding(.horizontal, 20)
+                    .padding(.top, -16)
                 VStack(alignment: .leading, spacing: 16) {
                     ForEach(site.description.resolved, id: \.self) { paragraph in
                         Text(paragraph)
@@ -31,6 +34,7 @@ struct SiteDetailView: View {
                 plan
                 featureList
                 FindsInMuseums(exhibits: store.exhibits(foundAt: site))
+                VisitCard(site: site)
                 DirectionsButton(site: site)
                 LiteratureList(sources: site.bibliography ?? [])
             }

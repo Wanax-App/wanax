@@ -261,6 +261,8 @@ final class SiteStore {
     let reference: Reference
     /// Free online copies of sources, by the exact bibliography entry (sources.json).
     let openAccess: [String: URL]
+    /// Hours, tickets and free days of the ticketed sites (visiting.json).
+    let visiting: VisitGuide?
 
     // Lookups built once at launch. Views ask for a site's features, parent or museum finds on
     // every render; scanning all sites each time cost a pass over 174 entries per question.
@@ -283,8 +285,9 @@ final class SiteStore {
     @ObservationIgnored let roadLines: [(id: Road.ID, points: [CLLocationCoordinate2D])]
 
     init(sites: [Site], museums: [Museum] = [], roads: [Road] = [], coast: [Coordinate] = [], plain: [Coordinate] = [],
-         reference: Reference = .empty, openAccess: [String: URL] = [:]) {
+         reference: Reference = .empty, openAccess: [String: URL] = [:], visiting: VisitGuide? = nil) {
         self.openAccess = openAccess
+        self.visiting = visiting
         self.sites = sites
         self.museums = museums
         self.roads = roads
@@ -320,7 +323,7 @@ final class SiteStore {
         let plain: AncientCoast? = Self.loadOne("plain")
         self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"),
                   roads: Self.loadBundled("roads"), coast: coast?.points ?? [], plain: plain?.points ?? [],
-                  reference: Self.loadOne("reference") ?? .empty, openAccess: Self.loadOne("sources") ?? [:])
+                  reference: Self.loadOne("reference") ?? .empty, openAccess: Self.loadOne("sources") ?? [:], visiting: Self.loadOne("visiting"))
     }
 
     /// The museum whose building is this point on the map.

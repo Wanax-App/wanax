@@ -329,6 +329,37 @@ def main():
         if not str(url).startswith("https://"):
             report("error", sources_src.path, 1, f"link is not https: {url}")
 
+    # Visiting: official hours and tickets for sites that exist, in a shape the app can read.
+    visiting_src = Source("visiting.json")
+    visiting = visiting_src.data or {}
+    import datetime
+    checked = (visiting.get("rules") or {}).get("checked", "")
+    try:
+        age = (datetime.date.today() - datetime.date.fromisoformat(checked)).days
+        if age > 180:
+            report("warning", visiting_src.path, 1, f"hours and prices were last checked {age} days ago ({checked}); check them against hh.gr")
+    except ValueError:
+        report("error", visiting_src.path, 1, f"rules.checked is not a yyyy-MM-dd date: {checked!r}")
+    day = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
+    clock = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+    for site_id, info in (visiting.get("sites") or {}).items():
+        if site_id not in by_id:
+            report("error", visiting_src.path, 1, f"visiting hours for '{site_id}', which is not a site")
+        if not str(info.get("source", "")).startswith("https://"):
+            report("error", visiting_src.path, 1, f"'{site_id}' has no https source for its hours")
+        for period in info.get("periods") or []:
+            if not (day.match(period.get("from", "")) and day.match(period.get("to", ""))):
+                report("error", visiting_src.path, 1, f"'{site_id}' has a period with a bad date: {period}")
+            for t in (period.get("open"), period.get("close")):
+                if t is not None and not clock.match(t):
+                    report("error", visiting_src.path, 1, f"'{site_id}' has a bad time {t!r}")
+            if any(d not in range(1, 8) for d in period.get("closed") or []):
+                report("error", visiting_src.path, 1, f"'{site_id}' closes on a weekday outside 1–7")
+        if not info.get("tickets"):
+            report("error", visiting_src.path, 1, f"'{site_id}' has no ticket line (use one with full: null for free admission)")
+        if not is_text(info.get("duration")):
+            report("error", visiting_src.path, 1, f"'{site_id}' has no time needed in both languages")
+
     # Map lines
     for road in roads_src.data:
         if len(road.get("points") or []) < 2:

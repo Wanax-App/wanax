@@ -412,6 +412,16 @@
         }
       }
     },
+    "All year" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Круглый год"
+          }
+        }
+      }
+    },
     "Allow Wanax to use your location in Settings to see where you are among the sites." : {
       "localizations" : {
         "ru" : {
@@ -688,6 +698,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Классика"
+          }
+        }
+      }
+    },
+    "Closed now · today %@–%@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сейчас закрыто · сегодня %1$@–%2$@"
+          }
+        }
+      }
+    },
+    "Closed on %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выходной: %@"
+          }
+        }
+      }
+    },
+    "Closed today" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сегодня закрыто"
           }
         }
       }
@@ -1012,6 +1052,36 @@
         }
       }
     },
+    "Free admission" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход бесплатный"
+          }
+        }
+      }
+    },
+    "Free entry: %@." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бесплатный вход: %@."
+          }
+        }
+      }
+    },
+    "Full %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полный %@"
+          }
+        }
+      }
+    },
     "Gallery" : {
       "localizations" : {
         "ru" : {
@@ -1092,6 +1162,16 @@
         }
       }
     },
+    "Hellenic Heritage, checked %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hellenic Heritage, проверено %@"
+          }
+        }
+      }
+    },
     "Hellenistic" : {
       "localizations" : {
         "ru" : {
@@ -1112,12 +1192,32 @@
         }
       }
     },
+    "Hours and prices can change; check before you go." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Часы и цены могут меняться — уточняйте перед поездкой."
+          }
+        }
+      }
+    },
     "House" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Дом"
+          }
+        }
+      }
+    },
+    "Includes: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В билет входит: %@"
           }
         }
       }
@@ -1178,6 +1278,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Язык"
+          }
+        }
+      }
+    },
+    "Last entry %lld minutes before closing. Closed on %@." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход — не позднее чем за %1$lld минут до закрытия. Закрыто: %2$@."
           }
         }
       }
@@ -1532,6 +1642,26 @@
         }
       }
     },
+    "Open until %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыто до %@"
+          }
+        }
+      }
+    },
+    "Opening hours" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Часы работы"
+          }
+        }
+      }
+    },
     "Opens a free copy of this source" : {
       "localizations" : {
         "ru" : {
@@ -1548,6 +1678,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Открывает страницу фото на Викискладе"
+          }
+        }
+      }
+    },
+    "Opens today at %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откроется сегодня в %@"
           }
         }
       }
@@ -1982,6 +2122,26 @@
         }
       }
     },
+    "Tickets" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Билеты"
+          }
+        }
+      }
+    },
+    "Time needed: %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На осмотр: %@"
+          }
+        }
+      }
+    },
     "Tomb" : {
       "localizations" : {
         "ru" : {
@@ -2038,6 +2198,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Вы побывали в %1$lld из %2$lld мест"
+          }
+        }
+      }
+    },
+    "Visiting" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посещение"
           }
         }
       }
@@ -2108,6 +2278,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Что посмотреть"
+          }
+        }
+      }
+    },
+    "free admission" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "вход бесплатный"
+          }
+        }
+      }
+    },
+    "free today" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "сегодня вход бесплатный"
+          }
+        }
+      }
+    },
+    "reduced %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "льготный %@"
           }
         }
       }
