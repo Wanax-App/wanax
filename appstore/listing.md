@@ -22,16 +22,16 @@
 Микены,Тиринф,Аргос,Эпидавр,Пилос,Арголида,линейное письмо Б,археология,Гомер,музей,руины,Пелопоннес
 ```
 
-**Промотекст (меняется без проверки)** (157 симв.)
+**Промотекст (меняется без проверки)** (156 симв.)
 
 ```text
-174 памятника микенского мира на одной карте: от Микен и Тиринфа до Пилоса, Фив и Милета. Тексты с научной библиографией, музеи, маршруты. Работает без сети.
+174 памятника микенского мира на одной карте: от Микен до Пилоса и Милета. Научные тексты, музеи, часы работы и билеты, свои списки мест. Работает без сети.
 ```
 
-**Описание** (1649 симв.)
+**Описание** (2504 симв.)
 
 ```text
-Путеводитель по микенской Греции для тех, кто едет к Львиным воротам не только ради фотографии. Карта, научные описания и музейные каталоги — в одном приложении, на русском и английском.
+Путеводитель по микенской Греции для тех, кто едет к Львиным воротам не только ради фотографии. Карта, научные описания, музейные каталоги и всё нужное в поездке — в одном приложении, на русском и английском.
 
 КАРТА
 • 174 памятника и их части: цитадели, дворцы, толосы, некрополи, святилища, мосты и дороги
@@ -39,13 +39,22 @@
 • Метки — знаки линейного письма Б, которым писали сами микенцы
 • Шкала эпох: от раннего бронзового века до Византии; памятники с несколькими эпохами учтены в каждой
 • Слои-реконструкции: микенские дороги, береговая линия около 1250 г. до н. э., контур Аргосской равнины
+• Поиск по названию, типу и региону: «толос», «Мессения», «ворота»
 
 ПАМЯТНИКИ
 • Подробные описания: история раскопок, датировки, архитектура, находки
-• Списки научной литературы к каждому памятнику
+• Списки научной литературы к каждому памятнику и ссылки на бесплатные онлайн-копии источников — от Павсания до отчётов Шлимана
 • Планы с пронумерованными частями: Микены, Тиринф, Мидея, Аргос, Эпидавр
 • Фотографии под открытыми лицензиями с указанием авторов
-• Маршрут до памятника в Картах Apple
+• Маршрут до памятника в Google Maps или Картах Apple
+• Карточка памятника с фото и названием — поделиться в мессенджере
+
+В ПОЕЗДКЕ
+• Часы работы по сезонам, цены и комплексные билеты, бесплатные дни и время на осмотр для главных памятников и музеев — по официальным данным Министерства культуры Греции
+• Сразу видно, открыто ли сейчас и бесплатен ли сегодня вход
+• Отметки «Хочу посетить» и «Был здесь»
+• Свои папки — например, на каждый день поездки — с маршрутом по ним в Google Maps или Картах Apple
+• Счёт по регионам: сколько из 174 мест вы уже видели; на карте можно оставить только отмеченные или ещё не увиденные
 
 МУЗЕИ
 • Каталоги музеев Микен, Нафплиона и Аргоса: 26 главных экспонатов, от доспеха из Дендры до кратера с Полифемом
@@ -58,9 +67,9 @@
 • Глоссарий: толос, мегарон, дромос и другие термины
 
 БЕЗ ЛИШНЕГО
-Тексты и фотографии хранятся в приложении и доступны без интернета. Нет рекламы, регистрации и сбора данных. Геолокация нужна только для кнопки «Где я».
+Тексты и фотографии хранятся в приложении и доступны без интернета. Ваши отметки и папки остаются только на iPhone. Нет рекламы, регистрации и сбора данных. Язык переключается прямо в приложении. Геолокация нужна только для того, чтобы показать вас на карте.
 
-Нашли ошибку в дате или ссылке? Напишите нам через раздел «О приложении» — путеводитель проверяется и дополняется.
+Нашли ошибку в дате или ссылке? Сообщите через раздел «О приложении» — путеводитель проверяется и дополняется.
 ```
 
 ## English (U.S. и U.K.)
@@ -83,16 +92,16 @@ Archaeological map and guide
 Mycenae,Tiryns,Argos,Epidaurus,Pylos,Argolid,Linear B,archaeology,Homer,museum,ruins,Peloponnese
 ```
 
-**Промотекст (меняется без проверки)** (154 симв.)
+**Промотекст (меняется без проверки)** (163 симв.)
 
 ```text
-174 sites of the Mycenaean world on one map, from Mycenae and Tiryns to Pylos, Thebes and Miletus. Scholarly texts, museums and day routes. Works offline.
+174 sites of the Mycenaean world on one map, from Mycenae to Pylos and Miletus. Scholarly texts, museums, opening hours and tickets, your own lists. Works offline.
 ```
 
-**Описание** (1714 симв.)
+**Описание** (2566 симв.)
 
 ```text
-A guide to Mycenaean Greece for travellers who come to the Lion Gate for more than a photo. A map, scholarly site descriptions and museum catalogues in one app, in English and Russian.
+A guide to Mycenaean Greece for travellers who come to the Lion Gate for more than a photo. A map, scholarly site descriptions, museum catalogues and what you need on the road, in one app, in English and Russian.
 
 THE MAP
 • 174 sites and their parts: citadels, palaces, tholos tombs, cemeteries, sanctuaries, bridges and roads
@@ -100,13 +109,22 @@ THE MAP
 • Markers drawn from Linear B, the script the Mycenaeans themselves wrote
 • A timeline from the Early Bronze Age to Byzantium; multi-period sites appear in every period they belong to
 • Reconstruction layers: Mycenaean roads, the shoreline of about 1250 BC and the outline of the Argive plain
+• Search by name, type or region: "tholos", "Messenia", "gate"
 
 THE SITES
 • Detailed texts: excavation history, dating, architecture and finds
-• A bibliography of scholarly sources for every site
+• A bibliography of scholarly sources for every site, with links to free online copies, from Pausanias to Schliemann's reports
 • Plans with numbered features for Mycenae, Tiryns, Midea, Argos and Epidaurus
 • Openly licensed photographs, each credited to its author
-• Directions to any site in Apple Maps
+• Directions to any site in Google Maps or Apple Maps
+• Share a site as a card with its photo and name
+
+ON THE ROAD
+• Opening hours by season, ticket prices and combined tickets, free days and the time a visit takes for the main sites and museums, from the official data of the Greek Ministry of Culture
+• See at a glance whether a site is open now and whether entry is free today
+• Mark places "Want to visit" or "Been here"
+• Your own folders, say one for each day of the trip, with a route through them in Google Maps or Apple Maps
+• Progress by region: how many of the 174 sites you have seen; the map can show only your marked or unseen places
 
 THE MUSEUMS
 • Catalogues of the museums of Mycenae, Nafplio and Argos: 26 key exhibits, from the Dendra panoply to the Polyphemus krater
@@ -119,7 +137,7 @@ REFERENCE
 • A glossary: tholos, megaron, dromos and more
 
 NOTHING ELSE
-Texts and photos are stored in the app and work without a connection. No ads, no account, no data collection. Location is used only for the "where am I" button.
+Texts and photos are stored in the app and work without a connection. Your marks and folders stay on your iPhone. No ads, no account, no data collection. Switch the language right in the app. Location is used only to show you on the map.
 
 Spotted a wrong date or reference? Tell us from the About section; the guide is checked and extended over time.
 ```
@@ -145,9 +163,12 @@ Spotted a wrong date or reference? Tell us from the About section; the guide is 
 ```text
 Wanax is an offline archaeological guide to Mycenaean Greece. No account or login is needed.
 
-- All texts, photos and museum catalogues are bundled; only Apple Maps tiles need a connection.
+- All texts, photos, museum catalogues and visiting hours are bundled; only Apple Maps tiles and outside links need a connection.
 - Location is requested only when the person taps the location button on the map, and is used on the device only to show their position. If it is refused, the button explains how to allow it in Settings.
-- The app is in English and Russian. The language can be switched in Guide → Language; iOS applies it on the next launch.
+- The app is in English and Russian. The language can be switched in Guide → Language and changes at once, without a restart.
+- My places: the "Want to visit" and "Been here" marks and the person's own folders are stored only on the device (SwiftData, no iCloud sync). Nothing is sent anywhere.
+- Opening hours, ticket prices and free days come from Hellenic Heritage, the official site of the Greek Ministry of Culture. Each site's card shows the date they were checked and links to the source page.
+- The Directions button opens Google Maps or Apple Maps with the site as the destination; the Share button makes an image of the site card on the device.
 - Photos are from Wikimedia Commons under CC0, CC BY or CC BY-SA; the author, licence and a link to the original are shown under each photo. Other sources are listed in Guide → Sources and licences.
 - The app collects no data and contains no ads, analytics or third-party SDKs.
 ```
