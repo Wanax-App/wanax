@@ -1532,6 +1532,16 @@
         }
       }
     },
+    "Opens a free copy of this source" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открывает бесплатную копию источника"
+          }
+        }
+      }
+    },
     "Opens the photo page on Wikimedia Commons" : {
       "localizations" : {
         "ru" : {
@@ -1638,6 +1648,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пирамида"
+          }
+        }
+      }
+    },
+    "Read online" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Читать онлайн"
           }
         }
       }

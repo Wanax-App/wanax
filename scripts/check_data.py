@@ -318,6 +318,17 @@ def main():
     for item in reference.get("chronology", []) + reference.get("glossary", []):
         check_localized(reference_src, {"id": "reference", **item})
 
+    # Free online copies: every entry must be a source some page cites, with an https link.
+    sources_src = Source("sources.json")
+    cited = set()
+    for record in sites + museums_src.data + [e for m in museums_src.data for e in m.get("exhibits", [])]:
+        cited.update(record.get("bibliography") or [])
+    for entry, url in (sources_src.data or {}).items():
+        if entry not in cited:
+            report("error", sources_src.path, 1, f"link for a source no page cites (check the exact spelling): {entry[:70]}")
+        if not str(url).startswith("https://"):
+            report("error", sources_src.path, 1, f"link is not https: {url}")
+
     # Map lines
     for road in roads_src.data:
         if len(road.get("points") or []) < 2:

@@ -245,8 +245,10 @@ struct FindsInMuseums: View {
     }
 }
 
-/// Sources at the end of a page, in a smaller face.
+/// Sources at the end of a page, in a smaller face. Where a free copy exists online
+/// (Perseus, Hesperia, Heidelberg and Persée scans), a link to read it follows the entry.
 struct LiteratureList: View {
+    @Environment(SiteStore.self) private var store
     let sources: [String]
 
     var body: some View {
@@ -255,10 +257,21 @@ struct LiteratureList: View {
                 Text("Literature")
                     .font(.sectionTitle)
                 ForEach(sources, id: \.self) { source in
-                    Text(source)
-                        .font(.detail)
-                        .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(source)
+                            .font(.detail)
+                            .foregroundStyle(.secondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if let url = store.openAccess[source] {
+                            Link(destination: url) {
+                                Label(String(localized: "Read online", bundle: .chosen), systemImage: "arrow.up.right")
+                                    .labelStyle(.titleAndIcon)
+                                    .font(.label)
+                                    .underline()
+                            }
+                            .accessibilityHint(Text("Opens a free copy of this source"))
+                        }
+                    }
                 }
             }
             .padding(.horizontal, 20)
