@@ -65,6 +65,16 @@
         }
       }
     },
+    "%@, been here" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, был здесь"
+          }
+        }
+      }
+    },
     "%lld" : {},
     "%lld exhibits" : {
       "localizations" : {
@@ -180,6 +190,58 @@
         }
       }
     },
+    "%lld places" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld place"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld places"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld места"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld мест"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld место"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld места"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "1600–1100 BC" : {
       "localizations" : {
         "ru" : {
@@ -280,6 +342,26 @@
         }
       }
     },
+    "Add sites with the folder button on their pages." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавляйте места кнопкой с папкой на их страницах."
+          }
+        }
+      }
+    },
+    "Add to folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить в папку"
+          }
+        }
+      }
+    },
     "Aeg" : {
       "localizations" : {
         "ru" : {
@@ -316,6 +398,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Все эпохи"
+          }
+        }
+      }
+    },
+    "All sites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все места"
           }
         }
       }
@@ -406,6 +498,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Базилика"
+          }
+        }
+      }
+    },
+    "Been here" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Был здесь"
+          }
+        }
+      }
+    },
+    "Been here on %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Был здесь %@"
           }
         }
       }
@@ -610,6 +722,16 @@
         }
       }
     },
+    "Create" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать"
+          }
+        }
+      }
+    },
     "Crete" : {
       "localizations" : {
         "ru" : {
@@ -656,6 +778,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Маршруты на день"
+          }
+        }
+      }
+    },
+    "Delete folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить папку"
+          }
+        }
+      }
+    },
+    "Delete this folder? The places stay in the guide." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить папку? Места останутся в путеводителе."
           }
         }
       }
@@ -816,6 +958,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Находки в музеях"
+          }
+        }
+      }
+    },
+    "Folder name" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название папки"
+          }
+        }
+      }
+    },
+    "Folders" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папки"
           }
         }
       }
@@ -1090,6 +1252,16 @@
         }
       }
     },
+    "Make a folder for a trip or a theme, such as “Peloponnese in June” or “Tholoi”." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создайте папку для поездки или темы, например «Пелопоннес, июнь» или «Толосы»."
+          }
+        }
+      }
+    },
     "Map" : {
       "localizations" : {
         "ru" : {
@@ -1200,6 +1372,16 @@
         }
       }
     },
+    "My places" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мои места"
+          }
+        }
+      }
+    },
     "Myc" : {
       "localizations" : {
         "ru" : {
@@ -1250,12 +1432,62 @@
         }
       }
     },
+    "New folder" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новая папка"
+          }
+        }
+      }
+    },
     "No connection. The map may not load; texts and photos work offline." : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Нет сети. Карта может не загрузиться; тексты и фото доступны без интернета."
+          }
+        }
+      }
+    },
+    "No folders yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папок пока нет"
+          }
+        }
+      }
+    },
+    "No visits yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока нет посещённых мест"
+          }
+        }
+      }
+    },
+    "Not visited yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё не был"
+          }
+        }
+      }
+    },
+    "Nothing saved yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока ничего не сохранено"
           }
         }
       }
@@ -1420,6 +1652,26 @@
         }
       }
     },
+    "Remove" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать"
+          }
+        }
+      }
+    },
+    "Rename" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переименовать"
+          }
+        }
+      }
+    },
     "Report an error" : {
       "localizations" : {
         "ru" : {
@@ -1476,6 +1728,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Саронический залив"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранить"
           }
         }
       }
@@ -1540,6 +1802,16 @@
         }
       }
     },
+    "Show on the map" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывать на карте"
+          }
+        }
+      }
+    },
     "Signs on the map" : {
       "localizations" : {
         "ru" : {
@@ -1586,6 +1858,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Стадион"
+          }
+        }
+      }
+    },
+    "Tap “Been here” on a site’s page when you visit it." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите «Был здесь» на странице памятника, когда побываете там."
+          }
+        }
+      }
+    },
+    "Tap “Want to visit” on a site’s page." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите «Хочу посетить» на странице памятника."
           }
         }
       }
@@ -1650,6 +1942,16 @@
         }
       }
     },
+    "This folder is empty" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка пуста"
+          }
+        }
+      }
+    },
     "Tholos tomb" : {
       "localizations" : {
         "ru" : {
@@ -1710,6 +2012,16 @@
         }
       }
     },
+    "Visited %lld of %lld places" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вы побывали в %1$lld из %2$lld мест"
+          }
+        }
+      }
+    },
     "Wanax" : {
       "localizations" : {
         "ru" : {
@@ -1726,6 +2038,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ванакт · путеводитель по микенской Греции"
+          }
+        }
+      }
+    },
+    "Want to visit" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хочу посетить"
           }
         }
       }

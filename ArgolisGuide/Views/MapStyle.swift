@@ -51,6 +51,8 @@ struct GuideMap: View {
     @AppStorage("showRoads") private var showRoads = true
     @AppStorage("showCoast") private var showCoast = true
     @AppStorage("showPlain") private var showPlain = true
+    @AppStorage("placesFilter") private var placesFilter = "all"
+    @Environment(MyPlaces.self) private var places
 
     /// Below this width in degrees, every feature is shown, not just the main sites.
     private let featureZoom = 0.12
@@ -76,7 +78,14 @@ struct GuideMap: View {
                     .stroke(Color.primary.opacity(0.7), style: StrokeStyle(lineWidth: 2, lineCap: .round, dash: [7, 6]))
             }
             ForEach(clusters) { cluster in
-                if cluster.members.count == 1 {
+                if cluster.members.count == 1 && places.visited(cluster.lead) {
+                    // A place the reader has been to is drawn in negative: white disc, black sign.
+                    Annotation(cluster.lead.name.resolved, coordinate: cluster.lead.coordinate) {
+                        Button { selection = cluster.lead.id } label: { VisitedMarker(kind: cluster.lead.kind) }
+                            .buttonStyle(.plain)
+                            .accessibilityLabel(Text("\(cluster.lead.name.resolved), been here"))
+                    }
+                } else if cluster.members.count == 1 {
                     Marker(cluster.lead.name.resolved, monogram: Text(cluster.lead.kind.sign.glyph), coordinate: cluster.lead.coordinate)
                         .tint(Color.primary)
                         .tag(cluster.lead.id)
@@ -158,6 +167,8 @@ struct GuideMap: View {
         .onChange(of: longitudeSpan) { _, _ in updateClusters() }
         .onChange(of: period) { _, _ in updateClusters() }
         .onChange(of: selection) { _, _ in updateClusters() }
+        .onChange(of: places.revision) { _, _ in updateClusters() }
+        .onChange(of: placesFilter) { _, _ in updateClusters() }
     }
 
     /// Swaps in new clusters only when they differ, so a small pan does not redraw every marker.
@@ -201,7 +212,15 @@ struct GuideMap: View {
     }
 
     private func isVisible(_ site: Site) -> Bool {
-        (period.map(site.belongs(to:)) ?? true)
+        let marked: Bool
+        switch placesFilter {
+        case "wanted": marked = places.wants(site)
+        case "visited": marked = places.visited(site)
+        case "notVisited": marked = !places.visited(site)
+        default: marked = true
+        }
+        // A marked feature shows even when its site's other features are hidden at this zoom.
+        return marked && (period.map(site.belongs(to:)) ?? true)
             && (site.parent == nil || longitudeSpan < featureZoom || site.id == selection || period != nil)
     }
 }
@@ -273,6 +292,28 @@ struct ClusterBadge: View {
             .background(Circle().fill(Color.primary))
             .overlay(Circle().strokeBorder(Color(uiColor: .systemBackground), lineWidth: 2))
             .frame(width: max(size, 44), height: max(size, 44))
+            .contentShape(Rectangle())
+    }
+}
+
+/// A visited place on the map: the usual marker in negative, white with a black sign.
+struct VisitedMarker: View {
+    let kind: SiteKind
+
+    var body: some View {
+        Text(kind.sign.glyph)
+            .font(.system(size: 15))
+            .foregroundStyle(Color.primary)
+            .frame(width: 30, height: 30)
+            .background(Circle().fill(Color(uiColor: .systemBackground)))
+            .overlay(Circle().strokeBorder(Color.primary, lineWidth: 2))
+            .overlay(alignment: .topTrailing) {
+                Image(systemName: "checkmark.circle.fill")
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(Color.primary, Color(uiColor: .systemBackground))
+                    .offset(x: 4, y: -4)
+            }
+            .frame(width: 44, height: 44)
             .contentShape(Rectangle())
     }
 }

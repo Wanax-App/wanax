@@ -1,4 +1,5 @@
 import MapKit
+import SwiftData
 import SwiftUI
 
 /// Two tabs: the map, and the list of sites with their pages and plans.
@@ -15,6 +16,9 @@ struct GuideView: View {
             Tab("Sites", systemImage: "list.bullet", value: 1) {
                 SitesTab()
             }
+            Tab("My places", systemImage: "bookmark", value: 4) {
+                MyPlacesTab()
+            }
             Tab("Museums", systemImage: "building.columns", value: 2) {
                 MuseumsTab()
             }
@@ -24,6 +28,10 @@ struct GuideView: View {
         }
         .font(.reading)
         .tint(.primary)
+        .onAppear {
+            // A screenshot launch opens its own tab, whatever tab was open last time.
+            if let scene = ScreenshotScene.current { tab = scene.tab }
+        }
     }
 }
 
@@ -187,8 +195,11 @@ struct FeatureListRow: View {
             SiteThumbnail(site: site, size: 40)
                 .alignmentGuide(.firstTextBaseline) { $0[VerticalAlignment.center] }
             VStack(alignment: .leading, spacing: 2) {
-                Text(site.name.resolved)
-                    .font(.display(17, relativeTo: .body))
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text(site.name.resolved)
+                        .font(.display(17, relativeTo: .body))
+                    PlaceStatusMark(site: site)
+                }
                 Text(String(localized: site.kind.title.chosen) + " · " + site.dating.resolved)
                     .font(.detail)
                     .foregroundStyle(.secondary)
@@ -209,8 +220,11 @@ struct SiteListRow: View {
         HStack(spacing: 16) {
             SiteThumbnail(site: site)
             VStack(alignment: .leading, spacing: 4) {
-                Text(site.name.resolved)
-                    .font(.rowTitle)
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Text(site.name.resolved)
+                        .font(.rowTitle)
+                    PlaceStatusMark(site: site)
+                }
                 Group {
                     if let parent = store.parent(of: site) {
                         Text(parent.name.resolved)
@@ -236,6 +250,7 @@ struct SiteListRow: View {
 #Preview {
     GuideView(language: .constant(AppLanguage.code))
         .environment(SiteStore())
+        .environment(MyPlaces(context: MyPlaces.makeContainer().mainContext))
 }
 
 /// Timeline across the top of the map: picks one period, or all.
@@ -298,16 +313,24 @@ struct LayersMenu: View {
     @AppStorage("showRoads") private var showRoads = true
     @AppStorage("showCoast") private var showCoast = true
     @AppStorage("showPlain") private var showPlain = true
+    @AppStorage("placesFilter") private var placesFilter = "all"
 
     var body: some View {
         Menu {
+            Picker(String(localized: "Show on the map", bundle: .chosen), selection: $placesFilter) {
+                Text("All sites").tag("all")
+                Text("Want to visit").tag("wanted")
+                Text("Been here").tag("visited")
+                Text("Not visited yet").tag("notVisited")
+            }
+            Divider()
             Toggle(String(localized: "Argive plain", bundle: .chosen), isOn: $showPlain)
             Toggle(String(localized: "Mycenaean roads", bundle: .chosen), isOn: $showRoads)
             Toggle(String(localized: "Shoreline about 1250 BC", bundle: .chosen), isOn: $showCoast)
         } label: {
             Image(systemName: "square.3.layers.3d")
                 .font(.body)
-                .symbolEffect(.bounce, value: [showPlain, showRoads, showCoast])
+                .symbolEffect(.bounce, value: "\(showPlain)\(showRoads)\(showCoast)\(placesFilter)")
                 .foregroundStyle(.primary)
                 .frame(width: 40, height: 40)
                 .background(Circle().fill(Color(uiColor: .systemBackground)))

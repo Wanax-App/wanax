@@ -16,6 +16,7 @@ struct SiteDetailView: View {
                 photo
                 header
                     .reveal()
+                PlaceMarkBar(site: site)
                 VStack(alignment: .leading, spacing: 16) {
                     ForEach(site.description.resolved, id: \.self) { paragraph in
                         Text(paragraph)
