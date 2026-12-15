@@ -5,6 +5,7 @@ import SwiftUI
 
     init() {
         Theme.registerFonts()
+        AppLanguage.takeOverStringLookups()
     }
 
     var body: some Scene {

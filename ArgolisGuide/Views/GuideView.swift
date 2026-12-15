@@ -3,7 +3,9 @@ import SwiftUI
 
 /// Two tabs: the map, and the list of sites with their pages and plans.
 struct GuideView: View {
-    @State private var tab = ScreenshotScene.current?.tab ?? 0
+    @Binding var language: String
+    /// Kept across a change of language, which rebuilds this view, so the reader stays on the Guide tab.
+    @SceneStorage("tab") private var tab = ScreenshotScene.current?.tab ?? 0
 
     var body: some View {
         TabView(selection: $tab) {
@@ -17,7 +19,7 @@ struct GuideView: View {
                 MuseumsTab()
             }
             Tab("Guide", systemImage: "book.closed", value: 3) {
-                ReferenceTab()
+                ReferenceTab(language: $language)
             }
         }
         .font(.reading)
@@ -115,12 +117,12 @@ struct SiteBrowser: View {
                         Section {
                             rows(for: sites)
                         } header: {
-                            Text(period.title)
+                            Text(period.title.chosen)
                                 .font(.sectionTitle)
                                 .foregroundStyle(.primary)
                                 .textCase(nil)
                         }
-                        .sectionIndexLabel(Text(period.indexLabel))
+                        .sectionIndexLabel(Text(period.indexLabel.chosen))
                     }
                 }
                 // Mycenaean Greece beyond the Argolid, region by region.
@@ -131,14 +133,14 @@ struct SiteBrowser: View {
                             rows(for: sites)
                         } header: {
                             VStack(alignment: .leading, spacing: 2) {
-                                CaptionLabel(text: String(localized: "Mycenaean Greece"))
-                                Text(region.title)
+                                CaptionLabel(text: String(localized: "Mycenaean Greece", bundle: .chosen))
+                                Text(region.title.chosen)
                                     .font(.sectionTitle)
                                     .foregroundStyle(.primary)
                             }
                             .textCase(nil)
                         }
-                        .sectionIndexLabel(Text(region.indexLabel))
+                        .sectionIndexLabel(Text(region.indexLabel.chosen))
                     }
                 }
             } else {
@@ -155,7 +157,7 @@ struct SiteBrowser: View {
             }
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: Text("Name, type or region"))
-        .displayTitle(String(localized: "Sites"))
+        .displayTitle(String(localized: "Sites", bundle: .chosen))
     }
 
     /// A site, then every feature of it numbered as on the plan.
@@ -187,7 +189,7 @@ struct FeatureListRow: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(site.name.resolved)
                     .font(.display(17, relativeTo: .body))
-                Text(String(localized: site.kind.title) + " · " + site.dating.resolved)
+                Text(String(localized: site.kind.title.chosen) + " · " + site.dating.resolved)
                     .font(.detail)
                     .foregroundStyle(.secondary)
                     .lineLimit(2)
@@ -232,7 +234,7 @@ struct SiteListRow: View {
 
 
 #Preview {
-    GuideView()
+    GuideView(language: .constant(AppLanguage.code))
         .environment(SiteStore())
 }
 
@@ -246,9 +248,9 @@ struct TimelineBar: View {
         ScrollView(.horizontal) {
             HStack(spacing: 6) {
                 LayersMenu()
-                chip(nil, title: String(localized: "All periods"), dates: "")
+                chip(nil, title: String(localized: "All periods", bundle: .chosen), dates: "")
                 ForEach(Period.allCases.filter { $0 != .museums }) { item in
-                    chip(item, title: String(localized: item.title), dates: String(localized: item.dates))
+                    chip(item, title: String(localized: item.title.chosen), dates: String(localized: item.dates.chosen))
                 }
             }
             .padding(.horizontal, 12)
@@ -299,9 +301,9 @@ struct LayersMenu: View {
 
     var body: some View {
         Menu {
-            Toggle(String(localized: "Argive plain"), isOn: $showPlain)
-            Toggle(String(localized: "Mycenaean roads"), isOn: $showRoads)
-            Toggle(String(localized: "Shoreline about 1250 BC"), isOn: $showCoast)
+            Toggle(String(localized: "Argive plain", bundle: .chosen), isOn: $showPlain)
+            Toggle(String(localized: "Mycenaean roads", bundle: .chosen), isOn: $showRoads)
+            Toggle(String(localized: "Shoreline about 1250 BC", bundle: .chosen), isOn: $showCoast)
         } label: {
             Image(systemName: "square.3.layers.3d")
                 .font(.body)

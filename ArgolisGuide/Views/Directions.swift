@@ -46,7 +46,7 @@ struct DirectionsButton: View {
 
     var body: some View {
         Button { choosing = true } label: {
-            Text(String(localized: "Directions").uppercased())
+            Text(String(localized: "Directions", bundle: .chosen).uppercased())
                 .font(.text(13, relativeTo: .footnote))
                 .tracking(2.4)
                 .foregroundStyle(Color(uiColor: .systemBackground))
@@ -57,10 +57,10 @@ struct DirectionsButton: View {
         }
         .buttonStyle(PressableStyle())
         .padding(.horizontal, 20)
-        .confirmationDialog(String(localized: "Open directions in"), isPresented: $choosing, titleVisibility: .visible) {
+        .confirmationDialog(String(localized: "Open directions in", bundle: .chosen), isPresented: $choosing, titleVisibility: .visible) {
             Button("Google Maps") { openURL(Directions.googleMaps([site])) }
-            Button(String(localized: "Apple Maps")) { Directions.appleMaps([site]) }
-            Button(String(localized: "Cancel"), role: .cancel) {}
+            Button(String(localized: "Apple Maps", bundle: .chosen)) { Directions.appleMaps([site]) }
+            Button(String(localized: "Cancel", bundle: .chosen), role: .cancel) {}
         }
     }
 }
@@ -73,10 +73,10 @@ struct RouteLinks: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Button { openURL(Directions.googleMaps(stops)) } label: {
-                Label(String(localized: "Route in Google Maps"), systemImage: "arrow.triangle.turn.up.right.diamond")
+                Label(String(localized: "Route in Google Maps", bundle: .chosen), systemImage: "arrow.triangle.turn.up.right.diamond")
             }
             Button { Directions.appleMaps(stops) } label: {
-                Label(String(localized: "Show in Apple Maps"), systemImage: "map")
+                Label(String(localized: "Show in Apple Maps", bundle: .chosen), systemImage: "map")
             }
             if stops.count > Directions.googleStopLimit {
                 Text("Google Maps takes the first \(Directions.googleStopLimit) places.")

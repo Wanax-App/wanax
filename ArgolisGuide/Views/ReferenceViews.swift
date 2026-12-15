@@ -5,6 +5,7 @@ import SwiftUI
 /// Fourth tab: day routes and reference material.
 struct ReferenceTab: View {
     @Environment(SiteStore.self) private var store
+    @Binding var language: String
     @State private var path = NavigationPath()
 
     var body: some View {
@@ -34,16 +35,16 @@ struct ReferenceTab: View {
                 } header: { header("Reference") }
 
                 Section {
-                    LanguagePicker()
+                    LanguagePicker(language: $language)
                 } header: { header("Language") }
 
                 Section {
                     Link(destination: GuideLinks.issues) {
-                        Label(String(localized: "Report an error"), systemImage: "exclamationmark.bubble")
+                        Label(String(localized: "Report an error", bundle: .chosen), systemImage: "exclamationmark.bubble")
                             .font(.rowTitle)
                     }
                     Link(destination: GuideLinks.privacy) {
-                        Label(String(localized: "Privacy policy"), systemImage: "hand.raised")
+                        Label(String(localized: "Privacy policy", bundle: .chosen), systemImage: "hand.raised")
                             .font(.rowTitle)
                     }
                     Text("Version \(GuideLinks.version)")
@@ -52,7 +53,7 @@ struct ReferenceTab: View {
                 } header: { header("About") }
             }
             .listStyle(.plain)
-            .displayTitle(String(localized: "Guide"))
+            .displayTitle(String(localized: "Guide", bundle: .chosen))
             .navigationDestination(for: Route.self) { RouteView(route: $0) }
             .navigationDestination(for: ReferencePage.self) { _ in SyllabaryView() }
             .guideDestinations()
@@ -171,7 +172,7 @@ struct ChronologyView: View {
             .padding(.vertical, 4)
         }
         .listStyle(.plain)
-        .displayTitle(String(localized: "Chronology"))
+        .displayTitle(String(localized: "Chronology", bundle: .chosen))
     }
 }
 
@@ -207,7 +208,7 @@ struct SyllabaryView: View {
             }
             .padding(20)
         }
-        .displayTitle(String(localized: "Linear B"))
+        .displayTitle(String(localized: "Linear B", bundle: .chosen))
     }
 }
 
@@ -226,33 +227,30 @@ struct GlossaryView: View {
             .padding(.vertical, 4)
         }
         .listStyle(.plain)
-        .displayTitle(String(localized: "Glossary"))
+        .displayTitle(String(localized: "Glossary", bundle: .chosen))
     }
 }
 
 /// Switches the app between Russian and English. iOS applies the choice at the next launch.
 struct LanguagePicker: View {
-    @State private var choice = AppLanguage.isRussian ? "ru" : "en"
-    @State private var changed = false
+    @Binding var language: String
+    @State private var choice = AppLanguage.code
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Picker(String(localized: "Language"), selection: $choice) {
-                Text(verbatim: "Русский").tag("ru")
-                Text(verbatim: "English").tag("en")
-            }
-            .pickerStyle(.segmented)
-            .onChange(of: choice) { _, code in
-                UserDefaults.standard.set([code], forKey: "AppleLanguages")
-                changed = true
-            }
-            if changed {
-                Text(verbatim: "Перезапустите приложение · Restart the app to apply")
-                    .font(.label)
-                    .foregroundStyle(.secondary)
+        Picker(String(localized: "Language", bundle: .chosen), selection: $choice) {
+            Text(verbatim: "Русский").tag("ru")
+            Text(verbatim: "English").tag("en")
+        }
+        .pickerStyle(.segmented)
+        .padding(.vertical, 6)
+        .onChange(of: choice) { _, code in
+            AppLanguage.use(code)
+            // Let the segmented control finish its slide, then redraw everything in the new language.
+            Task {
+                try? await Task.sleep(for: .milliseconds(250))
+                withAnimation(.easeInOut(duration: 0.3)) { language = code }
             }
         }
-        .padding(.vertical, 6)
     }
 }
 
@@ -275,7 +273,7 @@ struct CreditsView: View {
             } header: { Text("Photos").font(.sectionTitle).textCase(nil) }
         }
         .listStyle(.plain)
-        .displayTitle(String(localized: "Sources and licences"))
+        .displayTitle(String(localized: "Sources and licences", bundle: .chosen))
     }
 
     private func credit(_ title: String, _ text: LocalizedStringResource) -> some View {

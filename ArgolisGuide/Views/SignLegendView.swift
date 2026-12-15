@@ -37,11 +37,11 @@ struct SignLegendView: View {
                     HStack(spacing: 18) {
                         SignBadge(kind: kind, size: 48, filled: false)
                         VStack(alignment: .leading, spacing: 3) {
-                            Text(kind.title)
+                            Text(kind.title.chosen)
                                 .font(.rowTitle)
                             Text(kind.sign.word)
                                 .font(.system(.subheadline, design: .serif).italic())
-                            Text("\(kind.sign.reading) · \(Text(kind.sign.meaning))")
+                            Text("\(kind.sign.reading) · \(Text(kind.sign.meaning.chosen))")
                         }
                         .font(.detail)
                         .foregroundStyle(.primary)
@@ -52,7 +52,7 @@ struct SignLegendView: View {
             }
         }
         .listStyle(.plain)
-        .displayTitle(String(localized: "Signs on the map"))
+        .displayTitle(String(localized: "Signs on the map", bundle: .chosen))
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
                 Button("Done") { dismiss() }

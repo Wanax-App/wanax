@@ -26,7 +26,7 @@ struct MuseumsTab: View {
                 }
                 .padding(.vertical, 24)
             }
-            .displayTitle(String(localized: "Museums"))
+            .displayTitle(String(localized: "Museums", bundle: .chosen))
             .guideDestinations()
         }
         .onAppear {

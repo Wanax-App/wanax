@@ -135,11 +135,11 @@ struct GuideMap: View {
                     .transition(.opacity)
             }
         }
-        .alert(String(localized: "Location is off"), isPresented: $showsLocationHelp) {
-            Button(String(localized: "Open Settings")) {
+        .alert(String(localized: "Location is off", bundle: .chosen), isPresented: $showsLocationHelp) {
+            Button(String(localized: "Open Settings", bundle: .chosen)) {
                 if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
             }
-            Button(String(localized: "Cancel"), role: .cancel) {}
+            Button(String(localized: "Cancel", bundle: .chosen), role: .cancel) {}
         } message: {
             Text("Allow Wanax to use your location in Settings to see where you are among the sites.")
         }

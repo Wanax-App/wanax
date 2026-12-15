@@ -77,7 +77,7 @@ struct SiteDetailView: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 10) {
                 SignBadge(kind: site.kind, size: 28, filled: false)
-                CaptionLabel(text: String(localized: site.kind.title) + " · " + String(localized: site.period.title))
+                CaptionLabel(text: String(localized: site.kind.title.chosen) + " · " + String(localized: site.period.title.chosen))
             }
             Text(site.name.resolved)
                 .font(.siteTitle)

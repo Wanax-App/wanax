@@ -3,20 +3,24 @@ import SwiftUI
 struct ContentView: View {
     @Environment(SiteStore.self) private var store
     @State private var showsCover = ScreenshotScene.current == nil
+    /// Changing it rebuilds the interface in the other language, without a restart.
+    @State private var language = AppLanguage.code
 
     var body: some View {
         ZStack {
             if store.sites.isEmpty {
                 // The bundled data should always load; if it does not, say so instead of an empty map.
                 ContentUnavailableView {
-                    Label(String(localized: "The guide could not load"), systemImage: "exclamationmark.triangle")
+                    Label(String(localized: "The guide could not load", bundle: .chosen), systemImage: "exclamationmark.triangle")
                 } description: {
                     Text("Try reinstalling the app. If it happens again, please report it.")
                 } actions: {
-                    Link(String(localized: "Report an error"), destination: GuideLinks.issues)
+                    Link(String(localized: "Report an error", bundle: .chosen), destination: GuideLinks.issues)
                 }
             } else {
-                GuideView()
+                GuideView(language: $language)
+                    .id(language)
+                    .environment(\.locale, Locale(identifier: language))
             }
             if showsCover {
                 CoverView()
@@ -55,7 +59,7 @@ struct CoverView: View {
                 .offset(y: step >= 2 ? 0 : 10)
             Rectangle()
                 .frame(width: step >= 3 ? 40 : 0, height: 1)
-            CaptionLabel(text: String(localized: "A guide to Mycenaean Greece"))
+            CaptionLabel(text: String(localized: "A guide to Mycenaean Greece", bundle: .chosen))
                 .opacity(step >= 3 ? 1 : 0)
         }
         .task {

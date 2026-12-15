@@ -57,7 +57,7 @@ private struct ShareCardView: View {
                         .font(.system(size: 34))
                         .frame(width: 64, height: 64)
                         .overlay(Circle().strokeBorder(Color.black, lineWidth: 2))
-                    Text((String(localized: site.kind.title) + " · " + site.dating.resolved).uppercased())
+                    Text((String(localized: site.kind.title.chosen) + " · " + site.dating.resolved).uppercased())
                         .font(.system(size: 26, design: .serif))
                         .tracking(3)
                         .foregroundStyle(Color(white: 0.35))

@@ -18,10 +18,57 @@ struct LocalizedList: Codable, Hashable {
 }
 
 enum AppLanguage {
-    /// Follows the language iOS chose for this app (system or per-app setting). iOS applies a
-    /// change of language only at launch, so it is read once instead of on every text lookup.
-    nonisolated static let isRussian: Bool =
-        Bundle.main.preferredLocalizations.first?.hasPrefix("ru") == true
+    /// The language the guide is shown in: "ru" or "en". It starts from the language iOS chose
+    /// for the app and changes in place when the reader switches it in the Guide tab.
+    nonisolated(unsafe) static private(set) var code: String =
+        Bundle.main.preferredLocalizations.first?.hasPrefix("ru") == true ? "ru" : "en"
+
+    nonisolated static var isRussian: Bool { code == "ru" }
+
+    /// The compiled strings for the chosen language, which every interface string is read from.
+    nonisolated(unsafe) static private(set) var bundle: Bundle? = strings(for: code)
+
+    /// Switches the language at once; iOS also keeps the choice for the next launch.
+    static func use(_ newCode: String) {
+        code = newCode
+        bundle = strings(for: newCode)
+        UserDefaults.standard.set([newCode], forKey: "AppleLanguages")
+    }
+
+    /// Makes `Bundle.main` answer string lookups from the chosen language's strings, so SwiftUI
+    /// text follows the reader's choice without a restart. Call once at launch.
+    static func takeOverStringLookups() {
+        object_setClass(Bundle.main, LanguageBundle.self)
+    }
+
+    nonisolated private static func strings(for code: String) -> Bundle? {
+        Bundle.main.path(forResource: code, ofType: "lproj").flatMap(Bundle.init(path:))
+    }
+}
+
+extension Bundle {
+    /// The strings of the language the reader chose. `String(localized:)` reads iOS's choice
+    /// unless it is handed this bundle.
+    nonisolated static var chosen: Bundle { AppLanguage.bundle ?? .main }
+}
+
+extension LocalizedStringResource {
+    /// The same text, resolved in the language the reader chose.
+    nonisolated var chosen: LocalizedStringResource {
+        var copy = self
+        copy.locale = Locale(identifier: AppLanguage.code)
+        return copy
+    }
+}
+
+/// `Bundle.main` with string lookups redirected to the language the reader chose.
+private final class LanguageBundle: Bundle, @unchecked Sendable {
+    nonisolated override func localizedString(forKey key: String, value: String?, table tableName: String?) -> String {
+        if let chosen = AppLanguage.bundle {
+            return chosen.localizedString(forKey: key, value: value, table: tableName)
+        }
+        return super.localizedString(forKey: key, value: value, table: tableName)
+    }
 }
 
 /// Historical periods in chronological order, plus museums as their own group.
