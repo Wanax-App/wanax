@@ -27,7 +27,8 @@
     xcrun simctl install <id> build/DerivedData/Build/Products/Debug-iphonesimulator/ArgolisGuide.app
     xcrun simctl launch --terminate-running-process <id> app.wanax.guide -AppleLanguages '(ru)' -screenshot mycenae
 
-- **Сразу нужный экран:** аргумент `-screenshot <сцена>` (см. `Design/Screenshots.swift`). Сцены: map, mycenae, plan, middleBronze, panoply, route, syllabary.
+- **Сразу нужный экран:** аргумент `-screenshot <сцена>` (см. `Design/Screenshots.swift`). Сцены: map, mycenae, plan, middleBronze, panoply, route, syllabary, visiting, myPlaces. В режиме съёмки «Мои места» берутся из примера в памяти, а время зафиксировано (будний майский день, 11:00 по Афинам).
+- **Скриншоты для App Store:** `scripts/app_store_screenshots.sh` на симуляторе iPhone 18 Pro Max (`8F47AB90-BDD8-41CE-9A81-D0366073A5C6`), предварительно собрав для него Debug-версию; подписи — в самом скрипте.
 - **Ввод текста в симуляторе:** пока включена русская клавиатура, латиница печатается кириллицей.
 
 **Проверка данных**: `python3 scripts/check_data.py`.

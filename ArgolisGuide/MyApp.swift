@@ -4,7 +4,7 @@ import SwiftUI
 @main struct MyApp: App {
     @State private var store = SiteStore()
     /// The reader's marks and folders, kept on the device.
-    private let container = MyPlaces.makeContainer()
+    private let container = ScreenshotScene.current?.container() ?? MyPlaces.makeContainer()
     @State private var places: MyPlaces
 
     init() {

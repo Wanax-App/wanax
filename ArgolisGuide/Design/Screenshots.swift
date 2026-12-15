@@ -1,9 +1,10 @@
+import SwiftData
 import SwiftUI
 
 /// App Store screenshots: launching with `-screenshot <scene>` opens one screen directly.
 /// Debug builds only; release builds always start on the map.
 enum ScreenshotScene: String {
-    case map, mycenae, plan, middleBronze, panoply, route, syllabary
+    case map, mycenae, plan, middleBronze, panoply, route, syllabary, visiting, myPlaces
 
     static let current: ScreenshotScene? = {
         #if DEBUG
@@ -19,10 +20,50 @@ enum ScreenshotScene: String {
     var tab: Int {
         switch self {
         case .map, .plan, .middleBronze: 0
-        case .mycenae: 1
+        case .mycenae, .visiting: 1
         case .panoply: 2
         case .route, .syllabary: 3
+        case .myPlaces: 4
         }
+    }
+
+    /// Screenshots show the sites as on a May weekday at 11:00 in Greece, so they read «open until 20:00»
+    /// whatever the time of the shoot.
+    static let demoDate: Date? = {
+        guard current != nil else { return nil }
+        return VisitInfo.athens.date(from: DateComponents(year: 2027, month: 5, day: 12, hour: 11))
+    }()
+
+    /// Screenshots never touch the marks stored in the simulator: they get a store in memory, which
+    /// for «My places» holds a sample trip.
+    func container() -> ModelContainer {
+        let schema = Schema([PlaceMark.self, PlaceFolder.self])
+        let container = try! ModelContainer(for: schema, configurations: ModelConfiguration(schema: schema, isStoredInMemoryOnly: true))
+        guard self == .myPlaces else { return container }
+        let context = container.mainContext
+        let visited = ["mycenae", "tiryns", "midea", "argos", "heraion", "epidaurus", "asine", "lerna", "palamidi",
+                       "nafplio-museum", "pylos", "athens-acropolis", "eleusis"]
+        let wanted = ["gla", "orchomenos", "thebes-cadmea", "menelaion", "vapheio", "dimini", "phylakopi"]
+        for (index, id) in visited.enumerated() {
+            let mark = PlaceMark(siteID: id)
+            mark.visitedOn = VisitInfo.athens.date(from: DateComponents(year: 2026, month: 5, day: 4 + index / 3))
+            context.insert(mark)
+        }
+        for id in wanted {
+            let mark = PlaceMark(siteID: id)
+            mark.wantsToVisit = true
+            context.insert(mark)
+        }
+        let russian = AppLanguage.isRussian
+        let folders = [(russian ? "Пелопоннес в мае" : "Peloponnese in May", ["mycenae", "tiryns", "nafplio-museum", "epidaurus", "pylos"]),
+                       (russian ? "Беотия осенью" : "Boeotia in the autumn", ["thebes-cadmea", "gla", "orchomenos"])]
+        for (position, (name, ids)) in folders.enumerated() {
+            let folder = PlaceFolder(name: name, position: position)
+            folder.siteIDs = ids
+            context.insert(folder)
+        }
+        try? context.save()
+        return container
     }
 }
 

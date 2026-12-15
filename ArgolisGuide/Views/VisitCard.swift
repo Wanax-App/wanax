@@ -8,9 +8,10 @@ struct VisitStatusLine: View {
     var body: some View {
         if let info = store.visiting?.sites[site.id] {
             TimelineView(.everyMinute) { context in
+                let now = ScreenshotScene.demoDate ?? context.date
                 HStack(spacing: 6) {
-                    Image(systemName: icon(info.day(context.date)))
-                    Text(status(info, on: context.date))
+                    Image(systemName: icon(info.day(now)))
+                    Text(status(info, on: now))
                 }
                 .font(.label)
                 .foregroundStyle(.secondary)

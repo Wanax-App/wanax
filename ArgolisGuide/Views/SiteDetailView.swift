@@ -11,6 +11,7 @@ struct SiteDetailView: View {
     private var features: [Site] { store.features(of: site) }
 
     var body: some View {
+        ScrollViewReader { proxy in
         ScrollView {
             VStack(alignment: .leading, spacing: 32) {
                 photo
@@ -35,10 +36,18 @@ struct SiteDetailView: View {
                 featureList
                 FindsInMuseums(exhibits: store.exhibits(foundAt: site))
                 VisitCard(site: site)
+                    .id("visit")
                 DirectionsButton(site: site)
                 LiteratureList(sources: site.bibliography ?? [])
             }
             .padding(.bottom, 48)
+        }
+        .task {
+            guard ScreenshotScene.current == .visiting, site.id == "mycenae" else { return }
+            try? await Task.sleep(for: .seconds(1))
+            // A little below the top, so the section title has room under the navigation bar.
+            proxy.scrollTo("visit", anchor: UnitPoint(x: 0.5, y: 0.1))
+        }
         }
         .displayTitle(site.name.resolved)
         .toolbar {

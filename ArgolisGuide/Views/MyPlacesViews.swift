@@ -199,6 +199,7 @@ struct MyPlacesTab: View {
                 }
             }
             .navigationDestination(for: FolderLink.self) { FolderView(folder: $0.folder) }
+            .onAppear { if ScreenshotScene.current == .myPlaces { part = .visited } }
             .guideDestinations()
             .alert(String(localized: "New folder", bundle: .chosen), isPresented: $naming) {
                 TextField(String(localized: "Folder name", bundle: .chosen), text: $newName)

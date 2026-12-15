@@ -103,7 +103,7 @@ private struct SitesTab: View {
                 .tint(.primary)
         }
         .onAppear {
-            if ScreenshotScene.current == .mycenae, path.isEmpty, let site = store.site(id: "mycenae") {
+            if [.mycenae, .visiting].contains(ScreenshotScene.current), path.isEmpty, let site = store.site(id: "mycenae") {
                 path.append(site)
             }
         }
