@@ -4,16 +4,22 @@
     "CFBundleDisplayName" : {
       "comment" : "Bundle display name",
       "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WANAX"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wanax"
+            "value" : "WANAX"
           }
         },
-        "ru" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ванакт"
+            "value" : "WANAX"
           }
         }
       }
@@ -34,16 +40,22 @@
       "comment" : "Location permission prompt",
       "extractionState" : "extracted_with_value",
       "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δείχνει στον χάρτη πού βρίσκεστε ανάμεσα στα μνημεία."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
             "value" : "Shows where you are among the sites on the map."
           }
         },
-        "ru" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Показывает на карте, где вы находитесь среди памятников."
+            "value" : "Показує на мапі, де ви перебуваєте серед пам’яток."
           }
         }
       }

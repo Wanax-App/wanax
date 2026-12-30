@@ -9,6 +9,7 @@ import SwiftUI
 
     init() {
         Theme.registerFonts()
+        Theme.styleSystemBars()
         AppLanguage.takeOverStringLookups()
         _places = State(initialValue: MyPlaces(context: container.mainContext))
     }

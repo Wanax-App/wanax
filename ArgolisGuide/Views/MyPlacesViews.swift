@@ -2,7 +2,8 @@ import SwiftUI
 
 // MARK: - On a site page
 
-/// «Want to visit», «Been here» and «Add to folder» under a site's title.
+/// «Want to visit», «Been here» and «Add to folder» under a site's title: system buttons,
+/// filled when the mark is set. At large text sizes the row breaks into a column.
 struct PlaceMarkBar: View {
     @Environment(MyPlaces.self) private var places
     let site: Site
@@ -11,26 +12,12 @@ struct PlaceMarkBar: View {
     var body: some View {
         let wants = places.wants(site)
         let visitDate = places.visitDate(site)
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 8) {
-                MarkButton(title: String(localized: "Want to visit", bundle: .chosen),
-                           symbol: wants ? "bookmark.fill" : "bookmark", isOn: wants) {
-                    places.toggleWant(site)
-                }
-                MarkButton(title: String(localized: "Been here", bundle: .chosen),
-                           symbol: visitDate == nil ? "checkmark.circle" : "checkmark.circle.fill", isOn: visitDate != nil) {
-                    places.toggleVisited(site)
-                }
-                Button { choosingFolder = true } label: {
-                    Image(systemName: "folder.badge.plus")
-                        .font(.text(15, relativeTo: .footnote))
-                        .foregroundStyle(.primary)
-                        .frame(width: 40, height: 36)
-                        .overlay(Capsule().strokeBorder(Color.primary.opacity(0.3), lineWidth: 1))
-                }
-                .buttonStyle(PressableStyle())
-                .accessibilityLabel(Text("Add to folder"))
+        VStack(alignment: .leading, spacing: 8) {
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) { buttons(wants: wants, visited: visitDate != nil) }
+                VStack(alignment: .leading, spacing: 8) { buttons(wants: wants, visited: visitDate != nil) }
             }
+            .font(.detail.weight(.medium))
             if let visitDate {
                 Text("Been here on \(visitDate.formatted(date: .long, time: .omitted))")
                     .font(.label)
@@ -38,16 +25,32 @@ struct PlaceMarkBar: View {
                     .transition(.opacity)
             }
         }
-        .padding(.horizontal, 20)
+        .pageMargin()
         .sensoryFeedback(.selection, trigger: places.revision)
         .sheet(isPresented: $choosingFolder) {
             FolderPicker(site: site)
                 .presentationDetents([.medium, .large])
         }
     }
+
+    @ViewBuilder private func buttons(wants: Bool, visited: Bool) -> some View {
+        MarkButton(title: String(localized: "Want to visit", bundle: .chosen),
+                   symbol: wants ? "bookmark.fill" : "bookmark", isOn: wants) {
+            places.toggleWant(site)
+        }
+        MarkButton(title: String(localized: "Been here", bundle: .chosen),
+                   symbol: visited ? "checkmark.circle.fill" : "checkmark.circle", isOn: visited) {
+            places.toggleVisited(site)
+        }
+        Button { choosingFolder = true } label: {
+            Label(String(localized: "Add to folder", bundle: .chosen), systemImage: "folder.badge.plus")
+                .labelStyle(.iconOnly)
+        }
+        .buttonStyle(.bordered)
+    }
 }
 
-/// A capsule toggle in the guide's black-and-white style: outlined when off, filled when on.
+/// A mark the reader sets on a site: a bordered system button, filled while the mark is on.
 private struct MarkButton: View {
     let title: String
     let symbol: String
@@ -55,22 +58,21 @@ private struct MarkButton: View {
     let action: () -> Void
 
     var body: some View {
-        Button {
+        let button = Button {
             withAnimation(Theme.spring) { action() }
         } label: {
             Label(title, systemImage: symbol)
-                .font(.text(13, relativeTo: .footnote))
-                .labelStyle(.titleAndIcon)
                 .lineLimit(1)
-                .foregroundStyle(isOn ? Color(uiColor: .systemBackground) : .primary)
-                .padding(.horizontal, 12)
-                .padding(.vertical, 8)
-                .background(Capsule().fill(isOn ? Color.primary : Color.clear))
-                .overlay(Capsule().strokeBorder(Color.primary.opacity(isOn ? 0 : 0.3), lineWidth: 1))
                 .contentTransition(.symbolEffect(.replace))
+                // Filled in the primary colour, white in dark mode: the label takes the background's.
+                .foregroundStyle(isOn ? Color(uiColor: .systemBackground) : Color.primary)
         }
-        .buttonStyle(PressableStyle())
         .accessibilityAddTraits(isOn ? .isSelected : [])
+        if isOn {
+            button.buttonStyle(.borderedProminent)
+        } else {
+            button.buttonStyle(.bordered)
+        }
     }
 }
 
@@ -108,7 +110,7 @@ struct FolderPicker: View {
                         withAnimation(Theme.spring) { places.toggle(site, in: folder) }
                     } label: {
                         HStack {
-                            Text(folder.name).font(.rowTitle)
+                            Text(folder.name)
                             Spacer()
                             if places.contains(site, in: folder) {
                                 Image(systemName: "checkmark").fontWeight(.semibold)
@@ -123,12 +125,12 @@ struct FolderPicker: View {
                     naming = true
                 } label: {
                     Label(String(localized: "New folder", bundle: .chosen), systemImage: "folder.badge.plus")
-                        .font(.rowTitle)
                 }
                 .buttonStyle(.plain)
             }
             .listStyle(.plain)
-            .displayTitle(String(localized: "Add to folder", bundle: .chosen))
+            .navigationTitle(String(localized: "Add to folder", bundle: .chosen))
+            .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button(String(localized: "Done", bundle: .chosen)) { dismiss() }
@@ -149,10 +151,10 @@ struct FolderPicker: View {
     }
 }
 
-// MARK: - The «My places» tab
+// MARK: - The «My places» page
 
 /// Sites the reader wants to visit and has visited, grouped by region, and their own folders.
-struct MyPlacesTab: View {
+struct MyPlacesView: View {
     enum Part: String, CaseIterable, Identifiable {
         case wanted, visited, folders
         var id: String { rawValue }
@@ -172,43 +174,39 @@ struct MyPlacesTab: View {
     @State private var newName = ""
 
     var body: some View {
-        NavigationStack {
-            List {
-                Section {
-                    Picker(String(localized: "My places", bundle: .chosen), selection: $part.animation(Theme.spring)) {
-                        ForEach(Part.allCases) { Text($0.title.chosen).tag($0) }
-                    }
-                    .pickerStyle(.segmented)
-                    .listRowSeparator(.hidden)
+        List {
+            Section {
+                Picker(String(localized: "My places", bundle: .chosen), selection: $part.animation(Theme.spring)) {
+                    ForEach(Part.allCases) { Text($0.title.chosen).tag($0) }
                 }
-                switch part {
-                case .wanted: wanted
-                case .visited: visited
-                case .folders: folderList
+                .pickerStyle(.segmented)
+                .listRowSeparator(.hidden)
+            }
+            switch part {
+            case .wanted: wanted
+            case .visited: visited
+            case .folders: folderList
+            }
+        }
+        .listStyle(.plain)
+        .overlay { emptyState }
+        .navigationTitle(String(localized: "My places", bundle: .chosen))
+        .toolbar {
+            if part == .folders {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { newName = ""; naming = true } label: { Image(systemName: "folder.badge.plus") }
+                        .accessibilityLabel(Text("New folder"))
                 }
             }
-            .listStyle(.plain)
-            .overlay { emptyState }
-            .displayTitle(String(localized: "My places", bundle: .chosen))
-            .toolbar {
-                if part == .folders {
-                    ToolbarItem(placement: .topBarTrailing) {
-                        Button { newName = ""; naming = true } label: { Image(systemName: "folder.badge.plus") }
-                            .accessibilityLabel(Text("New folder"))
-                    }
-                }
+        }
+        .onAppear { if ScreenshotScene.current == .myPlaces { part = .visited } }
+        .alert(String(localized: "New folder", bundle: .chosen), isPresented: $naming) {
+            TextField(String(localized: "Folder name", bundle: .chosen), text: $newName)
+            Button(String(localized: "Create", bundle: .chosen)) {
+                let name = newName.trimmingCharacters(in: .whitespaces)
+                if !name.isEmpty { places.createFolder(named: name) }
             }
-            .navigationDestination(for: FolderLink.self) { FolderView(folder: $0.folder) }
-            .onAppear { if ScreenshotScene.current == .myPlaces { part = .visited } }
-            .guideDestinations()
-            .alert(String(localized: "New folder", bundle: .chosen), isPresented: $naming) {
-                TextField(String(localized: "Folder name", bundle: .chosen), text: $newName)
-                Button(String(localized: "Create", bundle: .chosen)) {
-                    let name = newName.trimmingCharacters(in: .whitespaces)
-                    if !name.isEmpty { places.createFolder(named: name) }
-                }
-                Button(String(localized: "Cancel", bundle: .chosen), role: .cancel) {}
-            }
+            Button(String(localized: "Cancel", bundle: .chosen), role: .cancel) {}
         }
     }
 
@@ -287,10 +285,11 @@ struct MyPlacesTab: View {
 
     private func header(_ title: String, count: Int, of total: Int?) -> some View {
         HStack(alignment: .firstTextBaseline) {
-            Text(title).font(.sectionTitle).foregroundStyle(.primary)
+            Text(title).font(.sectionTitle).foregroundStyle(Color.primary)
             Spacer()
             Text(total.map { "\(count) / \($0)" } ?? "\(count)")
                 .font(.label)
+                .monospacedDigit()
                 .foregroundStyle(.secondary)
         }
         .textCase(nil)
@@ -358,7 +357,7 @@ struct FolderView: View {
                                        description: Text("Add sites with the folder button on their pages."))
             }
         }
-        .displayTitle(folder.name)
+        .navigationTitle(folder.name)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 Menu {

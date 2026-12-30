@@ -4,7 +4,7 @@
 Runs on every Xcode build (a Run Script phase) and on every push to GitHub. It fails on
 anything that would break the app or mislead a reader: a field the app needs is missing,
 a link between records points nowhere, a photo is missing or uncredited, a coordinate is
-off the map, or the Russian and English texts fall out of step.
+off the map, or the English, Ukrainian and Greek texts fall out of step.
 
     python3 scripts/check_data.py            # errors fail, warnings are listed
     python3 scripts/check_data.py --strict   # warnings fail too
@@ -76,13 +76,16 @@ def swift_enum_cases(name):
 
 # --- Field shapes: what the app's Codable models require -----------------------------------
 
+LANGUAGES = {"en": "English", "uk": "Ukrainian", "el": "Greek"}
+
+
 def is_text(value):
-    return isinstance(value, dict) and isinstance(value.get("ru"), str) and isinstance(value.get("en"), str)
+    return isinstance(value, dict) and set(value) == set(LANGUAGES) and all(isinstance(x, str) for x in value.values())
 
 
 def is_list(value):
-    return (isinstance(value, dict) and isinstance(value.get("ru"), list) and isinstance(value.get("en"), list)
-            and all(isinstance(x, str) for x in value["ru"] + value["en"]))
+    return (isinstance(value, dict) and set(value) == set(LANGUAGES) and all(isinstance(x, list) for x in value.values())
+            and all(isinstance(x, str) for texts in value.values() for x in texts))
 
 
 SITE_FIELDS = {
@@ -117,7 +120,20 @@ def check_shape(source, record, required, optional, label):
 
 # --- Text -------------------------------------------------------------------------------------
 
-MIXED = re.compile(r"\b\w*(?:[а-яё][a-z]|[a-z][а-яё])\w*\b", re.I)
+# Letters of two alphabets in one word: they look alike on screen but break search and VoiceOver.
+LATIN, CYRILLIC, GREEK = "a-z", "а-яёіїєґ", "α-ωάέήίόύώϊϋΐΰς"
+MIXED = re.compile("|".join(rf"\b\w*[{a}][{b}]\w*\b" for a in (LATIN, CYRILLIC, GREEK) for b in (LATIN, CYRILLIC, GREEK) if a != b), re.I)
+# What must not appear in a language: another language's letters or quotation marks.
+FOREIGN = {"en": (re.compile(r"[а-яёіїєґ«»]", re.I), "Cyrillic letters or «guillemets»"),
+           "uk": (re.compile(r'[ыэёъ"]', re.I), 'Russian letters or straight "quotes"'),
+           "el": (re.compile(r'[а-яёіїєґ"]', re.I), 'Cyrillic letters or straight "quotes"')}
+
+
+# House style for running text: no colons or semicolons, and nothing in parentheses except a
+# reference such as (Paus. II.16.5) or (Blegen 1937). A size, date or aside belongs in the sentence.
+PROSE = {"summary", "remains", "description", "dating", "text", "caption"}
+REFERENCE = re.compile(r"\((?:(?:Paus|Apollod|Il|Od|Hdt|Thuc|Diod|Strab|IG)\b[^();:]*|[IVX]+\.\d[^();:]*|[A-Z][^();:]* 1[89]\d\d|[A-Z][^();:]* 20\d\d)\)")
+MACHINE_MARKS = re.compile(r":(?!\d)|[;·(]")
 
 
 def check_text(source, record_id, field, language, text):
@@ -131,28 +147,29 @@ def check_text(source, record_id, field, language, text):
         source.error(record_id, f"{where} has a double space")
     mixed = MIXED.findall(text)
     if mixed:
-        source.error(record_id, f"{where} mixes Latin and Cyrillic letters in: {', '.join(mixed)}")
+        source.error(record_id, f"{where} mixes letters of two alphabets in: {', '.join(mixed)}")
     if text.count("(") != text.count(")"):
         source.error(record_id, f"{where} has unbalanced parentheses")
     if text.count("«") != text.count("»"):
         source.error(record_id, f"{where} has unbalanced «quotes»")
-    if language == "ru" and '"' in text:
-        source.error(record_id, f'{where} uses straight "quotes"; Russian text uses «ёлочки»')
-    if language == "en" and ("«" in text or "»" in text):
-        source.error(record_id, f"{where} uses «guillemets»; English text uses quotation marks")
+    pattern, what = FOREIGN[language]
+    if pattern.search(text):
+        source.error(record_id, f"{where} has {what}")
+    if field in PROSE and MACHINE_MARKS.search(REFERENCE.sub("", text)):
+        source.warning(record_id, f"{where} has a colon, a semicolon or an aside in parentheses; put it into the sentence")
 
 
 def check_localized(source, record):
     record_id = record.get("id", "?")
     for field, value in record.items():
         if is_text(value):
-            for language in ("ru", "en"):
+            for language in LANGUAGES:
                 check_text(source, record_id, field, language, value[language])
         elif is_list(value):
-            if len(value["ru"]) != len(value["en"]):
-                source.error(record_id, f"'{record_id}' {field}: {len(value['ru'])} Russian paragraphs "
-                                        f"but {len(value['en'])} English ones")
-            for language in ("ru", "en"):
+            for language in LANGUAGES:
+                if len(value[language]) != len(value["en"]):
+                    source.error(record_id, f"'{record_id}' {field}: {len(value[language])} {LANGUAGES[language]} paragraphs "
+                                            f"but {len(value['en'])} English ones")
                 for paragraph in value[language]:
                     check_text(source, record_id, field, language, paragraph)
 
@@ -178,8 +195,30 @@ def asset_names():
     return names
 
 
+def jpeg_shape(name, folder):
+    """Width over height of a photo, or None where the script may not read it (Xcode's sandbox)."""
+    base = os.path.join(ASSETS, folder, name + ".imageset")
+    try:
+        path = next(os.path.join(base, f) for f in os.listdir(base) if f.lower().endswith((".jpg", ".jpeg")))
+        with open(path, "rb") as image:
+            image.read(2)
+            while True:
+                marker, length = image.read(2), int.from_bytes(image.read(2), "big")
+                # The frame header holds the size: SOF0 to SOF15, without the tables in between.
+                if len(marker) < 2 or marker[0] != 0xFF:
+                    return None
+                if 0xC0 <= marker[1] <= 0xCF and marker[1] not in (0xC4, 0xC8, 0xCC):
+                    header = image.read(5)
+                    return int.from_bytes(header[3:5], "big") / int.from_bytes(header[1:3], "big")
+                image.seek(length - 2, 1)
+    except (OSError, StopIteration, ZeroDivisionError):
+        return None
+
+
 def check_photos(source, record, assets, used):
     record_id = record.get("id", "?")
+    if len(record.get("photos") or []) > 2:
+        source.error(record_id, f"'{record_id}' has more than two photos; a page shows one at the top and one in its text")
     for photo in record.get("photos") or []:
         asset = photo.get("asset", "")
         used.add(asset)
@@ -187,15 +226,35 @@ def check_photos(source, record, assets, used):
             source.error(record_id, f"'{record_id}' shows photo '{asset}', which is not in Assets.xcassets")
         elif not assets[asset][1]:
             source.error(record_id, f"photo '{asset}' has no image file in its imageset")
-        credit = photo.get("credit") or {}
+        # An upright photo shows a band of its height, so that no page has a photo taller than wide.
+        frame = photo.get("frame") or {"top": 0, "bottom": 1}
+        top, bottom = frame.get("top"), frame.get("bottom")
+        if not (isinstance(top, (int, float)) and isinstance(bottom, (int, float)) and 0 <= top < bottom <= 1):
+            source.error(record_id, f"photo '{asset}' has a frame that is not a band of the photo: {frame}")
+        elif asset in assets:
+            shape = jpeg_shape(asset, assets[asset][0])
+            if shape is not None and shape / (bottom - top) < 0.98:
+                source.error(record_id, f"photo '{asset}' is shown taller than it is wide; give it a frame")
+        caption = photo.get("caption")
+        if caption is not None:
+            if is_text(caption):
+                check_localized(source, {"id": record_id, "caption": caption})
+            else:
+                source.error(record_id, f"photo '{asset}' has a caption that is not a text in every language")
+        # Without a credit the app says that its author took the photo.
+        credit = photo.get("credit")
+        if asset.startswith("own-"):
+            if credit is not None:
+                source.error(record_id, f"photo '{asset}' is the app author's own and needs no credit")
+            continue
+        credit = credit or {}
         if not str(credit.get("author", "")).strip():
             source.error(record_id, f"photo '{asset}' has no author; open licences require one")
-        licence = credit.get("license")
-        if licence is not None:
-            if not LICENCE.match(licence):
-                source.error(record_id, f"photo '{asset}' has licence '{licence}', which the app cannot show as open")
-            if not str(credit.get("source", "")).startswith("https://commons.wikimedia.org/"):
-                source.error(record_id, f"photo '{asset}' has no link to its Wikimedia Commons page")
+        licence = str(credit.get("license", ""))
+        if not LICENCE.match(licence):
+            source.error(record_id, f"photo '{asset}' has licence '{licence}', which the app cannot show as open")
+        if not str(credit.get("source", "")).startswith("https://commons.wikimedia.org/"):
+            source.error(record_id, f"photo '{asset}' has no link to its Wikimedia Commons page")
 
 
 def check_bibliography(source, record):
@@ -221,7 +280,7 @@ def kilometres(a, b):
 def main():
     strict = "--strict" in sys.argv
     sites_src, museums_src, reference_src = Source("sites.json"), Source("museums.json"), Source("reference.json")
-    roads_src, coast_src, plain_src = Source("roads.json"), Source("coast1250.json"), Source("plain.json")
+    plain_src = Source("plain.json")
     if errors:
         return finish(strict)
 
@@ -342,7 +401,11 @@ def main():
         report("error", visiting_src.path, 1, f"rules.checked is not a yyyy-MM-dd date: {checked!r}")
     day = re.compile(r"^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
     clock = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+    check_localized(visiting_src, {"id": "rules", **(visiting.get("rules") or {})})
     for site_id, info in (visiting.get("sites") or {}).items():
+        check_localized(visiting_src, {**info, "id": site_id})
+        for ticket in info.get("tickets") or []:
+            check_localized(visiting_src, {**ticket, "id": site_id})
         if site_id not in by_id:
             report("error", visiting_src.path, 1, f"visiting hours for '{site_id}', which is not a site")
         if not str(info.get("source", "")).startswith("https://"):
@@ -353,20 +416,63 @@ def main():
             for t in (period.get("open"), period.get("close")):
                 if t is not None and not clock.match(t):
                     report("error", visiting_src.path, 1, f"'{site_id}' has a bad time {t!r}")
+            for own in period.get("days") or []:
+                if not (own.get("on") and all(d in range(1, 8) for d in own["on"]) and clock.match(own.get("open", "")) and clock.match(own.get("close", ""))):
+                    report("error", visiting_src.path, 1, f"'{site_id}' has bad hours for single weekdays: {own}")
             if any(d not in range(1, 8) for d in period.get("closed") or []):
                 report("error", visiting_src.path, 1, f"'{site_id}' closes on a weekday outside 1–7")
         if not info.get("tickets"):
             report("error", visiting_src.path, 1, f"'{site_id}' has no ticket line (use one with full: null for free admission)")
         if not is_text(info.get("duration")):
-            report("error", visiting_src.path, 1, f"'{site_id}' has no time needed in both languages")
+            report("error", visiting_src.path, 1, f"'{site_id}' has no time needed in every language")
 
-    # Map lines
-    for road in roads_src.data:
-        if len(road.get("points") or []) < 2:
-            roads_src.error(road.get("id", "?"), f"road '{road.get('id')}' needs at least two points")
-    for line_src in (coast_src, plain_src):
-        if len((line_src.data or {}).get("points") or []) < 3:
-            report("error", line_src.path, 1, "the line has fewer than three points")
+    # Pausanias: passages in the order of his books, each quoting a site on the map.
+    pausanias_src = Source("pausanias.json")
+    greek_quote = re.compile(r"^[\u0370-\u03ff\u1f00-\u1fff\s.,;·—’…⟨⟩\[\]]+$")
+    last, seen = [], set()
+    for passage in pausanias_src.data or []:
+        ref = str(passage.get("ref", ""))
+
+        def wrong(text):
+            line = next((n for n, l in enumerate(pausanias_src.lines, 1) if f'"ref": "{ref}"' in l), 1)
+            report("error", pausanias_src.path, line, f"Pausanias {ref or '?'}: {text}")
+
+        if not re.match(r"^([1-9]|10)\.\d+\.\d+(–\d+)?$", ref):
+            wrong("the reference must read like 2.16.5 or 2.16.6–7")
+            continue
+        place = [int(n) for n in ref.split("–")[0].split(".")]
+        if place < last:
+            wrong("out of order; passages follow his books")
+        last = place
+        if not isinstance(passage.get("page"), int) or not 1 <= passage["page"] <= 600:
+            wrong("needs the page of Frazer's first volume")
+        if not greek_quote.match(passage.get("greek", "")):
+            wrong("the Greek text is empty or has letters of another alphabet")
+        if not passage.get("english", "").strip() or re.search(r"[\u0370-\u03ff\u0400-\u04ff\u1f00-\u1fff]", passage.get("english", "")):
+            wrong("the English translation is empty or has letters of another alphabet")
+        for text in (passage.get("greek", ""), passage.get("english", "")):
+            if text != text.strip() or "  " in text or any(text.count(x) != text.count(y) for x, y in ("[]", "⟨⟩", "()")):
+                wrong("has a stray space or an unclosed bracket")
+        places = passage.get("sites") or []
+        if not places:
+            wrong("belongs to no site")
+        for site_id in places:
+            if site_id not in by_id:
+                wrong(f"quotes '{site_id}', which is not a site")
+            if (passage.get("greek"), site_id) in seen:
+                wrong(f"is quoted twice for '{site_id}'")
+            seen.add((passage.get("greek"), site_id))
+        for site_id, note in (passage.get("notes") or {}).items():
+            if site_id not in places:
+                wrong(f"has a note for '{site_id}', which it does not belong to")
+            if is_text(note):
+                check_localized(pausanias_src, {"id": f"{ref} {site_id}", "text": note})
+            else:
+                wrong(f"the note for '{site_id}' is not a text in every language")
+
+    # The plain outline on the map
+    if len((plain_src.data or {}).get("points") or []) < 3:
+        report("error", plain_src.path, 1, "the line has fewer than three points")
 
     # Photos nobody shows still add to the app's size.
     for name, (folder, _) in sorted(assets.items()):

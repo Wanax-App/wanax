@@ -38,7 +38,7 @@ enum Directions {
     }
 }
 
-/// The black «Directions» bar on a site or museum page: asks which maps app to open.
+/// «Directions» on a site or museum page, the one filled button of the page: asks which maps app to open.
 struct DirectionsButton: View {
     let site: Site
     @State private var choosing = false
@@ -46,17 +46,15 @@ struct DirectionsButton: View {
 
     var body: some View {
         Button { choosing = true } label: {
-            Text(String(localized: "Directions", bundle: .chosen).uppercased())
-                .font(.text(13, relativeTo: .footnote))
-                .tracking(2.4)
+            Label(String(localized: "Directions", bundle: .chosen), systemImage: "arrow.triangle.turn.up.right.diamond.fill")
+                .font(.body.weight(.semibold))
+                // The fill is the primary colour, white in dark mode, so the label takes the background's.
                 .foregroundStyle(Color(uiColor: .systemBackground))
                 .frame(maxWidth: .infinity)
-                .padding(.vertical, 18)
-                .background(Color.primary)
-                .contentShape(Rectangle())
         }
-        .buttonStyle(PressableStyle())
-        .padding(.horizontal, 20)
+        .buttonStyle(.borderedProminent)
+        .controlSize(.large)
+        .pageMargin()
         .confirmationDialog(String(localized: "Open directions in", bundle: .chosen), isPresented: $choosing, titleVisibility: .visible) {
             Button("Google Maps") { openURL(Directions.googleMaps([site])) }
             Button(String(localized: "Apple Maps", bundle: .chosen)) { Directions.appleMaps([site]) }
@@ -65,7 +63,7 @@ struct DirectionsButton: View {
     }
 }
 
-/// Two quiet links under a list of stops: the whole route in Google Maps, the places in Apple Maps.
+/// Two links under a list of stops: the whole route in Google Maps, the places in Apple Maps.
 struct RouteLinks: View {
     let stops: [Site]
     @Environment(\.openURL) private var openURL
@@ -74,9 +72,11 @@ struct RouteLinks: View {
         VStack(alignment: .leading, spacing: 10) {
             Button { openURL(Directions.googleMaps(stops)) } label: {
                 Label(String(localized: "Route in Google Maps", bundle: .chosen), systemImage: "arrow.triangle.turn.up.right.diamond")
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
             Button { Directions.appleMaps(stops) } label: {
                 Label(String(localized: "Show in Apple Maps", bundle: .chosen), systemImage: "map")
+                    .frame(maxWidth: .infinity, alignment: .leading)
             }
             if stops.count > Directions.googleStopLimit {
                 Text("Google Maps takes the first \(Directions.googleStopLimit) places.")
@@ -84,7 +84,7 @@ struct RouteLinks: View {
                     .foregroundStyle(.secondary)
             }
         }
-        .font(.detail)
+        .font(.detail.weight(.medium))
         .buttonStyle(.plain)
         .disabled(stops.isEmpty)
     }

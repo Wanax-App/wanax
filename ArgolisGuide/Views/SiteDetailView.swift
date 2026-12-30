@@ -5,8 +5,17 @@ import SwiftUI
 struct SiteDetailView: View {
     @Environment(SiteStore.self) private var store
     let site: Site
+    /// In the map's sheet the name and the actions come first, so the half-height sheet shows them;
+    /// a pushed page opens on the photo.
+    var photoFirst = true
     /// Feature tapped on the plan; opens its page.
     @State private var planTarget: Site?
+    @State private var headlineBottom = CGFloat.infinity
+    @ScaledMetric(relativeTo: .title3) private var signSize: CGFloat = 20
+
+    /// Where a section scrolled to comes to rest: a little below the top, so its title has room
+    /// under the navigation bar.
+    private static let belowBar = UnitPoint(x: 0.5, y: 0.1)
 
     private var features: [Site] { store.features(of: site) }
 
@@ -14,42 +23,36 @@ struct SiteDetailView: View {
         ScrollViewReader { proxy in
         ScrollView {
             VStack(alignment: .leading, spacing: 32) {
-                photo
-                header
-                    .reveal()
-                PlaceMarkBar(site: site)
-                VisitStatusLine(site: site)
-                    .padding(.horizontal, 20)
-                    .padding(.top, -16)
-                VStack(alignment: .leading, spacing: 16) {
-                    ForEach(site.description.resolved, id: \.self) { paragraph in
-                        Text(paragraph)
-                            .font(.reading)
-                            .lineSpacing(5)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
+                if photoFirst { photo }
+                VStack(alignment: .leading, spacing: 20) {
+                    header { withAnimation(Theme.spring) { proxy.scrollTo(PausaniasQuotes.heading, anchor: Self.belowBar) } }
+                    PlaceMarkBar(site: site)
                 }
-                .padding(.horizontal, 20)
-                .reveal(delay: 0.06)
+                if !photoFirst { photo }
+                PageText(paragraphs: site.description.resolved, photos: site.photos)
+                PausaniasQuotes(site: site, passages: store.passages(about: site))
                 museumLink
                 plan
                 featureList
                 FindsInMuseums(exhibits: store.exhibits(foundAt: site))
-                VisitCard(site: site)
-                    .id("visit")
-                DirectionsButton(site: site)
+                VStack(alignment: .leading, spacing: 16) {
+                    VisitCard(site: site)
+                        .id("visit")
+                    DirectionsButton(site: site)
+                }
                 LiteratureList(sources: site.bibliography ?? [])
             }
+            .padding(.top, photoFirst ? 0 : 8)
             .padding(.bottom, 48)
+            .coordinateSpace(.named(Theme.pageSpace))
         }
         .task {
             guard ScreenshotScene.current == .visiting, site.id == "mycenae" else { return }
             try? await Task.sleep(for: .seconds(1))
-            // A little below the top, so the section title has room under the navigation bar.
-            proxy.scrollTo("visit", anchor: UnitPoint(x: 0.5, y: 0.1))
+            proxy.scrollTo("visit", anchor: Self.belowBar)
         }
         }
-        .displayTitle(site.name.resolved)
+        .pageTitle(site.name.resolved, headlineBottom: headlineBottom)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) { ShareSiteButton(site: site) }
         }
@@ -57,9 +60,7 @@ struct SiteDetailView: View {
     }
 
     @ViewBuilder private var photo: some View {
-        if !site.photos.isEmpty {
-            PhotoGallery(photos: site.photos)
-        }
+        if let photo = site.photos.first { PagePhoto(photo: photo) }
     }
 
     /// On a museum's own point, a way into its exhibit guide.
@@ -77,51 +78,77 @@ struct SiteDetailView: View {
                         .font(.footnote.weight(.semibold))
                         .foregroundStyle(.tertiary)
                 }
-                .padding(.vertical, 16)
-                .overlay(alignment: .top) { Divider() }
-                .overlay(alignment: .bottom) { Divider() }
+                .groupBox()
                 .contentShape(Rectangle())
             }
             .buttonStyle(PressableStyle())
-            .padding(.horizontal, 20)
+            .pageMargin()
         }
     }
 
-    private var header: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack(spacing: 10) {
-                SignBadge(kind: site.kind, size: 28, filled: false)
-                CaptionLabel(text: String(localized: site.kind.title.chosen) + " · " + String(localized: site.period.title.chosen))
+    private func header(showPausanias: @escaping () -> Void) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(spacing: 8) {
+                SignGlyph(sign: site.kind.sign, size: signSize)
+                    .accessibilityHidden(true)
+                Text(String(localized: site.kind.title.chosen) + " · " + String(localized: site.period.title.chosen))
+                    .font(.detail)
+                    .foregroundStyle(.secondary)
             }
             Text(site.name.resolved)
                 .font(.siteTitle)
                 .fixedSize(horizontal: false, vertical: true)
-            if let greek = site.greekName {
-                // Old Standard lacks accented Greek, so Greek uses the system serif.
+                .headline(bottom: $headlineBottom)
+                .accessibilityAddTraits(.isHeader)
+            if let greek = site.greekName, !AppLanguage.isGreek {
                 Text(greek)
                     .font(.system(.title3, design: .serif).italic())
                     .foregroundStyle(.secondary)
             }
-            Rectangle()
-                .frame(width: 36, height: 1)
-                .padding(.vertical, 4)
-            Text(site.dating.resolved)
-                .font(.detail)
-            if let remains = site.remains {
-                Text(remains.resolved)
-                    .font(.italicDetail)
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            if let parent = store.parent(of: site) {
-                NavigationLink(value: parent) {
-                    Text(parent.name.resolved)
-                        .font(.detail)
-                        .underline()
+            VStack(alignment: .leading, spacing: 4) {
+                Text(site.dating.resolved)
+                    .font(.detail)
+                if let remains = site.remains {
+                    Text(remains.resolved)
+                        .font(.italicDetail)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                VisitStatusLine(site: site)
+                // The first page of the map's own card is on the map already.
+                if photoFirst {
+                    ShowOnMapButton(site: site)
+                        .padding(.top, 2)
+                }
+                if store.isNamedByPausanias(site) {
+                    Button(action: showPausanias) {
+                        HStack(alignment: .firstTextBaseline, spacing: 6) {
+                            PausaniasMark()
+                                .lineIcon()
+                                .accessibilityHidden(true)
+                            HStack(alignment: .firstTextBaseline, spacing: 4) {
+                                Text("Mentioned by Pausanias")
+                                Image(systemName: "chevron.down")
+                                    .font(.caption.weight(.semibold))
+                                    .foregroundStyle(.secondary)
+                                    .accessibilityHidden(true)
+                            }
+                        }
+                        .font(.detail.weight(.medium))
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .padding(.top, 2)
+                    .accessibilityHint(Text("Goes to the quotation on this page"))
+                }
+                if let parent = store.parent(of: site) {
+                    PageLink(value: parent, text: Text(parent.name.resolved))
+                        .padding(.top, 2)
                 }
             }
+            .padding(.top, 6)
         }
-        .padding(.horizontal, 20)
+        .pageMargin()
     }
 
     /// A small map of the site with its features numbered, like a plan in an excavation report.
@@ -130,7 +157,7 @@ struct SiteDetailView: View {
             VStack(alignment: .leading, spacing: 12) {
                 Text("Plan")
                     .font(.sectionTitle)
-                    .padding(.horizontal, 20)
+                    .accessibilityAddTraits(.isHeader)
                 Map(initialPosition: .region(.fitting([site] + features)), interactionModes: [.pan, .zoom]) {
                     Annotation(site.name.resolved, coordinate: site.coordinate) {
                         SignBadge(kind: site.kind, size: 26)
@@ -148,8 +175,10 @@ struct SiteDetailView: View {
                     }
                 }
                 .monochromeMap()
-                .frame(height: 340)
+                .frame(height: 320)
+                .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.map, style: .continuous))
             }
+            .pageMargin()
         }
     }
 
@@ -158,49 +187,63 @@ struct SiteDetailView: View {
             VStack(alignment: .leading, spacing: 0) {
                 Text("On site")
                     .font(.sectionTitle)
-                    .padding(.horizontal, 20)
-                    .padding(.bottom, 8)
+                    .accessibilityAddTraits(.isHeader)
+                    .pageMargin()
+                    .padding(.bottom, 4)
                 ForEach(Array(features.enumerated()), id: \.element.id) { index, feature in
                     NavigationLink(value: feature) {
                         FeatureRow(number: index + 1, site: feature)
-                            .padding(.horizontal, 20)
-                            .padding(.vertical, 14)
+                            .pageMargin()
+                            .padding(.vertical, 12)
                     }
                     .buttonStyle(PressableStyle())
-                    Divider().padding(.leading, 66)
+                    if index < features.count - 1 {
+                        Divider().padding(.leading, Theme.margin + PlanDisc.size + 14)
+                    }
                 }
             }
         }
     }
 }
 
-/// Numbered disc on a site plan.
-struct PlanNumber: View {
+/// The black numbered disc of a site plan, shared by the plan and its key.
+struct PlanDisc: View {
+    static let size: CGFloat = 24
     let number: Int
 
     var body: some View {
         Text("\(number)")
-            .font(.display(12, semibold: true, relativeTo: .caption))
+            .font(.caption.weight(.bold))
+            .monospacedDigit()
+            .minimumScaleFactor(0.7)
             .foregroundStyle(Color(uiColor: .systemBackground))
-            .frame(width: 24, height: 24)
+            .frame(width: Self.size, height: Self.size)
             .background(Circle().fill(Color.primary))
+    }
+}
+
+/// Numbered disc on a site plan, with a white edge that keeps it apart from the map and a full-size target.
+struct PlanNumber: View {
+    let number: Int
+
+    var body: some View {
+        PlanDisc(number: number)
             .overlay(Circle().strokeBorder(Color(uiColor: .systemBackground), lineWidth: 1.5))
             .frame(width: 44, height: 44)
             .contentShape(Rectangle())
     }
 }
 
-/// Numbered row for a feature; the number matches the plan.
+/// Numbered row for a feature; the disc matches the one on the plan.
 struct FeatureRow: View {
     let number: Int
     let site: Site
 
     var body: some View {
-        HStack(alignment: .firstTextBaseline, spacing: 16) {
-            Text("\(number)")
-                .font(.display(20, relativeTo: .headline))
-                .frame(width: 30, alignment: .trailing)
-            VStack(alignment: .leading, spacing: 4) {
+        HStack(alignment: .top, spacing: 14) {
+            PlanDisc(number: number)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: 2) {
                 Text(site.name.resolved)
                     .font(.rowTitle)
                 Text(site.summary.resolved)
@@ -209,17 +252,21 @@ struct FeatureRow: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             Spacer(minLength: 0)
+            Image(systemName: "chevron.forward")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(.tertiary)
+                .padding(.top, 3)
+                .accessibilityHidden(true)
         }
         .contentShape(Rectangle())
     }
 }
 
-/// Instant press feedback on touch-down, released with the shared spring (apple-design skill).
+/// Press feedback for rows and cards outside a list: dims on touch-down, springs back on release.
 struct PressableStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .opacity(configuration.isPressed ? 0.75 : 1)
-            .scaleEffect(configuration.isPressed ? 0.98 : 1)
-            .animation(configuration.isPressed ? .easeOut(duration: 0.1) : Theme.spring, value: configuration.isPressed)
+            .opacity(configuration.isPressed ? 0.6 : 1)
+            .animation(configuration.isPressed ? nil : Theme.spring, value: configuration.isPressed)
     }
 }

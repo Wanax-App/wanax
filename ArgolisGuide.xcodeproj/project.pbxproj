@@ -86,7 +86,8 @@
 			knownRegions = (
 				en,
 				Base,
-				ru,
+				uk,
+				el,
 			);
 			mainGroup = 000000000000000000000001;
 			minimizedProjectReferenceProxies = 1;
@@ -118,11 +119,10 @@
 				"$(SRCROOT)/ArgolisGuide/Resources/sites.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/museums.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/reference.json",
-				"$(SRCROOT)/ArgolisGuide/Resources/roads.json",
-				"$(SRCROOT)/ArgolisGuide/Resources/coast1250.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/plain.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/sources.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/visiting.json",
+				"$(SRCROOT)/ArgolisGuide/Resources/pausanias.json",
 				"$(SRCROOT)/ArgolisGuide/Assets.xcassets/Photos",
 				"$(SRCROOT)/ArgolisGuide/Assets.xcassets/Museums",
 			);
@@ -288,7 +288,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Wanax;
+				INFOPLIST_FILE = "ArgolisGuide-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = WANAX;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shows where you are among the sites on the map.";
@@ -296,8 +297,6 @@
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
@@ -330,7 +329,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = Wanax;
+				INFOPLIST_FILE = "ArgolisGuide-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = WANAX;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shows where you are among the sites on the map.";
@@ -338,8 +338,6 @@
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;

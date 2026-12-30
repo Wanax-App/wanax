@@ -2,28 +2,36 @@ import CoreLocation
 import Foundation
 import SwiftUI
 
-/// Text stored in both app languages. Picks the language the app is running in.
-struct LocalizedText: Codable, Hashable {
-    let ru: String
-    let en: String
+/// Text stored in every language of the app. Picks the one the app is running in.
+nonisolated struct Localized<Value: Codable & Hashable & Sendable>: Codable, Hashable, Sendable {
+    let en: Value
+    let uk: Value
+    let el: Value
 
-    nonisolated var resolved: String { AppLanguage.isRussian ? ru : en }
+    var resolved: Value {
+        switch AppLanguage.code {
+        case "uk": uk
+        case "el": el
+        default: en
+        }
+    }
 }
 
-struct LocalizedList: Codable, Hashable {
-    let ru: [String]
-    let en: [String]
-
-    nonisolated var resolved: [String] { AppLanguage.isRussian ? ru : en }
-}
+typealias LocalizedText = Localized<String>
+typealias LocalizedList = Localized<[String]>
 
 enum AppLanguage {
-    /// The language the guide is shown in: "ru" or "en". It starts from the language iOS chose
-    /// for the app and changes in place when the reader switches it in the Guide tab.
-    nonisolated(unsafe) static private(set) var code: String =
-        Bundle.main.preferredLocalizations.first?.hasPrefix("ru") == true ? "ru" : "en"
+    /// The languages of the guide, each under its own name. English is the original of the texts.
+    nonisolated static let all = [(code: "en", name: "English"), (code: "uk", name: "Українська"), (code: "el", name: "Ελληνικά")]
 
-    nonisolated static var isRussian: Bool { code == "ru" }
+    /// The language the guide is shown in. It starts from the language iOS chose for the app and
+    /// changes in place when the reader switches it in the Guide tab.
+    nonisolated(unsafe) static private(set) var code: String = {
+        let chosen = Bundle.main.preferredLocalizations.first ?? "en"
+        return all.first { chosen.hasPrefix($0.code) }?.code ?? "en"
+    }()
+
+    nonisolated static var isGreek: Bool { code == "el" }
 
     /// The compiled strings for the chosen language, which every interface string is read from.
     nonisolated(unsafe) static private(set) var bundle: Bundle? = strings(for: code)
@@ -71,14 +79,18 @@ private final class LanguageBundle: Bundle, @unchecked Sendable {
     }
 }
 
-/// Historical periods in chronological order, plus museums as their own group.
+/// Historical periods in chronological order, plus museums as their own group. The early and middle
+/// Bronze Age are those of the mainland; the islands and Crete have cultures of their own.
 enum Period: String, Codable, CaseIterable, Identifiable {
     case earlyBronze
     case middleBronze
+    case cycladic
+    case minoan
     case mycenaean
     case classical
     case hellenistic
     case byzantine
+    case venetian
     case museums
 
     var id: String { rawValue }
@@ -87,10 +99,13 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         switch self {
         case .earlyBronze: "Early Bronze Age"
         case .middleBronze: "Middle Bronze Age"
+        case .cycladic: "Cycladic"
+        case .minoan: "Minoan"
         case .mycenaean: "Mycenaean"
         case .classical: "Classical"
         case .hellenistic: "Hellenistic"
-        case .byzantine: "Byzantium and Venice"
+        case .byzantine: "Byzantium"
+        case .venetian: "Venice"
         case .museums: "Museums"
         }
     }
@@ -100,10 +115,13 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         switch self {
         case .earlyBronze: "EB"
         case .middleBronze: "MB"
+        case .cycladic: "Cyc"
+        case .minoan: "Min"
         case .mycenaean: "Myc"
         case .classical: "Cl"
         case .hellenistic: "Hel"
         case .byzantine: "Byz"
+        case .venetian: "Ven"
         case .museums: "Mus"
         }
     }
@@ -113,10 +131,15 @@ enum Period: String, Codable, CaseIterable, Identifiable {
         switch self {
         case .earlyBronze: "3100–2000 BC"
         case .middleBronze: "2000–1600 BC"
+        // Both run beside the Helladic ages of the mainland, until the Mycenaeans take over the islands.
+        case .cycladic: "3200–1450 BC"
+        case .minoan: "3100–1450 BC"
         case .mycenaean: "1600–1100 BC"
         case .classical: "480–323 BC"
         case .hellenistic: "323–31 BC"
-        case .byzantine: "AD 330–1715"
+        // In the Argolid: until the Franks took Nauplia, then the two times Venice held it.
+        case .byzantine: "AD 330–1212"
+        case .venetian: "1389–1540, 1686–1715"
         case .museums: ""
         }
     }
@@ -124,8 +147,12 @@ enum Period: String, Codable, CaseIterable, Identifiable {
 
 /// A Linear B sign standing for a kind of site: the first syllable of the Greek word for it,
 /// or an ideogram where one fits. Mycenaean spellings are given where the tablets attest them.
+/// Sites of later ages have signs of their own.
 struct LinearBSign {
-    let glyph: String
+    /// The sign as a character; empty for a drawn one.
+    var glyph = ""
+    /// The sign as a drawing in the asset catalog, where no typeface has it.
+    var image: String?
     /// Transcription of the sign: a syllable or an ideogram number.
     let reading: String
     /// The word the sign stands for, in Mycenaean and/or Greek.
@@ -138,8 +165,12 @@ enum SiteKind: String, Codable, CaseIterable {
     case citadel, city, palace, gate, graveCircle, tholos, chamberTombs, settlement
     case sanctuary, temple, theatre, stadium, agora, fortification, gallery, cistern
     case bridge, dam, pyramid, museum
-    // Byzantine and Venetian sites, all marked with the chi-rho instead of Linear B.
-    case church, monastery, basilica, castle
+    // Places of the Cyclades and Minoan Crete that the mainland has no match for.
+    case villa, cemetery, cave
+    // Byzantine sites, marked with the chi-rho instead of Linear B.
+    case church, monastery, basilica
+    /// The Venetian fortresses, marked with the lion of Saint Mark.
+    case castle
 
     var sign: LinearBSign {
         switch self {
@@ -162,10 +193,13 @@ enum SiteKind: String, Codable, CaseIterable {
         case .dam: LinearBSign(glyph: "\u{10012}", reading: "ko", word: "χῶμα", meaning: "Embankment")
         case .pyramid: LinearBSign(glyph: "\u{10022}", reading: "pu", word: "πυραμίς", meaning: "Pyramid")
         case .museum: LinearBSign(glyph: "\u{10018}", reading: "mu", word: "μουσεῖον", meaning: "Museum")
+        case .villa: LinearBSign(glyph: "\u{10008}", reading: "do", word: "do-de · δόμος", meaning: "Household")
+        case .cemetery: LinearBSign(glyph: "\u{1001A}", reading: "ne", word: "νεκρόπολις", meaning: "Burial ground")
+        case .cave: LinearBSign(glyph: "\u{1001F}", reading: "pe", word: "σπήλαιον", meaning: "Hollow")
         case .church: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "ναός", meaning: "Church")
         case .monastery: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "μονή", meaning: "Monastery")
         case .basilica: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "βασιλική", meaning: "Basilica")
-        case .castle: LinearBSign(glyph: "\u{2627}", reading: "☧", word: "κάστρο", meaning: "Castle")
+        case .castle: LinearBSign(image: "sign-venice", reading: "Venezia", word: "Leone di San Marco", meaning: "Lion of Saint Mark")
         }
     }
 
@@ -191,6 +225,9 @@ enum SiteKind: String, Codable, CaseIterable {
         case .dam: "Dam"
         case .pyramid: "Pyramid"
         case .museum: "Museum"
+        case .villa: "Villa"
+        case .cemetery: "Cemetery"
+        case .cave: "Sacred cave"
         case .church: "Church"
         case .monastery: "Monastery"
         case .basilica: "Basilica"
@@ -235,18 +272,32 @@ struct Site: Codable, Identifiable, Hashable {
     }
 }
 
-struct SitePhotoInfo: Codable, Hashable {
+nonisolated struct SitePhotoInfo: Codable, Hashable {
     /// Asset catalog name.
     let asset: String
-    let credit: PhotoCredit
+    /// Missing for the photos taken by the app's author (assets named `own-…`).
+    let credit: PhotoCredit?
+    /// What the photo shows, where the page's name does not say it.
+    let caption: LocalizedText?
+    /// The part of an upright photo that is shown; missing where the whole photo is.
+    let frame: PhotoFrame?
+
+    /// The height shown, as a share of the photo's own.
+    nonisolated var shownHeight: Double { frame.map { $0.bottom - $0.top } ?? 1 }
 }
 
-/// Photo attribution. Wikimedia Commons licences require author, licence and a link;
-/// the owner's own photos carry only the author.
-struct PhotoCredit: Codable, Hashable {
+/// A band across the full width of a photo, from `top` to `bottom` as shares of its height,
+/// chosen by eye for each photo so that it holds what the photo is about.
+nonisolated struct PhotoFrame: Codable, Hashable {
+    let top: Double
+    let bottom: Double
+}
+
+/// Attribution of a photo from Wikimedia Commons: its licences require author, licence and a link.
+nonisolated struct PhotoCredit: Codable, Hashable {
     let author: String
-    let license: String?
-    let source: URL?
+    let license: String
+    let source: URL
 }
 
 /// Loads the bundled guide data once.
@@ -254,8 +305,6 @@ struct PhotoCredit: Codable, Hashable {
 final class SiteStore {
     let sites: [Site]
     let museums: [Museum]
-    let roads: [Road]
-    let coast: [Coordinate]
     /// Outline of the Argive plain (see plain.json).
     let plain: [Coordinate]
     let reference: Reference
@@ -263,6 +312,8 @@ final class SiteStore {
     let openAccess: [String: URL]
     /// Hours, tickets and free days of the ticketed sites (visiting.json).
     let visiting: VisitGuide?
+    /// What Pausanias wrote about the places of the guide, in the order of his books (pausanias.json).
+    let passages: [Passage]
 
     // Lookups built once at launch. Views ask for a site's features, parent or museum finds on
     // every render; scanning all sites each time cost a pass over 174 entries per question.
@@ -271,27 +322,30 @@ final class SiteStore {
     @ObservationIgnored private let exhibitsByPlace: [Site.ID: [Exhibit]]
     @ObservationIgnored private let museumBySite: [Site.ID: Museum]
     @ObservationIgnored private let museumByExhibit: [Exhibit.ID: Museum]
+    @ObservationIgnored private let passagesBySite: [Site.ID: [Passage]]
     /// Top-level sites, and sites in the order the map clusters them (most important first).
     @ObservationIgnored let mainSites: [Site]
     @ObservationIgnored let sitesByRank: [Site]
-    /// For each site, its names plus its kind, period and region in both languages, folded for
-    /// search, so «толос», «Мессения» or "gate" find what they name.
+    /// For each site, its names plus its kind, period and region in every language, folded for
+    /// search, so «толос», «Μεσσηνία» or "gate" find what they name, and "Pausanias" the places he names.
     @ObservationIgnored private let searchKeys: [Site.ID: String]
     @ObservationIgnored private let argolidByPeriod: [Period: [Site]]
     @ObservationIgnored private let byRegion: [Region: [Site]]
-    /// Map lines as coordinates, converted once instead of on every map render.
+    /// The plain outline as a closed ring of coordinates, converted once instead of on every map render.
     @ObservationIgnored let plainRing: [CLLocationCoordinate2D]
-    @ObservationIgnored let coastLine: [CLLocationCoordinate2D]
-    @ObservationIgnored let roadLines: [(id: Road.ID, points: [CLLocationCoordinate2D])]
 
-    init(sites: [Site], museums: [Museum] = [], roads: [Road] = [], coast: [Coordinate] = [], plain: [Coordinate] = [],
-         reference: Reference = .empty, openAccess: [String: URL] = [:], visiting: VisitGuide? = nil) {
+    init(sites: [Site], museums: [Museum] = [], plain: [Coordinate] = [],
+         reference: Reference = .empty, openAccess: [String: URL] = [:], visiting: VisitGuide? = nil, passages: [Passage] = []) {
         self.openAccess = openAccess
         self.visiting = visiting
+        self.passages = passages
+        var quoted: [Site.ID: [Passage]] = [:]
+        for passage in passages {
+            for id in passage.sites { quoted[id, default: []].append(passage) }
+        }
+        passagesBySite = quoted
         self.sites = sites
         self.museums = museums
-        self.roads = roads
-        self.coast = coast
         self.plain = plain
         self.reference = reference
         let main = sites.filter { $0.parent == nil }
@@ -300,7 +354,7 @@ final class SiteStore {
         mainSites = main
         argolidByPeriod = Dictionary(grouping: main.filter { $0.region == nil }, by: \.period)
         byRegion = Dictionary(grouping: main.filter { $0.region != nil }, by: { $0.region! })
-        searchKeys = Self.searchKeys(for: sites)
+        searchKeys = Self.searchKeys(for: sites, namedByPausanias: Set(quoted.keys))
         sitesByRank = sites.enumerated().sorted { ($0.element.rank, $0.offset) < ($1.element.rank, $1.offset) }.map(\.element)
         var places: [Site.ID: [Exhibit]] = [:]
         var holders: [Exhibit.ID: Museum] = [:]
@@ -314,16 +368,13 @@ final class SiteStore {
         museumByExhibit = holders
         museumBySite = Dictionary(museums.map { ($0.siteId, $0) }, uniquingKeysWith: { first, _ in first })
         plainRing = plain.isEmpty ? [] : plain.map(\.location) + [plain[0].location]
-        coastLine = coast.map(\.location)
-        roadLines = roads.map { (id: $0.id, points: $0.points.map(\.location)) }
     }
 
     convenience init() {
-        let coast: AncientCoast? = Self.loadOne("coast1250")
-        let plain: AncientCoast? = Self.loadOne("plain")
-        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"),
-                  roads: Self.loadBundled("roads"), coast: coast?.points ?? [], plain: plain?.points ?? [],
-                  reference: Self.loadOne("reference") ?? .empty, openAccess: Self.loadOne("sources") ?? [:], visiting: Self.loadOne("visiting"))
+        let plain: MapOutline? = Self.loadOne("plain")
+        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"), plain: plain?.points ?? [],
+                  reference: Self.loadOne("reference") ?? .empty, openAccess: Self.loadOne("sources") ?? [:], visiting: Self.loadOne("visiting"),
+                  passages: Self.loadBundled("pausanias"))
     }
 
     /// The museum whose building is this point on the map.
@@ -340,6 +391,30 @@ final class SiteStore {
         ([site] + features(of: site)).flatMap { exhibitsByPlace[$0.id] ?? [] }
     }
 
+    /// What Pausanias wrote about this site, in the order of his books.
+    func passages(about site: Site) -> [Passage] {
+        passagesBySite[site.id] ?? []
+    }
+
+    func isNamedByPausanias(_ site: Site) -> Bool {
+        passagesBySite[site.id] != nil
+    }
+
+    /// The sites named in one of his books, in his order, each with every place it is named there.
+    func places(in book: PausaniasBook) -> [(site: Site, citations: [String])] {
+        var found: [(site: Site, citations: [String])] = []
+        for passage in passages where passage.book == book {
+            for site in passage.sites.compactMap(site(id:)) {
+                if let index = found.firstIndex(where: { $0.site.id == site.id }) {
+                    found[index].citations.append(passage.citation)
+                } else {
+                    found.append((site, [passage.citation]))
+                }
+            }
+        }
+        return found
+    }
+
     /// Sites and features matching every word of the query, in list order.
     func search(_ query: String) -> [Site] {
         let words = Self.fold(query).split(separator: " ").map(String.init)
@@ -354,20 +429,22 @@ final class SiteStore {
         text.folding(options: [.caseInsensitive, .diacriticInsensitive, .widthInsensitive], locale: nil)
     }
 
-    private static func searchKeys(for sites: [Site]) -> [Site.ID: String] {
-        // Titles in both languages, whichever the app is showing: the English key, and Russian
+    private static func searchKeys(for sites: [Site], namedByPausanias: Set<Site.ID>) -> [Site.ID: String] {
+        // Titles in every language, whichever the app is showing: the English key, and the others
         // from the compiled catalogue.
-        let russian = Bundle.main.path(forResource: "ru", ofType: "lproj").flatMap(Bundle.init(path:))
-        func both(_ title: LocalizedStringResource) -> String {
-            let english = title.key
-            return english + " " + (russian?.localizedString(forKey: english, value: english, table: nil) ?? "")
+        let others = ["uk", "el"].compactMap { Bundle.main.path(forResource: $0, ofType: "lproj").flatMap(Bundle.init(path:)) }
+        func title(_ resource: LocalizedStringResource) -> String {
+            let english = resource.key
+            return ([english] + others.map { $0.localizedString(forKey: english, value: english, table: nil) }).joined(separator: " ")
         }
+        func all(_ name: LocalizedText) -> [String] { [name.en, name.uk, name.el] }
         let names = Dictionary(sites.map { ($0.id, $0.name) }, uniquingKeysWith: { first, _ in first })
         var keys: [Site.ID: String] = [:]
         for site in sites {
-            var parts = [site.name.ru, site.name.en, site.greekName ?? "", both(site.kind.title), both(site.period.title)]
-            parts.append(both(site.region?.title ?? "Argolid"))
-            if let parent = site.parent.flatMap({ names[$0] }) { parts += [parent.ru, parent.en] }
+            var parts = all(site.name) + [site.greekName ?? "", title(site.kind.title), title(site.period.title)]
+            parts.append(title(site.region?.title ?? "Argolid"))
+            if let parent = site.parent.flatMap({ names[$0] }) { parts += all(parent) }
+            if namedByPausanias.contains(site.id) { parts.append(title("Pausanias")) }
             keys[site.id] = fold(parts.joined(separator: " "))
         }
         return keys
@@ -415,10 +492,10 @@ final class SiteStore {
     }
 }
 
-/// Regions of Mycenaean Greece beyond the Argolid, in rough order from the Argolid outwards.
+/// Regions of the Aegean world beyond the Argolid, in rough order from the Argolid outwards.
 enum Region: String, Codable, CaseIterable, Identifiable {
     case corinthia, attica, saronic, boeotia, euboea, central, thessaly, epirus, ionian, achaea
-    case messenia, laconia, aegean, crete, anatolia
+    case messenia, laconia, cyclades, crete, aegean, anatolia
 
     var id: String { rawValue }
 
@@ -437,8 +514,9 @@ enum Region: String, Codable, CaseIterable, Identifiable {
         case .achaea: "Ach"
         case .messenia: "Mes"
         case .laconia: "Lac"
-        case .aegean: "Aeg"
+        case .cyclades: "Kyk"
         case .crete: "Cre"
+        case .aegean: "Aeg"
         case .anatolia: "Ana"
         }
     }
@@ -457,8 +535,9 @@ enum Region: String, Codable, CaseIterable, Identifiable {
         case .achaea: "Achaea and Elis"
         case .messenia: "Messenia"
         case .laconia: "Laconia and Mani"
-        case .aegean: "Aegean Islands"
+        case .cyclades: "Cyclades"
         case .crete: "Crete"
+        case .aegean: "Rhodes and Kythera"
         case .anatolia: "Western Anatolia"
         }
     }

@@ -2,9 +2,26 @@
   "sourceLanguage" : "en",
   "strings" : {
     "" : {},
-    " · " : {},
     "%@ and %lld more sites" : {
       "localizations" : {
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$@ και %2$lld ακόμη μνημείο"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%1$@ και %2$lld ακόμη μνημεία"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -23,31 +40,31 @@
             }
           }
         },
-        "ru" : {
+        "uk" : {
           "variations" : {
             "plural" : {
               "few" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%1$@ и ещё %2$lld памятника"
+                  "value" : "%1$@ і ще %2$lld пам’ятки"
                 }
               },
               "many" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%1$@ и ещё %2$lld памятников"
+                  "value" : "%1$@ і ще %2$lld пам’яток"
                 }
               },
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%1$@ и ещё %2$lld памятник"
+                  "value" : "%1$@ і ще %2$lld пам’ятка"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%1$@ и ещё %2$lld памятника"
+                  "value" : "%1$@ і ще %2$lld пам’ятки"
                 }
               }
             }
@@ -57,7 +74,13 @@
     },
     "%@ km" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ χλμ."
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ км"
@@ -65,19 +88,63 @@
         }
       }
     },
+    "%@ · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ · %2$@"
+          }
+        }
+      }
+    },
     "%@, been here" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@, был здесь"
+            "value" : "%@, έχω πάει"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, відвідано"
           }
         }
       }
     },
     "%lld" : {},
+    "%lld / %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld / %2$lld"
+          }
+        }
+      }
+    },
     "%lld exhibits" : {
       "localizations" : {
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld έκθεμα"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld εκθέματα"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -96,31 +163,31 @@
             }
           }
         },
-        "ru" : {
+        "uk" : {
           "variations" : {
             "plural" : {
               "few" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld экспоната"
+                  "value" : "%lld експонати"
                 }
               },
               "many" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld экспонатов"
+                  "value" : "%lld експонатів"
                 }
               },
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld экспонат"
+                  "value" : "%lld експонат"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld экспоната"
+                  "value" : "%lld експоната"
                 }
               }
             }
@@ -130,6 +197,24 @@
     },
     "%lld features" : {
       "localizations" : {
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld σημείο"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld σημεία"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -148,31 +233,31 @@
             }
           }
         },
-        "ru" : {
+        "uk" : {
           "variations" : {
             "plural" : {
               "few" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld объекта"
+                  "value" : "%lld об’єкти"
                 }
               },
               "many" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld объектов"
+                  "value" : "%lld об’єктів"
                 }
               },
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld объект"
+                  "value" : "%lld об’єкт"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld объекта"
+                  "value" : "%lld об’єкта"
                 }
               }
             }
@@ -182,7 +267,13 @@
     },
     "%lld m" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld μ."
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld м"
@@ -192,6 +283,24 @@
     },
     "%lld places" : {
       "localizations" : {
+        "el" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld μέρος"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld μέρη"
+                }
+              }
+            }
+          }
+        },
         "en" : {
           "variations" : {
             "plural" : {
@@ -210,31 +319,31 @@
             }
           }
         },
-        "ru" : {
+        "uk" : {
           "variations" : {
             "plural" : {
               "few" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld места"
+                  "value" : "%lld місця"
                 }
               },
               "many" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld мест"
+                  "value" : "%lld місць"
                 }
               },
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld место"
+                  "value" : "%lld місце"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "%lld места"
+                  "value" : "%lld місця"
                 }
               }
             }
@@ -242,149 +351,383 @@
         }
       }
     },
-    "1600–1100 BC" : {
+    "**Analytics and advertising.** None. The app uses no tracking, cookies or third-party SDKs." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "1600–1100 до н. э."
+            "value" : "**Ανάλυση και διαφήμιση.** Καμία. Η εφαρμογή δεν χρησιμοποιεί παρακολούθηση, cookies ή SDK τρίτων."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Аналітика та реклама.** Відсутні. Застосунок не використовує відстеження, файли cookie та сторонні SDK."
+          }
+        }
+      }
+    },
+    "**Directions and links.** The Directions button opens Google Maps or Apple Maps, and links to sources open in your browser; the privacy policies of those services apply there. Google Maps receives the coordinates of the places you ask directions to." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Οδηγίες και σύνδεσμοι.** Το κουμπί «Οδηγίες» ανοίγει τους Χάρτες Google ή Apple και οι σύνδεσμοι προς πηγές ανοίγουν στο πρόγραμμα περιήγησης· εκεί ισχύουν οι πολιτικές απορρήτου αυτών των υπηρεσιών. Οι Χάρτες Google λαμβάνουν τις συντεταγμένες των σημείων για τα οποία ζητάτε οδηγίες."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Маршрут і посилання.** Кнопка «Маршрут» відкриває Google Maps або Apple Maps, а посилання на джерела — браузер; там діють політики конфіденційності цих сервісів. Google Maps отримує координати місць, до яких ви прокладаєте маршрут."
+          }
+        }
+      }
+    },
+    "**Location.** If you tap the My Location button and allow access, the app shows your position on the map. Location is used only on the device and is never sent anywhere. You can turn access off in iOS Settings." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Τοποθεσία.** Αν πατήσετε το κουμπί της τοποθεσίας σας και επιτρέψετε την πρόσβαση, η εφαρμογή δείχνει τη θέση σας στον χάρτη. Η τοποθεσία χρησιμοποιείται μόνο στη συσκευή και δεν στέλνεται πουθενά. Μπορείτε να κλείσετε την πρόσβαση στις Ρυθμίσεις του iOS."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Геолокація.** Якщо натиснути кнопку «Моє місце» і дозволити доступ, застосунок покаже ваше місце на мапі. Координати використовуються лише на пристрої й нікуди не надсилаються. Доступ можна вимкнути в Параметрах iOS."
+          }
+        }
+      }
+    },
+    "**Maps.** Maps are provided by Apple MapKit; Apple's privacy policy applies when they load." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Χάρτες.** Οι χάρτες παρέχονται από το Apple MapKit· κατά τη φόρτωσή τους ισχύει η πολιτική απορρήτου της Apple."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Мапи.** Мапу надає Apple MapKit; під час її завантаження діє політика конфіденційності Apple."
+          }
+        }
+      }
+    },
+    "**My places and settings.** Your “Want to visit” and “Been here” marks, your folders, the chosen language and map layers are stored only on your device and are deleted with the app. They are included in your iPhone backup but are never available to the developer." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Τα μέρη μου και ρυθμίσεις.** Οι σημειώσεις «Θέλω να πάω» και «Έχω πάει», οι φάκελοί σας, η γλώσσα και τα επίπεδα του χάρτη αποθηκεύονται μόνο στη συσκευή σας και διαγράφονται μαζί με την εφαρμογή. Περιλαμβάνονται στο αντίγραφο ασφαλείας του iPhone, αλλά δεν είναι διαθέσιμα στον προγραμματιστή."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Мої місця та налаштування.** Позначки «Хочу відвідати» й «Відвідано», ваші папки, вибрана мова та шари мапи зберігаються лише на вашому пристрої й видаляються разом із застосунком. Вони потрапляють до резервної копії iPhone, але розробнику недоступні."
+          }
+        }
+      }
+    },
+    "**Questions.** Write to us through the project's issue tracker on GitHub." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Ερωτήσεις.** Γράψτε μας μέσω της σελίδας ζητημάτων του έργου στο GitHub."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Запитання.** Пишіть нам через трекер задач проєкту на GitHub."
+          }
+        }
+      }
+    },
+    "1389–1540, 1686–1715" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1389–1540, 1686–1715"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1389–1540, 1686–1715 рр."
+          }
+        }
+      }
+    },
+    "1600–1100 BC" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1600–1100 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1600–1100 до н. е."
           }
         }
       }
     },
     "2000–1600 BC" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "2000–1600 до н. э."
+            "value" : "2000–1600 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2000–1600 до н. е."
+          }
+        }
+      }
+    },
+    "2nd century AD" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2ος αι. μ.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "II ст. н. е."
+          }
+        }
+      }
+    },
+    "3100–1450 BC" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3100–1450 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3100–1450 до н. е."
           }
         }
       }
     },
     "3100–2000 BC" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3100–2000 до н. э."
+            "value" : "3100–2000 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3100–2000 до н. е."
+          }
+        }
+      }
+    },
+    "3200–1450 BC" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3200–1450 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3200–1450 до н. е."
           }
         }
       }
     },
     "323–31 BC" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "323–31 до н. э."
+            "value" : "323–31 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "323–31 до н. е."
           }
         }
       }
     },
     "480–323 BC" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "480–323 до н. э."
+            "value" : "480–323 π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "480–323 до н. е."
           }
         }
       }
     },
-    "A guide to Mycenaean Greece" : {
+    "AD 330–1212" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Путеводитель по микенской Греции"
+            "value" : "330–1212 μ.Χ."
           }
-        }
-      }
-    },
-    "AD 330–1715" : {
-      "localizations" : {
-        "ru" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "330–1715 гг."
+            "value" : "330–1212 рр."
           }
         }
       }
     },
     "About" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "О приложении"
+            "value" : "Πληροφορίες"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Про застосунок"
           }
         }
       }
     },
     "Ach" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ахе"
+            "value" : "Αχα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аха"
           }
         }
       }
     },
     "Achaea and Elis" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ахайя и Элида"
+            "value" : "Αχαΐα και Ηλεία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ахая та Еліда"
+          }
+        }
+      }
+    },
+    "Achaia" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αχαΐα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ахая"
           }
         }
       }
     },
     "Add sites with the folder button on their pages." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавляйте места кнопкой с папкой на их страницах."
+            "value" : "Προσθέστε μέρη με το κουμπί φακέλου στις σελίδες τους."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додавайте місця кнопкою з папкою на їхніх сторінках."
           }
         }
       }
     },
     "Add to folder" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Добавить в папку"
+            "value" : "Προσθήκη σε φάκελο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Додати до папки"
           }
         }
       }
     },
     "Aeg" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эге"
+            "value" : "Αιγ"
           }
-        }
-      }
-    },
-    "Aegean Islands" : {
-      "localizations" : {
-        "ru" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Острова Эгейского моря"
+            "value" : "Еге"
           }
         }
       }
     },
     "Agora" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αγορά"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Агора"
@@ -394,47 +737,77 @@
     },
     "All periods" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Все эпохи"
+            "value" : "Όλες οι εποχές"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Усі епохи"
           }
         }
       }
     },
     "All sites" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Все места"
+            "value" : "Όλα τα μέρη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Усі місця"
           }
         }
       }
     },
     "All year" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Круглый год"
+            "value" : "Όλο τον χρόνο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цілий рік"
           }
         }
       }
     },
-    "Allow Wanax to use your location in Settings to see where you are among the sites." : {
+    "Allow WANAX to use your location in Settings to see where you are among the sites." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите приложению «Ванакт» доступ к геопозиции в Настройках, чтобы видеть себя среди памятников."
+            "value" : "Επιτρέψτε στο WANAX να χρησιμοποιεί την τοποθεσία σας στις Ρυθμίσεις, για να βλέπετε πού βρίσκεστε ανάμεσα στα μνημεία."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дозвольте застосунку WANAX доступ до геопозиції в Параметрах, щоб бачити себе серед пам’яток."
           }
         }
       }
     },
     "Ana" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ανα"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ана"
@@ -444,47 +817,77 @@
     },
     "Apple Maps" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Картах Apple"
+            "value" : "Χάρτες Apple"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Maps"
           }
         }
       }
     },
-    "Archaeological guide" : {
+    "Arcadia" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Археологический путеводитель"
+            "value" : "Αρκαδία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аркадія"
           }
         }
       }
     },
     "Argive plain" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Аргосская равнина"
+            "value" : "Αργολική πεδιάδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аргоська рівнина"
           }
         }
       }
     },
     "Argolid" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Арголида"
+            "value" : "Αργολίδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Арголіда"
           }
         }
       }
     },
     "Att" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αττ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Атт"
@@ -494,7 +897,13 @@
     },
     "Attica" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αττική"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Аттика"
@@ -504,37 +913,61 @@
     },
     "Basilica" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Базилика"
+            "value" : "Βασιλική"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Базиліка"
           }
         }
       }
     },
     "Been here" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Был здесь"
+            "value" : "Έχω πάει"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відвідано"
           }
         }
       }
     },
     "Been here on %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Был здесь %@"
+            "value" : "Επίσκεψη: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відвідано %@"
           }
         }
       }
     },
     "Boe" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βοι"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Бео"
@@ -544,127 +977,253 @@
     },
     "Boeotia" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Беотия"
+            "value" : "Βοιωτία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Беотія"
           }
         }
       }
     },
     "Bridge" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Мост"
+            "value" : "Γέφυρα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Міст"
+          }
+        }
+      }
+    },
+    "Burial ground" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τόπος ταφής"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Місце поховань"
+          }
+        }
+      }
+    },
+    "By appointment" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κατόπιν συνεννόησης"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "За домовленістю"
           }
         }
       }
     },
     "Byz" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Виз"
+            "value" : "Βυζ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Віз"
           }
         }
       }
     },
-    "Byzantine and Venetian sites are marked with the chi-rho, the early Christian monogram of Christ." : {
+    "Byzantine sites are marked with the chi-rho, the early Christian monogram of Christ, and the Venetian fortresses with the winged lion of Saint Mark, the emblem of Venice." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Византийские и венецианские памятники обозначены хрисмоном — раннехристианской монограммой Христа."
+            "value" : "Τα βυζαντινά μνημεία σημειώνονται με το χριστόγραμμα, το παλαιοχριστιανικό μονόγραμμα του Χριστού, και τα ενετικά κάστρα με τον φτερωτό λέοντα του Αγίου Μάρκου, έμβλημα της Βενετίας."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Візантійські пам’ятки позначено хризмою, ранньохристиянською монограмою Христа, а венеційські фортеці крилатим левом святого Марка, емблемою Венеції."
           }
         }
       }
     },
-    "Byzantium and Venice" : {
+    "Byzantium" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Византия и Венеция"
+            "value" : "Βυζάντιο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Візантія"
           }
         }
       }
     },
     "Cancel" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отмена"
+            "value" : "Ακύρωση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скасувати"
           }
         }
       }
     },
     "Castle" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Крепость"
+            "value" : "Κάστρο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фортеця"
+          }
+        }
+      }
+    },
+    "Cemetery" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Νεκροταφείο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Некрополь"
           }
         }
       }
     },
     "Chamber tombs" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Камерные гробницы"
+            "value" : "Θαλαμωτοί τάφοι"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Камерні гробниці"
           }
         }
       }
     },
     "Chariot" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Колесница"
+            "value" : "Άρμα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Колісниця"
           }
         }
       }
     },
     "Chronology" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Хронология"
+            "value" : "Χρονολόγιο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хронологія"
           }
         }
       }
     },
     "Church" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Церковь"
+            "value" : "Ναός"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Церква"
           }
         }
       }
     },
     "Circle" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Круг"
+            "value" : "Κύκλος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коло"
           }
         }
       }
     },
     "Citadel" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ακρόπολη"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Цитадель"
@@ -674,17 +1233,29 @@
     },
     "City" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Город"
+            "value" : "Πόλη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Місто"
           }
         }
       }
     },
     "Cl" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κλ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Кл"
@@ -694,47 +1265,93 @@
     },
     "Classical" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Классика"
+            "value" : "Κλασική"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Класика"
+          }
+        }
+      }
+    },
+    "Closed" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κλειστό"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зачинено"
           }
         }
       }
     },
     "Closed now · today %@–%@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сейчас закрыто · сегодня %1$@–%2$@"
+            "value" : "Κλειστό τώρα · σήμερα %1$@–%2$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зараз зачинено · сьогодні %1$@–%2$@"
           }
         }
       }
     },
     "Closed on %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выходной: %@"
+            "value" : "Κλειστά: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вихідний: %@"
           }
         }
       }
     },
     "Closed today" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сегодня закрыто"
+            "value" : "Κλειστό σήμερα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сьогодні зачинено"
           }
         }
       }
     },
     "Cor" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κορ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Кор"
@@ -742,19 +1359,47 @@
         }
       }
     },
-    "Corinthia" : {
+    "Corinth and the Argolid" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Коринфия"
+            "value" : "Κόρινθος και Αργολίδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коринф і Арголіда"
+          }
+        }
+      }
+    },
+    "Corinthia" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κορινθία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коринфія"
           }
         }
       }
     },
     "Cre" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κρη"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Кри"
@@ -764,17 +1409,29 @@
     },
     "Create" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создать"
+            "value" : "Δημιουργία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Створити"
           }
         }
       }
     },
     "Crete" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κρήτη"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Крит"
@@ -782,69 +1439,143 @@
         }
       }
     },
-    "Dam" : {
+    "Cyc" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Плотина"
+            "value" : "Κυκ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кік"
           }
         }
       }
     },
-    "Dashed: Mycenaean road, reconstructed. Only its bridges and culverts survive; they are marked as points." : {
+    "Cyclades" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пунктир — микенская дорога, реконструкция трассы. Сохранились только мосты и водопропуски; они отмечены точками."
+            "value" : "Κυκλάδες"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кіклади"
+          }
+        }
+      }
+    },
+    "Cycladic" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κυκλαδική"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кікладська доба"
+          }
+        }
+      }
+    },
+    "Dam" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φράγμα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гребля"
           }
         }
       }
     },
     "Data" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Данные"
+            "value" : "Δεδομένα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дані"
           }
         }
       }
     },
     "Day routes" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Маршруты на день"
+            "value" : "Ημερήσιες διαδρομές"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Маршрути на день"
           }
         }
       }
     },
     "Delete folder" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удалить папку"
+            "value" : "Διαγραφή φακέλου"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видалити папку"
           }
         }
       }
     },
     "Delete this folder? The places stay in the guide." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Удалить папку? Места останутся в путеводителе."
+            "value" : "Διαγραφή του φακέλου; Τα μέρη μένουν στον οδηγό."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видалити папку? Місця залишаться в путівнику."
           }
         }
       }
     },
     "Directions" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οδηγίες"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Маршрут"
@@ -854,7 +1585,13 @@
     },
     "Dome" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Θόλος"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Купол"
@@ -864,7 +1601,13 @@
     },
     "Done" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τέλος"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Готово"
@@ -874,27 +1617,29 @@
     },
     "Door" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дверь"
+            "value" : "Θύρα"
           }
-        }
-      }
-    },
-    "Dotted: shoreline of about 1250 BC, an approximate reconstruction." : {
-      "localizations" : {
-        "ru" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Точки — береговая линия около 1250 г. до н. э., приблизительная реконструкция."
+            "value" : "Двері"
           }
         }
       }
     },
     "EB" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ΠΕΧ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "РБ"
@@ -904,117 +1649,221 @@
     },
     "Each kind of site is marked with a sign of Linear B, the syllabic script of the Mycenaean palaces in the 14th–13th centuries BC. The sign is the first syllable of the Greek word for the place; where the tablets record the Mycenaean word itself, it is given. The helmet and the chariot are ideograms." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каждый тип памятника обозначен знаком линейного письма Б — слогового письма микенских дворцов XIV–XIII вв. до н. э. Знак — первый слог греческого слова, которым называют это место; если в табличках записано само микенское слово, оно приведено. Шлем и колесница — идеограммы."
+            "value" : "Κάθε είδος μνημείου σημειώνεται με ένα σημείο της Γραμμικής Β, της συλλαβικής γραφής των μυκηναϊκών ανακτόρων του 14ου–13ου αι. π.Χ. Το σημείο είναι η πρώτη συλλαβή της ελληνικής λέξης για το μέρος· όπου οι πινακίδες σώζουν την ίδια τη μυκηναϊκή λέξη, αυτή παρατίθεται. Το κράνος και το άρμα είναι ιδεογράμματα."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кожен тип пам’ятки позначено знаком лінійного письма Б — складового письма мікенських палаців XIV–XIII ст. до н. е. Знак — перший склад грецького слова, яким називають це місце; якщо в табличках записано саме мікенське слово, його наведено. Шолом і колісниця — ідеограми."
           }
         }
       }
     },
     "Early Bronze Age" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ранний бронзовый век"
+            "value" : "Πρώιμη Εποχή του Χαλκού"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ранній бронзовий вік"
+          }
+        }
+      }
+    },
+    "Elis" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ηλεία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Еліда"
           }
         }
       }
     },
     "Embankment" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Насыпь"
+            "value" : "Ανάχωμα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Насип"
+          }
+        }
+      }
+    },
+    "English translation by J. G. Frazer, 1898" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αγγλική μετάφραση του J. G. Frazer, 1898"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Англійський переклад Дж. Дж. Фрейзера, 1898"
           }
         }
       }
     },
     "Epi" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эпи"
+            "value" : "Ηπε"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Епі"
           }
         }
       }
     },
     "Epirus" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эпир"
+            "value" : "Ήπειρος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Епір"
           }
         }
       }
     },
     "Eub" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эвб"
+            "value" : "Ευβ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Евб"
           }
         }
       }
     },
     "Euboea" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эвбея"
+            "value" : "Εύβοια"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Евбея"
           }
         }
       }
     },
     "Exhibit guide" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Путеводитель по экспонатам"
+            "value" : "Οδηγός εκθεμάτων"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путівник експонатами"
           }
         }
       }
     },
     "Exhibits" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Экспонаты"
+            "value" : "Εκθέματα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Експонати"
           }
         }
       }
     },
     "Finds in museums" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Находки в музеях"
+            "value" : "Ευρήματα σε μουσεία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знахідки в музеях"
           }
         }
       }
     },
     "Folder name" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Название папки"
+            "value" : "Όνομα φακέλου"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назва папки"
           }
         }
       }
     },
     "Folders" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φάκελοι"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Папки"
@@ -1024,67 +1873,109 @@
     },
     "Fonts" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Шрифты"
+            "value" : "Γραμματοσειρές"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шрифти"
           }
         }
       }
     },
     "Fortification" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Укрепление"
+            "value" : "Οχύρωση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Укріплення"
           }
         }
       }
     },
     "Found: %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Найдено: %@"
+            "value" : "Εύρεση: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знайдено: %@"
           }
         }
       }
     },
     "Free admission" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вход бесплатный"
+            "value" : "Ελεύθερη είσοδος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вхід безкоштовний"
           }
         }
       }
     },
     "Free entry: %@." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Бесплатный вход: %@."
+            "value" : "Ελεύθερη είσοδος: %@."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Безкоштовний вхід: %@."
           }
         }
       }
     },
     "Full %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Полный %@"
+            "value" : "Ολόκληρο %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повний %@"
           }
         }
       }
     },
     "Gallery" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σήραγγα"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Галерея"
@@ -1094,167 +1985,397 @@
     },
     "Gate" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ворота"
+            "value" : "Πύλη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Брама"
           }
         }
       }
     },
     "Gathering" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Собрание"
+            "value" : "Συνάθροιση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зібрання"
           }
         }
       }
     },
     "Glossary" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Глоссарий"
+            "value" : "Γλωσσάρι"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Глосарій"
+          }
+        }
+      }
+    },
+    "Goes to the quotation on this page" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μεταβαίνει στο παράθεμα σε αυτή τη σελίδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переходить до цитати на цій сторінці"
+          }
+        }
+      }
+    },
+    "Google Maps" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χάρτες Google"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Google Maps"
           }
         }
       }
     },
     "Google Maps takes the first %lld places." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Google Maps возьмёт первые %lld мест."
+            "value" : "Οι Χάρτες Google παίρνουν τα πρώτα %lld μέρη."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Google Maps візьме перші %lld місць."
           }
         }
       }
     },
     "Grave circle" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Круг могил"
+            "value" : "Ταφικός κύκλος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коло могил"
+          }
+        }
+      }
+    },
+    "Greek text edited by F. Spiro (Leipzig, 1903), after the Perseus Digital Library. English translation by J. G. Frazer (London, 1898), after the copy at the Internet Archive. Both are in the public domain." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το ελληνικό κείμενο στην έκδοση του F. Spiro (Λιψία, 1903) από την Perseus Digital Library. Η αγγλική μετάφραση του J. G. Frazer (Λονδίνο, 1898) από το αντίτυπο του Internet Archive. Και τα δύο είναι κοινό κτήμα."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Грецький текст у виданні Ф. Спіро (Лейпциг, 1903) за Perseus Digital Library. Англійський переклад Дж. Дж. Фрейзера (Лондон, 1898) за копією в Internet Archive. Обидва є суспільним надбанням."
+          }
+        }
+      }
+    },
+    "Greek text on Perseus" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Το αρχαίο κείμενο στο Perseus"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Грецький текст на Perseus"
           }
         }
       }
     },
     "Guide" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Путеводитель"
+            "value" : "Οδηγός"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путівник"
           }
         }
       }
     },
     "Hel" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эл"
+            "value" : "Ελλ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ел"
           }
         }
       }
     },
     "Hellenic Heritage, checked %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hellenic Heritage, проверено %@"
+            "value" : "Hellenic Heritage, έλεγχος %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hellenic Heritage, перевірено %@"
           }
         }
       }
     },
     "Hellenistic" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эллинизм"
+            "value" : "Ελληνιστική"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Еллінізм"
           }
         }
       }
     },
     "Helmet" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Шлем"
+            "value" : "Κράνος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шолом"
+          }
+        }
+      }
+    },
+    "Hollow" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σπηλιά"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Печера"
           }
         }
       }
     },
     "Hours and prices can change; check before you go." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Часы и цены могут меняться — уточняйте перед поездкой."
+            "value" : "Οι ώρες και οι τιμές μπορεί να αλλάξουν· ελέγξτε πριν πάτε."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Години й ціни можуть змінюватися — уточнюйте перед поїздкою."
           }
         }
       }
     },
     "House" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дом"
+            "value" : "Οίκος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дім"
+          }
+        }
+      }
+    },
+    "Household" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οίκος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дім, господарство"
+          }
+        }
+      }
+    },
+    "In Pausanias’s words" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Με τα λόγια του Παυσανία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Словами Павсанія"
           }
         }
       }
     },
     "Includes: %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В билет входит: %@"
+            "value" : "Περιλαμβάνει: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "До квитка входить: %@"
           }
         }
       }
     },
     "Ion" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ион"
+            "value" : "Ιον"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Іон"
           }
         }
       }
     },
     "Ionian Islands" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ионические острова"
+            "value" : "Ιόνια Νησιά"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Іонічні острови"
           }
         }
       }
     },
     "King" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Царь"
+            "value" : "Βασιλιάς"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цар"
+          }
+        }
+      }
+    },
+    "Kyk" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κυκ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кік"
           }
         }
       }
     },
     "Lac" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λακ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Лак"
@@ -1262,99 +2383,175 @@
         }
       }
     },
-    "Laconia and Mani" : {
+    "Laconia" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Лакония и Мани"
+            "value" : "Λακωνία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лаконія"
+          }
+        }
+      }
+    },
+    "Laconia and Mani" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λακωνία και Μάνη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лаконія та Мані"
           }
         }
       }
     },
     "Language" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Язык"
+            "value" : "Γλώσσα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мова"
           }
         }
       }
     },
     "Last entry %lld minutes before closing. Closed on %@." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вход — не позднее чем за %1$lld минут до закрытия. Закрыто: %2$@."
+            "value" : "Τελευταία είσοδος %1$lld λεπτά πριν το κλείσιμο. Κλειστά: %2$@."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Останній вхід — за %1$lld хвилин до закриття. Зачинено: %2$@."
           }
         }
       }
     },
     "Linear B" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Линейное письмо Б"
+            "value" : "Γραμμική Β"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лінійне письмо Б"
           }
         }
       }
     },
     "Linear B signs and the app icon. © Google. SIL Open Font License 1.1." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Знаки линейного письма Б и иконка приложения. © Google. Лицензия SIL Open Font License 1.1."
+            "value" : "Σημεία της Γραμμικής Β και το εικονίδιο της εφαρμογής. © Google. Άδεια SIL Open Font License 1.1."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знаки лінійного письма Б та іконка застосунку. © Google. Ліцензія SIL Open Font License 1.1."
           }
         }
       }
     },
     "Linear B was written from left to right in about 90 syllabic signs and many ideograms. Each sign has a Bennett number (B008) and a sound value (a). The script recorded an early form of Greek; Michael Ventris deciphered it in 1952." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Линейное письмо Б писали слева направо примерно девяноста слоговыми знаками и множеством идеограмм. У каждого знака есть номер по Беннетту (B008) и звуковое значение (a). Им записывали раннюю форму греческого языка; письмо расшифровал Майкл Вентрис в 1952 году."
+            "value" : "Η Γραμμική Β γραφόταν από αριστερά προς τα δεξιά με περίπου 90 συλλαβικά σημεία και πολλά ιδεογράμματα. Κάθε σημείο έχει αριθμό κατά Bennett (B008) και φωνητική αξία (a). Η γραφή απέδιδε πρώιμη μορφή της ελληνικής· την αποκρυπτογράφησε ο Michael Ventris το 1952."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лінійним письмом Б писали зліва направо приблизно дев’яноста складовими знаками та багатьма ідеограмами. Кожен знак має номер за Беннеттом (B008) і звукове значення (a). Ним записували ранню форму грецької мови; письмо розшифрував Майкл Вентріс 1952 року."
           }
         }
       }
     },
-    "Lines on the map" : {
+    "Lion of Saint Mark" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Линии на карте"
+            "value" : "Λέων του Αγίου Μάρκου"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лев святого Марка"
           }
         }
       }
     },
     "Literature" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Литература"
+            "value" : "Βιβλιογραφία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Література"
           }
         }
       }
     },
     "Location is off" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Геолокация выключена"
+            "value" : "Η τοποθεσία είναι κλειστή"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Геолокацію вимкнено"
           }
         }
       }
     },
     "MB" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ΜΕΧ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "СБ"
@@ -1362,49 +2559,111 @@
         }
       }
     },
-    "Make a folder for a trip or a theme, such as “Peloponnese in June” or “Tholoi”." : {
+    "Mainland Greece" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создайте папку для поездки или темы, например «Пелопоннес, июнь» или «Толосы»."
+            "value" : "Ηπειρωτική Ελλάδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Материкова Греція"
+          }
+        }
+      }
+    },
+    "Make a folder for a trip or a theme, such as “Peloponnese in June” or “Tholoi”." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φτιάξτε φάκελο για ένα ταξίδι ή ένα θέμα, όπως «Πελοπόννησος, Ιούνιος» ή «Θολωτοί τάφοι»."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Створіть папку для поїздки чи теми, наприклад «Пелопоннес, червень» або «Толоси»."
           }
         }
       }
     },
     "Map" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Карта"
+            "value" : "Χάρτης"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мапа"
           }
         }
       }
     },
     "Map layers" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Слои карты"
+            "value" : "Επίπεδα χάρτη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шари мапи"
           }
         }
       }
     },
     "Map tiles and directions © Apple and its data providers." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Картография и маршруты © Apple и её поставщики данных."
+            "value" : "Χάρτες και οδηγίες © Apple και οι πάροχοι δεδομένων της."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Картографія та маршрути © Apple і її постачальники даних."
+          }
+        }
+      }
+    },
+    "Mentioned by Pausanias" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μνεία στον Παυσανία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Згадано Павсанієм"
           }
         }
       }
     },
     "Mes" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μεσ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Мес"
@@ -1414,37 +2673,93 @@
     },
     "Messenia" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Мессения"
+            "value" : "Μεσσηνία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мессенія"
           }
         }
       }
     },
     "Middle Bronze Age" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Средний бронзовый век"
+            "value" : "Μέση Εποχή του Χαλκού"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Середній бронзовий вік"
+          }
+        }
+      }
+    },
+    "Min" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μιν"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мін"
+          }
+        }
+      }
+    },
+    "Minoan" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μινωική"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мінойська доба"
           }
         }
       }
     },
     "Monastery" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Монастырь"
+            "value" : "Μονή"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Монастир"
           }
         }
       }
     },
     "Mus" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μου"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Муз"
@@ -1454,7 +2769,13 @@
     },
     "Museum" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μουσείο"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Музей"
@@ -1464,7 +2785,13 @@
     },
     "Museum: %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μουσείο: %@"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Музей: %@"
@@ -1474,237 +2801,381 @@
     },
     "Museums" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Музеи"
+            "value" : "Μουσεία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музеї"
           }
         }
       }
     },
     "My places" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Мои места"
+            "value" : "Τα μέρη μου"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мої місця"
           }
         }
       }
     },
     "Myc" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Мик"
+            "value" : "Μυκ"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мік"
           }
         }
       }
     },
     "Mycenaean" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Микенская эпоха"
+            "value" : "Μυκηναϊκή"
           }
-        }
-      }
-    },
-    "Mycenaean Greece" : {
-      "localizations" : {
-        "ru" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Микенская Греция"
-          }
-        }
-      }
-    },
-    "Mycenaean roads" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Микенские дороги"
+            "value" : "Мікенська доба"
           }
         }
       }
     },
     "Name, type or region" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Название, тип или регион"
+            "value" : "Όνομα, είδος ή περιοχή"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Назва, тип або регіон"
           }
         }
       }
     },
     "New folder" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Новая папка"
+            "value" : "Νέος φάκελος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нова папка"
           }
         }
       }
     },
     "No connection. The map may not load; texts and photos work offline." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нет сети. Карта может не загрузиться; тексты и фото доступны без интернета."
+            "value" : "Χωρίς σύνδεση. Ο χάρτης ίσως δεν φορτώσει· τα κείμενα και οι φωτογραφίες λειτουργούν χωρίς δίκτυο."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Немає мережі. Мапа може не завантажитися; тексти й фото доступні без інтернету."
           }
         }
       }
     },
     "No folders yet" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Папок пока нет"
+            "value" : "Κανένας φάκελος ακόμη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папок поки немає"
           }
         }
       }
     },
     "No visits yet" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пока нет посещённых мест"
+            "value" : "Καμία επίσκεψη ακόμη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відвіданих місць поки немає"
           }
         }
       }
     },
     "Not visited yet" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ещё не был"
+            "value" : "Δεν έχω πάει ακόμη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ще не відвідано"
           }
         }
       }
     },
     "Nothing saved yet" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пока ничего не сохранено"
+            "value" : "Τίποτα αποθηκευμένο ακόμη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поки нічого не збережено"
           }
         }
       }
     },
     "On site" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На месте"
+            "value" : "Στον χώρο"
           }
-        }
-      }
-    },
-    "On the map" : {
-      "localizations" : {
-        "ru" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На карте"
+            "value" : "На місці"
           }
         }
       }
     },
     "Open Settings" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открыть Настройки"
+            "value" : "Άνοιγμα Ρυθμίσεων"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відкрити Параметри"
           }
         }
       }
     },
     "Open directions in" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открыть маршрут в"
+            "value" : "Άνοιγμα οδηγιών σε"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відкрити маршрут у"
           }
         }
       }
     },
     "Open until %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открыто до %@"
+            "value" : "Ανοιχτό έως τις %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відчинено до %@"
           }
         }
       }
     },
     "Opening hours" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Часы работы"
+            "value" : "Ώρες λειτουργίας"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Години роботи"
           }
         }
       }
     },
     "Opens a free copy of this source" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открывает бесплатную копию источника"
+            "value" : "Ανοίγει δωρεάν αντίγραφο αυτής της πηγής"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відкриває безкоштовну копію джерела"
           }
         }
       }
     },
     "Opens the photo page on Wikimedia Commons" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открывает страницу фото на Викискладе"
+            "value" : "Ανοίγει τη σελίδα της φωτογραφίας στα Wikimedia Commons"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відкриває сторінку фото на Вікісховищі"
           }
         }
       }
     },
     "Opens today at %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Откроется сегодня в %@"
+            "value" : "Ανοίγει σήμερα στις %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відчиниться сьогодні о %@"
           }
         }
       }
     },
     "Palace" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Дворец"
+            "value" : "Ανάκτορο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Палац"
+          }
+        }
+      }
+    },
+    "Pausanias" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παυσανίας"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Павсаній"
+          }
+        }
+      }
+    },
+    "Pausanias travelled through Greece in the 2nd century AD and described it in ten books. These are the places of this guide that he names, in the order of his books. Each page quotes him in Greek and in the English translation of J. G. Frazer, with links to both." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ο Παυσανίας ταξίδεψε στην Ελλάδα τον 2ο αι. μ.Χ. και την περιέγραψε σε δέκα βιβλία. Εδώ είναι οι τόποι αυτού του οδηγού που αναφέρει, με τη σειρά των βιβλίων του. Κάθε σελίδα δίνει το χωρίο στα αρχαία ελληνικά. Ελεύθερη νεοελληνική μετάφραση δεν βρέθηκε, γι’ αυτό υπάρχει σύνδεσμος προς την αγγλική."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Павсаній подорожував Грецією у II ст. н. е. й описав її в десяти книгах. Тут зібрано місця з цього путівника, які він називає, у порядку його книг. На сторінці кожного місця є уривок давньогрецькою. Академічного українського перекладу знайти не вдалося, тому поруч стоїть посилання на англійський."
+          }
+        }
+      }
+    },
+    "Pausanias, Description of Greece %@" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Παυσανίας, «Ελλάδος Περιήγησις» %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Павсаній, «Опис Еллади» %@"
           }
         }
       }
     },
     "Pho" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φωκ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Фок"
@@ -1712,29 +3183,63 @@
         }
       }
     },
-    "Phocis, Locris and Phthiotis" : {
+    "Phocis" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фокида, Локрида и Фтиотида"
+            "value" : "Φωκίδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фокіда"
           }
         }
       }
     },
-    "Photo: %@" : {
+    "Phocis, Locris and Phthiotis" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фото: %@"
+            "value" : "Φωκίδα, Λοκρίδα και Φθιώτιδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фокіда, Локрида та Фтіотида"
+          }
+        }
+      }
+    },
+    "Photo by the app’s author" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φωτογραφία του δημιουργού της εφαρμογής"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фото автора застосунку"
           }
         }
       }
     },
     "Photo: %@ · %@, converted to black and white" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Φωτογραφία: %1$@ · %2$@, μετατροπή σε ασπρόμαυρο"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Фото: %1$@ · %2$@, переведено в ч/б"
@@ -1744,27 +3249,45 @@
     },
     "Photos" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фотографии"
+            "value" : "Φωτογραφίες"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фотографії"
           }
         }
       }
     },
-    "Photos come from Wikimedia Commons under CC0, CC BY or CC BY-SA, shown in black and white. The author, licence and a link to the original are given under each photo." : {
+    "Photos marked as the app author’s were taken for this guide. The others come from Wikimedia Commons under CC0, CC BY or CC BY-SA, with the author, licence and a link to the original under each photo. All are shown in black and white." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фотографии взяты с Wikimedia Commons по лицензиям CC0, CC BY или CC BY-SA и показаны в чёрно-белом виде. Автор, лицензия и ссылка на оригинал указаны под каждым снимком."
+            "value" : "Οι φωτογραφίες του δημιουργού της εφαρμογής έγιναν για αυτόν τον οδηγό. Οι υπόλοιπες προέρχονται από τα Wikimedia Commons με άδειες CC0, CC BY ή CC BY-SA, και κάτω από καθεμία δίνονται ο δημιουργός, η άδεια και σύνδεσμος προς το πρωτότυπο. Όλες εμφανίζονται ασπρόμαυρες."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знімки з підписом «Фото автора застосунку» зроблено для цього путівника. Решту взято з Wikimedia Commons за ліцензіями CC0, CC BY або CC BY-SA, а автора, ліцензію та посилання на оригінал указано під кожним знімком. Усі показано в чорно-білому вигляді."
           }
         }
       }
     },
     "Plan" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κάτοψη"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "План"
@@ -1774,97 +3297,189 @@
     },
     "Privacy policy" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Политика конфиденциальности"
+            "value" : "Πολιτική απορρήτου"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Політика конфіденційності"
           }
         }
       }
     },
     "Pyramid" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Пирамида"
+            "value" : "Πυραμίδα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Піраміда"
           }
         }
       }
     },
     "Read online" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Читать онлайн"
+            "value" : "Ανάγνωση online"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Читати онлайн"
           }
         }
       }
     },
     "Reference" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Справка"
+            "value" : "Αναφορά"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Довідка"
           }
         }
       }
     },
     "Remove" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Убрать"
+            "value" : "Αφαίρεση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прибрати"
           }
         }
       }
     },
     "Rename" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Переименовать"
+            "value" : "Μετονομασία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перейменувати"
           }
         }
       }
     },
     "Report an error" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сообщить об ошибке"
+            "value" : "Αναφορά λάθους"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повідомити про помилку"
+          }
+        }
+      }
+    },
+    "Rhodes and Kythera" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ρόδος και Κύθηρα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Родос і Кітера"
           }
         }
       }
     },
     "Route in Google Maps" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Маршрут в Google Maps"
+            "value" : "Διαδρομή στους Χάρτες Google"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Маршрут у Google Maps"
+          }
+        }
+      }
+    },
+    "Sacred cave" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ιερό σπήλαιο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Священна печера"
           }
         }
       }
     },
     "Sacred place" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Святыня"
+            "value" : "Ιερός τόπος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Святе місце"
           }
         }
       }
     },
     "Sanctuary" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ιερό"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Святилище"
@@ -1874,7 +3489,13 @@
     },
     "Sar" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σαρ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сар"
@@ -1884,167 +3505,269 @@
     },
     "Saronic Gulf" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Саронический залив"
+            "value" : "Σαρωνικός κόλπος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Саронічна затока"
           }
         }
       }
     },
     "Save" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сохранить"
+            "value" : "Αποθήκευση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зберегти"
           }
         }
       }
     },
-    "Search sites" : {
+    "See on the map" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поиск мест"
+            "value" : "Εμφάνιση στον χάρτη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати на мапі"
           }
         }
       }
     },
     "Settlement" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поселение"
+            "value" : "Οικισμός"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поселення"
           }
         }
       }
     },
     "Share" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Поделиться"
+            "value" : "Κοινοποίηση"
           }
-        }
-      }
-    },
-    "Shoreline about 1250 BC" : {
-      "localizations" : {
-        "ru" : {
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Берег около 1250 г. до н. э."
+            "value" : "Поділитися"
           }
         }
       }
     },
     "Show in Apple Maps" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Показать в Картах Apple"
+            "value" : "Εμφάνιση στους Χάρτες Apple"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати в Apple Maps"
+          }
+        }
+      }
+    },
+    "Show in the list" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Εμφάνιση στη λίστα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показувати у списку"
           }
         }
       }
     },
     "Show my location" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Показать моё местоположение"
+            "value" : "Εμφάνιση της θέσης μου"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показати моє місце"
           }
         }
       }
     },
     "Show on the map" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Показывать на карте"
+            "value" : "Εμφάνιση στον χάρτη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показувати на мапі"
           }
         }
       }
     },
     "Signs on the map" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Знаки на карте"
+            "value" : "Σημεία στον χάρτη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Знаки на мапі"
           }
         }
       }
     },
     "Site coordinates from Wikidata (CC0)." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Координаты памятников — Wikidata (CC0)."
+            "value" : "Συντεταγμένες των μνημείων από τα Wikidata (CC0)."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Координати пам’яток — Wikidata (CC0)."
           }
         }
       }
     },
     "Sites" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Памятники"
+            "value" : "Μνημεία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пам’ятки"
           }
         }
       }
     },
     "Sources and licences" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Источники и лицензии"
+            "value" : "Πηγές και άδειες"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Джерела та ліцензії"
           }
         }
       }
     },
     "Stadium" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Стадион"
+            "value" : "Στάδιο"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стадіон"
           }
         }
       }
     },
     "Tap “Been here” on a site’s page when you visit it." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нажмите «Был здесь» на странице памятника, когда побываете там."
+            "value" : "Πατήστε «Έχω πάει» στη σελίδα ενός μνημείου όταν το επισκεφθείτε."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Натисніть «Відвідано» на сторінці пам’ятки, коли побуваєте там."
           }
         }
       }
     },
     "Tap “Want to visit” on a site’s page." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нажмите «Хочу посетить» на странице памятника."
+            "value" : "Πατήστε «Θέλω να πάω» στη σελίδα ενός μνημείου."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Натисніть «Хочу відвідати» на сторінці пам’ятки."
           }
         }
       }
     },
     "Temple" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ναός"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Храм"
@@ -2052,9 +3775,47 @@
         }
       }
     },
+    "Terms of use" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όροι χρήσης"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Умови користування"
+          }
+        }
+      }
+    },
+    "Texts" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κείμενα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тексти"
+          }
+        }
+      }
+    },
     "The" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Θεσ"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Фес"
@@ -2064,27 +3825,61 @@
     },
     "The guide could not load" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не удалось загрузить путеводитель"
+            "value" : "Ο οδηγός δεν φορτώθηκε"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не вдалося завантажити путівник"
           }
         }
       }
     },
-    "The plain outline and the shoreline of about 1250 BC are derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data." : {
+    "The outline of the Argive plain is derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Контур равнины и береговая линия около 1250 г. до н. э. построены по Copernicus WorldDEM-30 © DLR e.V. 2010–2014 и © Airbus Defence and Space GmbH 2014–2018, предоставлено в рамках COPERNICUS Европейским союзом и ЕКА; все права защищены. Организации, отвечающие за программу Copernicus, не несут ответственности за любое использование данных."
+            "value" : "Το περίγραμμα της αργολικής πεδιάδας βασίζεται στο Copernicus WorldDEM-30 © DLR e.V. 2010–2014 και © Airbus Defence and Space GmbH 2014–2018, που παρέχεται στο πλαίσιο του COPERNICUS από την Ευρωπαϊκή Ένωση και τον ESA· με επιφύλαξη παντός δικαιώματος. Οι οργανισμοί που είναι υπεύθυνοι για το πρόγραμμα Copernicus δεν φέρουν ευθύνη για οποιαδήποτε χρήση των δεδομένων."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Контур Аргоської рівнини побудовано за Copernicus WorldDEM-30 © DLR e.V. 2010–2014 та © Airbus Defence and Space GmbH 2014–2018, надано в межах COPERNICUS Європейським Союзом і ЄКА; усі права захищено. Організації, що відповідають за програму Copernicus, не несуть відповідальності за будь-яке використання даних."
+          }
+        }
+      }
+    },
+    "The policy on the web" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η πολιτική στον ιστό"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Політика на сайті"
           }
         }
       }
     },
     "Theatre" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Θέατρο"
+          }
+        },
+        "uk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Театр"
@@ -2094,236 +3889,452 @@
     },
     "Thessaly" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Фессалия"
+            "value" : "Θεσσαλία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фессалія"
           }
         }
       }
     },
     "This folder is empty" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Папка пуста"
+            "value" : "Ο φάκελος είναι άδειος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Папка порожня"
+          }
+        }
+      }
+    },
+    "This small mark on a sign means that Pausanias names the place. His words are on its page." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αυτό το μικρό σημάδι δίπλα στο σύμβολο σημαίνει ότι τον τόπο τον αναφέρει ο Παυσανίας. Τα λόγια του βρίσκονται στη σελίδα του τόπου."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Така маленька позначка біля знака означає, що місце згадує Павсаній. Його слова наведено на сторінці місця."
           }
         }
       }
     },
     "Tholos tomb" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Толосная гробница"
+            "value" : "Θολωτός τάφος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Толосна гробниця"
           }
         }
       }
     },
     "Tickets" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Билеты"
+            "value" : "Εισιτήρια"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Квитки"
           }
         }
       }
     },
     "Time needed: %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "На осмотр: %@"
+            "value" : "Διάρκεια επίσκεψης: %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На огляд: %@"
           }
         }
       }
     },
     "Tomb" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Гробница"
+            "value" : "Τάφος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гробниця"
           }
         }
       }
     },
     "Total about %lld km in a straight line" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Всего около %lld км по прямой"
+            "value" : "Συνολικά περίπου %lld χλμ. σε ευθεία γραμμή"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разом близько %lld км по прямій"
           }
         }
       }
     },
     "Try reinstalling the app. If it happens again, please report it." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Попробуйте переустановить приложение. Если ошибка повторится, сообщите о ней."
+            "value" : "Δοκιμάστε να εγκαταστήσετε ξανά την εφαρμογή. Αν επαναληφθεί, ενημερώστε μας."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спробуйте перевстановити застосунок. Якщо помилка повториться, повідомте про неї."
+          }
+        }
+      }
+    },
+    "Updated 17 December 2026" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ενημέρωση: 17 Δεκεμβρίου 2026"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оновлено 17 грудня 2026 р."
           }
         }
       }
     },
     "Vault" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Свод"
+            "value" : "Καμάρα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Склепіння"
+          }
+        }
+      }
+    },
+    "Ven" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βεν"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вен"
+          }
+        }
+      }
+    },
+    "Venice" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Βενετία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Венеція"
           }
         }
       }
     },
     "Version %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Версия %@"
+            "value" : "Έκδοση %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версія %@"
+          }
+        }
+      }
+    },
+    "Villa" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Έπαυλη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вілла"
           }
         }
       }
     },
     "Visited %lld of %lld places" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вы побывали в %1$lld из %2$lld мест"
+            "value" : "Έχετε πάει σε %1$lld από %2$lld μέρη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відвідано %1$lld з %2$lld місць"
           }
         }
       }
     },
     "Visiting" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Посещение"
+            "value" : "Επίσκεψη"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Відвідування"
           }
         }
       }
     },
-    "Wanax" : {
+    "WANAX is an archaeological guide. The app does not collect, store or share personal data." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ванакт"
+            "value" : "Το WANAX είναι αρχαιολογικός οδηγός. Η εφαρμογή δεν συλλέγει, δεν αποθηκεύει και δεν κοινοποιεί προσωπικά δεδομένα."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WANAX — археологічний путівник. Застосунок не збирає, не зберігає й не передає персональних даних."
           }
         }
       }
     },
-    "Wanax · A guide to Mycenaean Greece" : {
+    "WANAX · A guide to Mycenaean Greece" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ванакт · путеводитель по микенской Греции"
+            "value" : "WANAX · οδηγός της μυκηναϊκής Ελλάδας"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WANAX · путівник мікенською Грецією"
           }
         }
       }
     },
     "Want to visit" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Хочу посетить"
+            "value" : "Θέλω να πάω"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хочу відвідати"
           }
         }
       }
     },
     "Water jar" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сосуд для воды"
+            "value" : "Υδρία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посудина для води"
           }
         }
       }
     },
     "Water supply" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Водоснабжение"
+            "value" : "Υδροδότηση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Водопостачання"
           }
         }
       }
     },
     "Western Anatolia" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Западная Анатолия"
+            "value" : "Δυτική Ανατολία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Західна Анатолія"
           }
         }
       }
     },
-    "What to see" : {
+    "Words in ⟨ ⟩ were added by the editor of the Greek text, those in [ ] he took for a mistake, and […] marks our own cuts." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Что посмотреть"
+            "value" : "Οι λέξεις σε ⟨ ⟩ είναι προσθήκες του εκδότη του κειμένου, όσες είναι σε [ ] τις θεωρούσε λάθος των αντιγραφέων, και το […] δείχνει τις δικές μας περικοπές."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слова в ⟨ ⟩ додав видавець грецького тексту, слова в [ ] він вважав помилкою переписувачів, а […] позначає наші скорочення."
           }
         }
       }
     },
     "free admission" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "вход бесплатный"
+            "value" : "ελεύθερη είσοδος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "вхід безкоштовний"
           }
         }
       }
     },
     "free today" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "сегодня вход бесплатный"
+            "value" : "σήμερα δωρεάν"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "сьогодні безкоштовно"
           }
         }
       }
     },
     "reduced %@" : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "льготный %@"
+            "value" : "μειωμένο %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "пільговий %@"
           }
         }
       }
     },
     "© The Playfair Display Project Authors. SIL Open Font License 1.1." : {
       "localizations" : {
-        "ru" : {
+        "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "© The Playfair Display Project Authors. Лицензия SIL Open Font License 1.1."
+            "value" : "© The Playfair Display Project Authors. Άδεια SIL Open Font License 1.1."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "© The Playfair Display Project Authors. Ліцензія SIL Open Font License 1.1."
           }
         }
       }
-    },
-    "·" : {},
-    "𐀀𐀏𐀹𐀊" : {}
+    }
   },
   "version" : "1.0"
 }

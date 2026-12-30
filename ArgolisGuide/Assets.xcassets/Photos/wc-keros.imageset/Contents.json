@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "wc-keros.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

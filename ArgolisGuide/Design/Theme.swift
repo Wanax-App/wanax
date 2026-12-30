@@ -1,17 +1,34 @@
 import CoreText
 import SwiftUI
+import UIKit
 
-/// Shared look: black and white, Didone display type, the system serif for reading.
+/// Shared look, black and white. Two faces, no San Francisco:
+/// - New York, the system serif, for everything: reading text, lists, controls, bars;
+/// - Playfair Display for headlines: a page's name and the large titles of the tabs. It has no
+///   Greek, so in Greek the headlines are in New York too.
+/// Character comes from the Linear B signs and the photographs, not from ornament.
 enum Theme {
-    /// Default UI spring: critically damped, no overshoot (apple-design skill).
+    /// Default UI spring: critically damped, no overshoot.
     static let spring = Animation.spring(response: 0.35, dampingFraction: 1)
 
-    /// Playfair Display (OFL, a Didone in the Bodoni and Didot line, with Cyrillic) sets titles;
-    /// text is set in New York, the system serif.
+    /// Side margin of a page.
+    static let margin: CGFloat = 20
+
+    /// Continuous corner radii.
+    enum Radius {
+        /// Maps inside a page. Photos have square corners.
+        static let map: CGFloat = 12
+        /// Grouped blocks of facts, such as the visiting hours.
+        static let group: CGFloat = 16
+    }
+
+    /// Playfair Display (OFL, with Cyrillic) for page headlines.
     enum Typeface {
         static let display = "PlayfairDisplay-Regular"
-        static let displaySemibold = "PlayfairDisplayRoman-SemiBold"
     }
+
+    /// Named coordinate space of a page's content, used to bring its name into the bar on scroll.
+    static let pageSpace = "page"
 
     /// Registers the bundled fonts for this process; call once at launch.
     static func registerFonts() {
@@ -20,53 +37,76 @@ enum Theme {
             CTFontManagerRegisterFontsForURL(url as CFURL, .process, nil)
         }
     }
+
+    /// Bars and controls drawn by UIKit do not see SwiftUI's font design, so they get the serif
+    /// here: bar titles (large ones in Playfair), segmented controls, the search field.
+    /// The Liquid Glass tab bar ignores fonts set by the app (iOS 27), and alerts, menus and
+    /// Apple Maps labels are drawn by the system: those stay in its face.
+    static func styleSystemBars() {
+        // As whole appearances, not as the bar's own attributes: those are lost after going back from a
+        // page with an inline title, and the large titles turned into bold San Francisco.
+        let look = UINavigationBarAppearance()
+        look.configureWithDefaultBackground()
+        let large = AppLanguage.isGreek ? nil : UIFont(name: Typeface.display, size: 34)
+        look.largeTitleTextAttributes = [.font: large.map { UIFontMetrics(forTextStyle: .largeTitle).scaledFont(for: $0) } ?? .serif(.largeTitle)]
+        look.titleTextAttributes = [.font: UIFont.serif(.headline, weight: .semibold)]
+        look.subtitleTextAttributes = [.font: UIFont.serif(.footnote)]
+        look.largeSubtitleTextAttributes = [.font: UIFont.serif(.subheadline)]
+        let edge = UINavigationBarAppearance(barAppearance: look)
+        edge.configureWithTransparentBackground()
+        edge.largeTitleTextAttributes = look.largeTitleTextAttributes
+        edge.titleTextAttributes = look.titleTextAttributes
+        edge.subtitleTextAttributes = look.subtitleTextAttributes
+        edge.largeSubtitleTextAttributes = look.largeSubtitleTextAttributes
+        let bar = UINavigationBar.appearance()
+        bar.standardAppearance = look
+        bar.compactAppearance = look
+        bar.scrollEdgeAppearance = edge
+        let segments = UISegmentedControl.appearance()
+        segments.setTitleTextAttributes([.font: UIFont.serif(.subheadline)], for: .normal)
+        segments.setTitleTextAttributes([.font: UIFont.serif(.subheadline, weight: .semibold)], for: .selected)
+        UITextField.appearance(whenContainedInInstancesOf: [UISearchBar.self]).font = UIFont.serif(.body)
+    }
+}
+
+extension UIFont {
+    /// New York at a text style's current size.
+    static func serif(_ style: TextStyle, weight: Weight = .regular) -> UIFont {
+        let base = UIFont.preferredFont(forTextStyle: style).fontDescriptor
+            .addingAttributes([.traits: [UIFontDescriptor.TraitKey.weight: weight]])
+        return UIFont(descriptor: base.withDesign(.serif) ?? base, size: 0)
+    }
 }
 
 extension Font {
-    /// Custom faces scale with Dynamic Type through `relativeTo:` (typography skill).
-    static func display(_ size: CGFloat, semibold: Bool = false, relativeTo style: TextStyle) -> Font {
-        .custom(semibold ? Theme.Typeface.displaySemibold : Theme.Typeface.display, size: size, relativeTo: style)
+    /// The headline of a page; scales with Dynamic Type through `relativeTo:`.
+    static var siteTitle: Font {
+        AppLanguage.isGreek ? .system(.largeTitle, design: .serif) : .custom(Theme.Typeface.display, size: 34, relativeTo: .largeTitle)
     }
-
-    /// Reading text in New York, the system serif: sturdier and more open than a Didone at small sizes.
-    static func text(_ size: CGFloat, relativeTo style: TextStyle) -> Font {
-        .system(style, design: .serif)
-    }
-
-    static let siteTitle = display(36, relativeTo: .largeTitle)
-    static let sectionTitle = display(24, relativeTo: .title2)
-    static let rowTitle = display(19, semibold: true, relativeTo: .headline)
-    static let barTitle = display(18, semibold: true, relativeTo: .headline)
-    static let reading = text(18, relativeTo: .body)
-    static let detail = text(15, relativeTo: .subheadline)
-    static let label = text(12, relativeTo: .caption)
+    /// A heading inside a page or a list: «Plan», «Visiting», a period or a region.
+    static let sectionTitle = Font.system(.title2, design: .serif, weight: .semibold)
+    /// Name in a row of a list.
+    static let rowTitle = Font.system(.headline, design: .serif)
+    /// Reading text of descriptions.
+    static let reading = Font.system(.body, design: .serif)
+    /// Secondary line: dating, summary, a fact.
+    static let detail = Font.system(.subheadline, design: .serif)
+    /// Small print: sources, notes, counts.
+    static let label = Font.system(.footnote, design: .serif)
+    /// Greek names and the state of the remains.
     static let italicDetail = Font.system(.subheadline, design: .serif).italic()
 }
 
 extension View {
-    /// Navigation bar title in the display face; the system bar would draw it in SF.
-    func displayTitle(_ title: String) -> some View {
-        navigationTitle(title)
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .principal) {
-                    Text(title)
-                        .font(.barTitle)
-                        .lineLimit(1)
-                }
-            }
-    }
-}
+    /// Places a block of a page at the page margin.
+    func pageMargin() -> some View { padding(.horizontal, Theme.margin) }
 
-/// Small label set in widely spaced capitals, as on a museum caption.
-struct CaptionLabel: View {
-    let text: String
-
-    var body: some View {
-        Text(text.uppercased())
-            .font(.label)
-            .tracking(1.6)
-            .foregroundStyle(.secondary)
+    /// Rounded block of facts inside a page, on the grouped background.
+    func groupBox() -> some View {
+        padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color(uiColor: .secondarySystemBackground),
+                        in: RoundedRectangle(cornerRadius: Theme.Radius.group, style: .continuous))
     }
 }
 
@@ -77,8 +117,7 @@ struct SignBadge: View {
     var filled = true
 
     var body: some View {
-        Text(kind.sign.glyph)
-            .font(.system(size: size * 0.5))
+        SignGlyph(sign: kind.sign, size: size * 0.5)
             .foregroundStyle(filled ? Color(uiColor: .systemBackground) : .primary)
             .frame(width: size, height: size)
             .background(Circle().fill(filled ? Color.primary : Color.clear))
@@ -87,39 +126,109 @@ struct SignBadge: View {
     }
 }
 
-/// Fades content in and lifts it a few points the first time it appears, like ink settling on a
-/// page. Under Reduce Motion it simply appears.
-struct Reveal: ViewModifier {
-    var delay: Double = 0
-    @State private var shown = false
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+/// The sign of a kind of site, as type or as a drawing that matches it in size.
+struct SignGlyph: View {
+    let sign: LinearBSign
+    /// Point size of the type.
+    let size: CGFloat
 
-    func body(content: Content) -> some View {
-        content
-            .opacity(shown || reduceMotion ? 1 : 0)
-            .offset(y: shown || reduceMotion ? 0 : 8)
-            .onAppear {
-                guard !shown, !reduceMotion else { return }
-                withAnimation(Theme.spring.delay(delay)) { shown = true }
-            }
-    }
-}
-
-/// Items ease back slightly as they scroll in or out at the edges; still under Reduce Motion.
-struct EdgeFade: ViewModifier {
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-
-    func body(content: Content) -> some View {
-        let still = reduceMotion
-        return content.scrollTransition(.animated(Theme.spring)) { view, phase in
-            view
-                .opacity(phase.isIdentity || still ? 1 : 0.55)
-                .scaleEffect(phase.isIdentity || still ? 1 : 0.96)
+    var body: some View {
+        if let image = sign.image {
+            // A little larger than a line of type of this size, whose letters do not fill it.
+            Image(image)
+                .resizable()
+                .scaledToFit()
+                .frame(width: size * 1.3, height: size * 1.3)
+        } else {
+            Text(sign.glyph)
+                .font(.system(size: size))
         }
     }
 }
 
+/// A link inside a page that opens another page: its text and a chevron, as in system lists.
+struct PageLink<Value: Hashable>: View {
+    let value: Value
+    let text: Text
+
+    var body: some View {
+        NavigationLink(value: value) {
+            HStack(alignment: .firstTextBaseline, spacing: 4) {
+                text
+                Image(systemName: "chevron.forward")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .accessibilityHidden(true)
+            }
+            .font(.detail.weight(.medium))
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+// MARK: - Page title
+
+/// A page shows its name in the bar whenever its own headline is out of sight: scrolled under the
+/// bar, as in Apple's own apps, or still below the screen under a tall photo.
+private struct PageTitle: ViewModifier {
+    let title: String
+    let headlineBottom: CGFloat
+    @State private var window = Window()
+    @State private var shown = false
+
+    /// The part of the page now on screen. Kept outside SwiftUI's state, so scrolling redraws nothing.
+    private final class Window {
+        var top: CGFloat = 0
+        var bottom: CGFloat = .infinity
+    }
+
+    func body(content: Content) -> some View {
+        content
+            .onScrollGeometryChange(for: [CGFloat].self) { geometry in
+                let top = geometry.contentOffset.y + geometry.contentInsets.top
+                // The container's height already leaves out the bars above and below.
+                return [top, top + geometry.containerSize.height]
+            } action: { _, edges in
+                window.top = edges[0]
+                window.bottom = edges[1]
+                update()
+            }
+            // The headline's place is known only after the first layout, which does not count as scrolling.
+            .onChange(of: headlineBottom) { update() }
+            .navigationTitle(title)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .principal) {
+                    Text(title)
+                        .font(.rowTitle)
+                        .lineLimit(1)
+                        .opacity(shown ? 1 : 0)
+                        .accessibilityHidden(!shown)
+                }
+            }
+    }
+
+    private func update() {
+        // Until the headline has been laid out, its place is not known.
+        let outOfSight = headlineBottom.isFinite && (headlineBottom < window.top || headlineBottom > window.bottom)
+        guard outOfSight != shown else { return }
+        withAnimation(.easeOut(duration: 0.2)) { shown = outOfSight }
+    }
+}
+
 extension View {
-    func reveal(delay: Double = 0) -> some View { modifier(Reveal(delay: delay)) }
-    func edgeFade() -> some View { modifier(EdgeFade()) }
+    /// On a scrolling page: the bar shows `title` while the headline (see `headline(bottom:)`) is
+    /// out of sight. The page's content needs `.coordinateSpace(.named(Theme.pageSpace))`.
+    func pageTitle(_ title: String, headlineBottom: CGFloat) -> some View {
+        modifier(PageTitle(title: title, headlineBottom: headlineBottom))
+    }
+
+    /// On a page's headline: reports where its bottom edge lies in the page.
+    func headline(bottom: Binding<CGFloat>) -> some View {
+        onGeometryChange(for: CGFloat.self) { proxy in
+            proxy.frame(in: .named(Theme.pageSpace)).maxY
+        } action: { value in
+            bottom.wrappedValue = value
+        }
+    }
 }

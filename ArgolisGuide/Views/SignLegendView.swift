@@ -1,13 +1,13 @@
 import SwiftUI
 
-/// Explains the Linear B signs used on the map.
+/// Explains the signs used on the map.
 struct SignLegendView: View {
     @Environment(\.dismiss) private var dismiss
 
     /// One row per sign; the citadel and fortification kinds share the helmet.
     private var kinds: [SiteKind] {
         var seen = Set<String>()
-        return SiteKind.allCases.filter { seen.insert($0.sign.glyph).inserted }
+        return SiteKind.allCases.filter { seen.insert($0.sign.image ?? $0.sign.glyph).inserted }
     }
 
     var body: some View {
@@ -17,22 +17,20 @@ struct SignLegendView: View {
                     .font(.reading)
                     .lineSpacing(4)
                     .listRowSeparator(.hidden)
-                Text("Byzantine and Venetian sites are marked with the chi-rho, the early Christian monogram of Christ.")
+                Text("Byzantine sites are marked with the chi-rho, the early Christian monogram of Christ, and the Venetian fortresses with the winged lion of Saint Mark, the emblem of Venice.")
                     .font(.reading)
                     .lineSpacing(4)
                     .listRowSeparator(.hidden)
             }
             Section {
-                Text("Dashed: Mycenaean road, reconstructed. Only its bridges and culverts survive; they are marked as points.")
-                Text("Dotted: shoreline of about 1250 BC, an approximate reconstruction.")
-            } header: {
-                Text("Lines on the map")
-                    .font(.sectionTitle)
-                    .foregroundStyle(.primary)
-                    .textCase(nil)
-            }
-            .font(.detail)
-            Section {
+                HStack(alignment: .firstTextBaseline, spacing: 10) {
+                    PausaniasMark()
+                    Text("This small mark on a sign means that Pausanias names the place. His words are on its page.")
+                        .font(.reading)
+                        .lineSpacing(4)
+                }
+                .accessibilityElement(children: .combine)
+                .listRowSeparator(.hidden)
                 ForEach(kinds, id: \.self) { kind in
                     HStack(spacing: 18) {
                         SignBadge(kind: kind, size: 48, filled: false)
@@ -45,6 +43,9 @@ struct SignLegendView: View {
                         }
                         .font(.detail)
                         .foregroundStyle(.primary)
+                        // Under the text in every row; left to itself the line starts at the first type it finds,
+                        // and a drawn sign is not type.
+                        .alignmentGuide(.listRowSeparatorLeading) { $0[.leading] }
                     }
                     .padding(.vertical, 4)
                     .accessibilityElement(children: .combine)
@@ -52,7 +53,8 @@ struct SignLegendView: View {
             }
         }
         .listStyle(.plain)
-        .displayTitle(String(localized: "Signs on the map", bundle: .chosen))
+        .navigationTitle(String(localized: "Signs on the map", bundle: .chosen))
+        .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
                 Button("Done") { dismiss() }

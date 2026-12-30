@@ -2,12 +2,14 @@
   "rules": {
     "checked": "2026-12-15",
     "closedOn": {
-      "ru": "1 января, 25 марта, 1 мая, православная Пасха, 25 и 26 декабря",
-      "en": "January 1, March 25, May 1, Orthodox Easter Sunday, December 25 and 26"
+      "en": "January 1, March 25, May 1, Orthodox Easter Sunday, December 25 and 26",
+      "uk": "1 січня, 25 березня, 1 травня, православний Великдень, 25 і 26 грудня",
+      "el": "1 Ιανουαρίου, 25 Μαρτίου, 1 Μαΐου, Κυριακή του Πάσχα, 25 και 26 Δεκεμβρίου"
     },
     "freeDays": {
-      "ru": "6 марта, 18 апреля, 18 мая, последние выходные сентября, 28 октября, а также первое и третье воскресенье каждого месяца с 1 ноября по 31 марта",
-      "en": "March 6, April 18, May 18, the last weekend of September, October 28, and the first and third Sunday of each month from November 1 to March 31"
+      "en": "March 6, April 18, May 18, the last weekend of September, October 28, and the first and third Sunday of each month from November 1 to March 31",
+      "uk": "6 березня, 18 квітня, 18 травня, останні вихідні вересня, 28 жовтня, а також перша й третя неділя кожного місяця з 1 листопада до 31 березня",
+      "el": "6 Μαρτίου, 18 Απριλίου, 18 Μαΐου, το τελευταίο Σαββατοκύριακο του Σεπτεμβρίου, 28 Οκτωβρίου και η πρώτη και τρίτη Κυριακή κάθε μήνα από 1 Νοεμβρίου έως 31 Μαρτίου"
     },
     "lastAdmission": 20
   },
@@ -73,12 +75,14 @@
         }
       ],
       "includes": {
-        "ru": "Сокровищница Атрея, археологический памятник и музей Микен",
-        "en": "Tholos Tomb of Atreus, Archaeological Site and Museum of Mycenae"
+        "en": "Tholos Tomb of Atreus, Archaeological Site and Museum of Mycenae",
+        "uk": "Скарбниця Атрея, археологічна пам’ятка та музей Мікен",
+        "el": "Θησαυρός του Ατρέα, αρχαιολογικός χώρος και μουσείο Μυκηνών"
       },
       "duration": {
-        "ru": "около 2–3 часов",
-        "en": "about 2–3 hours"
+        "en": "about 2–3 hours",
+        "uk": "близько 2–3 годин",
+        "el": "περίπου 2–3 ώρες"
       }
     },
     "treasury-of-atreus": {
@@ -142,12 +146,14 @@
         }
       ],
       "includes": {
-        "ru": "Сокровищница Атрея, археологический памятник и музей Микен",
-        "en": "Tholos Tomb of Atreus, Archaeological Site and Museum of Mycenae"
+        "en": "Tholos Tomb of Atreus, Archaeological Site and Museum of Mycenae",
+        "uk": "Скарбниця Атрея, археологічна пам’ятка та музей Мікен",
+        "el": "Θησαυρός του Ατρέα, αρχαιολογικός χώρος και μουσείο Μυκηνών"
       },
       "duration": {
-        "ru": "около 20 минут",
-        "en": "about 20 minutes"
+        "en": "about 20 minutes",
+        "uk": "близько 20 хвилин",
+        "el": "περίπου 20 λεπτά"
       }
     },
     "mycenae-museum": {
@@ -211,12 +217,14 @@
         }
       ],
       "includes": {
-        "ru": "Сокровищница Атрея, археологический памятник и музей Микен",
-        "en": "Tholos Tomb of Atreus, Archaeological Site and Museum of Mycenae"
+        "en": "Tholos Tomb of Atreus, Archaeological Site and Museum of Mycenae",
+        "uk": "Скарбниця Атрея, археологічна пам’ятка та музей Мікен",
+        "el": "Θησαυρός του Ατρέα, αρχαιολογικός χώρος και μουσείο Μυκηνών"
       },
       "duration": {
-        "ru": "около 45 минут",
-        "en": "about 45 minutes"
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
       }
     },
     "tiryns": {
@@ -239,8 +247,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
       }
     },
     "epidaurus": {
@@ -311,12 +320,14 @@
         }
       ],
       "includes": {
-        "ru": "Археологический памятник и музей святилища Асклепия в Эпидавре",
-        "en": "Archaeological Site and Museum of the Sanctuary of Asclepius at Epidaurus"
+        "en": "Archaeological Site and Museum of the Sanctuary of Asclepius at Epidaurus",
+        "uk": "Археологічна пам’ятка та музей святилища Асклепія в Епідаврі",
+        "el": "Αρχαιολογικός χώρος και μουσείο του Ασκληπιείου Επιδαύρου"
       },
       "duration": {
-        "ru": "около 2–3 часов",
-        "en": "about 2–3 hours"
+        "en": "about 2–3 hours",
+        "uk": "близько 2–3 годин",
+        "el": "περίπου 2–3 ώρες"
       }
     },
     "epidaurus-theatre": {
@@ -387,12 +398,14 @@
         }
       ],
       "includes": {
-        "ru": "Археологический памятник и музей святилища Асклепия в Эпидавре",
-        "en": "Archaeological Site and Museum of the Sanctuary of Asclepius at Epidaurus"
+        "en": "Archaeological Site and Museum of the Sanctuary of Asclepius at Epidaurus",
+        "uk": "Археологічна пам’ятка та музей святилища Асклепія в Епідаврі",
+        "el": "Αρχαιολογικός χώρος και μουσείο του Ασκληπιείου Επιδαύρου"
       },
       "duration": {
-        "ru": "около 30 минут",
-        "en": "about 30 minutes"
+        "en": "about 30 minutes",
+        "uk": "близько 30 хвилин",
+        "el": "περίπου 30 λεπτά"
       }
     },
     "epidaurus-museum": {
@@ -463,12 +476,14 @@
         }
       ],
       "includes": {
-        "ru": "Археологический памятник и музей святилища Асклепия в Эпидавре",
-        "en": "Archaeological Site and Museum of the Sanctuary of Asclepius at Epidaurus"
+        "en": "Archaeological Site and Museum of the Sanctuary of Asclepius at Epidaurus",
+        "uk": "Археологічна пам’ятка та музей святилища Асклепія в Епідаврі",
+        "el": "Αρχαιολογικός χώρος και μουσείο του Ασκληπιείου Επιδαύρου"
       },
       "duration": {
-        "ru": "около 30 минут",
-        "en": "about 30 minutes"
+        "en": "about 30 minutes",
+        "uk": "близько 30 хвилин",
+        "el": "περίπου 30 λεπτά"
       }
     },
     "argos": {
@@ -491,8 +506,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
       }
     },
     "argos-theatre": {
@@ -515,8 +531,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа вместе с агорой",
-        "en": "about an hour with the agora"
+        "en": "about an hour with the agora",
+        "uk": "близько години разом з агорою",
+        "el": "περίπου 1 ώρα μαζί με την αγορά"
       }
     },
     "argos-agora": {
@@ -539,8 +556,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа вместе с театром",
-        "en": "about an hour with the theatre"
+        "en": "about an hour with the theatre",
+        "uk": "близько години разом із театром",
+        "el": "περίπου 1 ώρα μαζί με το θέατρο"
       }
     },
     "heraion": {
@@ -563,8 +581,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около 45 минут",
-        "en": "about 45 minutes"
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
       }
     },
     "nafplio-museum": {
@@ -589,8 +608,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
       }
     },
     "palamidi": {
@@ -655,8 +675,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "1–1,5 часа",
-        "en": "1–1.5 hours"
+        "en": "1–1.5 hours",
+        "uk": "1–1,5 години",
+        "el": "1–1,5 ώρα"
       }
     },
     "lerna": {
@@ -679,8 +700,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "30–45 минут",
-        "en": "30–45 minutes"
+        "en": "30–45 minutes",
+        "uk": "30–45 хвилин",
+        "el": "30–45 λεπτά"
       }
     },
     "asine": {
@@ -703,8 +725,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
       }
     },
     "byzantine-museum": {
@@ -740,8 +763,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около 45 минут",
-        "en": "about 45 minutes"
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
       }
     },
     "pylos": {
@@ -811,8 +835,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
       }
     },
     "eleusis": {
@@ -881,12 +906,14 @@
         }
       ],
       "includes": {
-        "ru": "Археологический памятник и музей Элевсина",
-        "en": "Archaeological Site and Archaeological Museum of Eleusis"
+        "en": "Archaeological Site and Archaeological Museum of Eleusis",
+        "uk": "Археологічна пам’ятка та музей Елевсіна",
+        "el": "Αρχαιολογικός χώρος και μουσείο Ελευσίνας"
       },
       "duration": {
-        "ru": "1,5–2 часа",
-        "en": "1.5–2 hours"
+        "en": "1.5–2 hours",
+        "uk": "1,5–2 години",
+        "el": "1,5–2 ώρες"
       }
     },
     "athens-acropolis": {
@@ -944,8 +971,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около 2–3 часов",
-        "en": "about 2–3 hours"
+        "en": "about 2–3 hours",
+        "uk": "близько 2–3 годин",
+        "el": "περίπου 2–3 ώρες"
       }
     },
     "dimini": {
@@ -970,8 +998,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
       }
     },
     "brauron": {
@@ -990,16 +1019,18 @@
       "tickets": [
         {
           "label": {
-            "ru": "Археологический памятник Бравроны",
-            "en": "Archaeological Site of Brauron"
+            "en": "Archaeological Site of Brauron",
+            "uk": "Археологічна пам’ятка Браврона",
+            "el": "Αρχαιολογικός χώρος Βραυρώνας"
           },
           "full": 5.0,
           "reduced": 3.0
         },
         {
           "label": {
-            "ru": "Археологический музей Бравроны",
-            "en": "Archaeological Museum of Brauron"
+            "en": "Archaeological Museum of Brauron",
+            "uk": "Археологічний музей Браврона",
+            "el": "Αρχαιολογικό Μουσείο Βραυρώνας"
           },
           "full": 5.0,
           "reduced": 3.0
@@ -1007,8 +1038,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "1–1,5 часа",
-        "en": "1–1.5 hours"
+        "en": "1–1.5 hours",
+        "uk": "1–1,5 години",
+        "el": "1–1,5 ώρα"
       }
     },
     "voudeni": {
@@ -1033,8 +1065,9 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около 45 минут",
-        "en": "about 45 minutes"
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
       }
     },
     "agios-andreas-siphnos": {
@@ -1070,8 +1103,984 @@
       ],
       "includes": null,
       "duration": {
-        "ru": "около часа",
-        "en": "about an hour"
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "athens-museum": {
+      "source": "https://www.hh.gr/en/destinations/national-archaeological-museum/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "04-30",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                2
+              ],
+              "open": "13:00",
+              "close": "20:00"
+            }
+          ]
+        },
+        {
+          "from": "05-01",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                2
+              ],
+              "open": "13:00",
+              "close": "20:00"
+            }
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                2
+              ],
+              "open": "13:00",
+              "close": "20:00"
+            }
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 20.0,
+          "reduced": 10.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 2–3 hours",
+        "uk": "близько 2–3 годин",
+        "el": "περίπου 2–3 ώρες"
+      },
+      "lastAdmission": 30
+    },
+    "thebes-museum": {
+      "source": "https://www.hh.gr/en/destinations/thebes-museum/",
+      "periods": [
+        {
+          "from": "01-01",
+          "to": "12-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "1–1.5 hours",
+        "uk": "1–1,5 години",
+        "el": "1–1,5 ώρα"
+      }
+    },
+    "nemea-museum": {
+      "source": "https://www.hh.gr/en/destinations/zeus-sanctuary-nemea/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "04-15",
+          "open": "08:00",
+          "close": "18:00",
+          "closed": []
+        },
+        {
+          "from": "04-16",
+          "to": "04-30",
+          "open": "08:00",
+          "close": "18:30",
+          "closed": []
+        },
+        {
+          "from": "05-01",
+          "to": "09-15",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": []
+        },
+        {
+          "from": "09-16",
+          "to": "09-30",
+          "open": "08:00",
+          "close": "19:30",
+          "closed": []
+        },
+        {
+          "from": "10-01",
+          "to": "10-15",
+          "open": "08:00",
+          "close": "19:00",
+          "closed": []
+        },
+        {
+          "from": "10-16",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "18:30",
+          "closed": []
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": {
+        "en": "Sanctuary of Zeus, Nemea Stadium and Archaeological Museum of Nemea",
+        "uk": "Святилище Зевса, стадіон Немеї та Археологічний музей Немеї",
+        "el": "Ιερό του Δία, Στάδιο Νεμέας και Αρχαιολογικό Μουσείο Νεμέας"
+      },
+      "duration": {
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "kalamata-museum": {
+      "source": "https://www.hh.gr/en/destinations/messinia-museum/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                2
+              ],
+              "open": "12:30",
+              "close": "20:00"
+            }
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "patras-museum": {
+      "source": "https://www.hh.gr/en/destinations/patras-museum/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": []
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "1–1.5 hours",
+        "uk": "1–1,5 години",
+        "el": "1–1,5 ώρα"
+      }
+    },
+    "volos-museum": {
+      "source": "https://www.hh.gr/en/destinations/volos-museum/",
+      "periods": [
+        {
+          "from": "01-01",
+          "to": "12-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "naxos-museum": {
+      "source": "https://www.hh.gr/en/destinations/naxos-museum/",
+      "periods": [
+        {
+          "from": "01-01",
+          "to": "12-31",
+          "open": "09:00",
+          "close": "14:00",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": null,
+          "reduced": null
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about an hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "heraklion-museum": {
+      "source": "https://www.hh.gr/en/destinations/heraklion-museum/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                3
+              ],
+              "open": "13:00",
+              "close": "20:00"
+            }
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                3
+              ],
+              "open": "10:00",
+              "close": "17:00"
+            }
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 20.0,
+          "reduced": 12.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 2–3 hours",
+        "uk": "близько 2–3 годин",
+        "el": "περίπου 2–3 ώρες"
+      }
+    },
+    "chania-museum": {
+      "source": "https://www.hh.gr/en/destinations/chania-museum/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": [
+            2
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 15.0,
+          "reduced": 8.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "1–1.5 hours",
+        "uk": "1–1,5 години",
+        "el": "1–1,5 ώρα"
+      }
+    },
+    "knossos": {
+      "source": "https://www.hh.gr/en/destinations/knossos/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "08-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": []
+        },
+        {
+          "from": "09-01",
+          "to": "09-15",
+          "open": "08:00",
+          "close": "19:30",
+          "closed": []
+        },
+        {
+          "from": "09-16",
+          "to": "09-30",
+          "open": "08:00",
+          "close": "19:00",
+          "closed": []
+        },
+        {
+          "from": "10-01",
+          "to": "10-15",
+          "open": "08:00",
+          "close": "18:30",
+          "closed": []
+        },
+        {
+          "from": "10-16",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "18:00",
+          "closed": []
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:00",
+          "close": "17:00",
+          "closed": []
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 20.0,
+          "reduced": 10.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 2–3 hours",
+        "uk": "близько 2–3 годин",
+        "el": "περίπου 2–3 ώρες"
+      }
+    },
+    "phaistos": {
+      "source": "https://www.hh.gr/en/destinations/phaistos/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "08-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": []
+        },
+        {
+          "from": "09-01",
+          "to": "09-15",
+          "open": "08:00",
+          "close": "19:30",
+          "closed": []
+        },
+        {
+          "from": "09-16",
+          "to": "09-30",
+          "open": "08:00",
+          "close": "19:00",
+          "closed": []
+        },
+        {
+          "from": "10-01",
+          "to": "10-15",
+          "open": "08:00",
+          "close": "18:30",
+          "closed": []
+        },
+        {
+          "from": "10-16",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "18:00",
+          "closed": []
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": []
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 15.0,
+          "reduced": 8.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1–2 hours",
+        "uk": "близько 1–2 годин",
+        "el": "περίπου 1–2 ώρες"
+      }
+    },
+    "malia": {
+      "source": "https://www.hh.gr/en/destinations/malia/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "18:00",
+          "closed": [
+            2
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1–2 hours",
+        "uk": "близько 1–2 годин",
+        "el": "περίπου 1–2 ώρες"
+      }
+    },
+    "zakros": {
+      "source": "https://www.hh.gr/en/destinations/zakros-palace/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "08-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": []
+        },
+        {
+          "from": "09-01",
+          "to": "09-15",
+          "open": "08:00",
+          "close": "19:30",
+          "closed": []
+        },
+        {
+          "from": "09-16",
+          "to": "09-30",
+          "open": "08:00",
+          "close": "19:00",
+          "closed": []
+        },
+        {
+          "from": "10-01",
+          "to": "10-15",
+          "open": "08:00",
+          "close": "18:30",
+          "closed": []
+        },
+        {
+          "from": "10-16",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "18:00",
+          "closed": []
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 10.0,
+          "reduced": 5.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1 hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "gournia": {
+      "source": "https://www.hh.gr/en/destinations/gournia/",
+      "periods": [
+        {
+          "from": "01-01",
+          "to": "12-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1 hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "tylissos": {
+      "source": "https://www.hh.gr/en/destinations/tylisos/",
+      "periods": [
+        {
+          "from": "01-01",
+          "to": "12-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
+      }
+    },
+    "palaikastro": {
+      "source": "https://www.hh.gr/en/destinations/palaikastro-siteia/",
+      "periods": [
+        {
+          "from": "01-01",
+          "to": "12-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
+      }
+    },
+    "hagia-triada": {
+      "source": "https://www.hh.gr/en/destinations/royal-villa-agia-triada/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": null,
+          "close": null,
+          "closed": [],
+          "byAppointment": true
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1 hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "petras": {
+      "source": "https://www.hh.gr/en/destinations/petras-siteia/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": null,
+          "close": null,
+          "closed": []
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
+      }
+    },
+    "armenoi": {
+      "source": "https://www.hh.gr/en/destinations/armenoi-necropolis/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "09:00",
+          "close": "17:00",
+          "closed": [
+            2
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1 hour",
+        "uk": "близько години",
+        "el": "περίπου 1 ώρα"
+      }
+    },
+    "akrotiri": {
+      "source": "https://www.hh.gr/en/destinations/akrotiri-thera/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "08-31",
+          "open": "08:00",
+          "close": "20:00",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                1,
+                4
+              ],
+              "open": "08:30",
+              "close": "15:30"
+            }
+          ]
+        },
+        {
+          "from": "09-01",
+          "to": "09-15",
+          "open": "08:00",
+          "close": "19:30",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                1,
+                4
+              ],
+              "open": "08:30",
+              "close": "15:30"
+            }
+          ]
+        },
+        {
+          "from": "09-16",
+          "to": "09-30",
+          "open": "08:00",
+          "close": "19:00",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                1,
+                4
+              ],
+              "open": "08:30",
+              "close": "15:30"
+            }
+          ]
+        },
+        {
+          "from": "10-01",
+          "to": "10-15",
+          "open": "08:00",
+          "close": "18:30",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                1,
+                4
+              ],
+              "open": "08:30",
+              "close": "15:30"
+            }
+          ]
+        },
+        {
+          "from": "10-16",
+          "to": "10-31",
+          "open": "08:00",
+          "close": "18:00",
+          "closed": [],
+          "days": [
+            {
+              "on": [
+                1,
+                4
+              ],
+              "open": "08:30",
+              "close": "15:30"
+            }
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 20.0,
+          "reduced": 10.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 1–2 hours",
+        "uk": "близько 1–2 годин",
+        "el": "περίπου 1–2 ώρες"
+      }
+    },
+    "skarkos": {
+      "source": "https://www.hh.gr/en/destinations/skarkos-ios/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            2,
+            4
+          ]
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
+      }
+    },
+    "phylakopi": {
+      "source": "https://www.hh.gr/en/destinations/phylakopi-melos/",
+      "periods": [
+        {
+          "from": "04-01",
+          "to": "10-31",
+          "open": "08:30",
+          "close": "15:30",
+          "closed": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "from": "11-01",
+          "to": "03-31",
+          "open": null,
+          "close": null,
+          "closed": []
+        }
+      ],
+      "tickets": [
+        {
+          "label": null,
+          "full": 5.0,
+          "reduced": 3.0
+        }
+      ],
+      "includes": null,
+      "duration": {
+        "en": "about 45 minutes",
+        "uk": "близько 45 хвилин",
+        "el": "περίπου 45 λεπτά"
       }
     }
   }

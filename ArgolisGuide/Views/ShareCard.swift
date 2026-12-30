@@ -36,14 +36,19 @@ private struct ShareCardView: View {
         VStack(alignment: .leading, spacing: 0) {
             Group {
                 if let photo = site.photos.first {
+                    let size = PhotoRenderer.pixelSize(of: photo) ?? CGSize(width: 1080, height: 760)
+                    let scale = max(1080 / size.width, 760 / size.height)
+                    let height = size.height * scale
+                    // The part of the photo that the page shows, filled to the card's width.
                     Image(photo.asset)
                         .resizable()
-                        .scaledToFill()
+                        .frame(width: size.width * scale, height: height / photo.shownHeight)
+                        .offset(y: -(photo.frame?.top ?? 0) * height / photo.shownHeight)
+                        .frame(width: size.width * scale, height: height, alignment: .top)
                         .grayscale(1)
-                        .contrast(0.85)
+                        .contrast(Double(PhotoRenderer.contrast))
                 } else {
-                    Text(site.kind.sign.glyph)
-                        .font(.system(size: 260))
+                    SignGlyph(sign: site.kind.sign, size: 260)
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                         .background(Color(white: 0.93))
                 }
@@ -53,34 +58,32 @@ private struct ShareCardView: View {
 
             VStack(alignment: .leading, spacing: 22) {
                 HStack(spacing: 18) {
-                    Text(site.kind.sign.glyph)
-                        .font(.system(size: 34))
+                    SignGlyph(sign: site.kind.sign, size: 34)
                         .frame(width: 64, height: 64)
                         .overlay(Circle().strokeBorder(Color.black, lineWidth: 2))
-                    Text((String(localized: site.kind.title.chosen) + " · " + site.dating.resolved).uppercased())
-                        .font(.system(size: 26, design: .serif))
-                        .tracking(3)
+                    Text(String(localized: site.kind.title.chosen) + " · " + site.dating.resolved)
+                        .font(.system(size: 30))
                         .foregroundStyle(Color(white: 0.35))
                         .lineLimit(2)
                 }
                 Text(site.name.resolved)
-                    .font(.custom(Theme.Typeface.display, size: 82))
+                    .font(AppLanguage.isGreek ? .system(size: 82, design: .serif) : .custom(Theme.Typeface.display, size: 82))
                     .lineLimit(2)
                     .minimumScaleFactor(0.6)
-                if let greek = site.greekName {
+                if let greek = site.greekName, !AppLanguage.isGreek {
                     Text(greek)
                         .font(.system(size: 40, design: .serif).italic())
                         .foregroundStyle(Color(white: 0.35))
                 }
                 Spacer(minLength: 0)
-                Rectangle().frame(width: 72, height: 2)
-                Text("Wanax · A guide to Mycenaean Greece")
-                    .font(.system(size: 26, design: .serif))
-                    .tracking(2)
+                Text("WANAX · A guide to Mycenaean Greece")
+                    .font(.system(size: 28, weight: .medium))
             }
             .padding(64)
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         }
+        // The card is drawn outside the app's screens, so it does not get their typeface by itself.
+        .fontDesign(.serif)
         .foregroundStyle(Color.black)
         .frame(width: 1080, height: 1350)
         .background(Color.white)
@@ -91,6 +94,8 @@ private struct ShareCardView: View {
 /// The share button for a site page's toolbar.
 struct ShareSiteButton: View {
     let site: Site
+    /// The photo in black and white for the share sheet, ready a moment after the page opens.
+    @State private var preview: UIImage?
 
     var body: some View {
         let card = SiteShareCard(site: site)
@@ -99,16 +104,14 @@ struct ShareSiteButton: View {
             Image(systemName: "square.and.arrow.up")
         }
         .accessibilityLabel(Text("Share"))
+        .task(id: site.id) {
+            preview = nil
+            guard let photo = site.photos.first else { return }
+            preview = await PhotoRenderer.shared.render(photo, pixels: 400)
+        }
     }
 
     private var previewImage: Image {
-        // The black-and-white photo already prepared for the page, when there is one.
-        if let asset = site.photos.first?.asset, let grey = PhotoRenderer.shared.cached(asset, pixels: 1000) {
-            Image(uiImage: grey)
-        } else if let asset = site.photos.first?.asset {
-            Image(asset)
-        } else {
-            Image(systemName: "building.columns")
-        }
+        if let preview { Image(uiImage: preview) } else { Image(systemName: "building.columns") }
     }
 }

@@ -53,6 +53,16 @@ final class MyPlaces {
     func visitDate(_ site: Site) -> Date? { marks[site.id]?.visitedOn }
     func visited(_ site: Site) -> Bool { visitDate(site) != nil }
 
+    /// Whether a site stays on the map under the choice made in its layers menu.
+    func passes(_ filter: String, _ site: Site) -> Bool {
+        switch filter {
+        case "wanted": wants(site)
+        case "visited": visited(site)
+        case "notVisited": !visited(site)
+        default: true
+        }
+    }
+
     func toggleWant(_ site: Site) {
         let mark = mark(for: site)
         mark.wantsToVisit.toggle()

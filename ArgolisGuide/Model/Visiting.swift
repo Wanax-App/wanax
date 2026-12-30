@@ -26,6 +26,16 @@ struct VisitInfo: Codable {
         let close: String?
         /// ISO weekdays the site is closed: 1 Monday … 7 Sunday.
         let closed: [Int]
+        /// Weekdays with hours of their own, such as a museum that opens late on Tuesday.
+        let days: [Exception]?
+        /// Without hours, the site is shut for the season unless a visit can be arranged by phone.
+        let byAppointment: Bool?
+
+        struct Exception: Codable, Hashable {
+            let on: [Int]
+            let open: String
+            let close: String
+        }
 
         func contains(month: Int, day: Int) -> Bool {
             let key = month * 100 + day
@@ -51,6 +61,8 @@ struct VisitInfo: Codable {
     let tickets: [Ticket]
     let includes: LocalizedText?
     let duration: LocalizedText
+    /// Minutes before closing for the last visitors, where it differs from the general rule.
+    let lastAdmission: Int?
 
     var isFree: Bool { tickets.allSatisfy { $0.full == nil } }
     var lowestPrice: Double? { tickets.compactMap(\.full).min() }
@@ -67,7 +79,8 @@ struct VisitInfo: Codable {
         let iso = weekday == 1 ? 7 : weekday - 1
         if Self.holidayClosure(year: year, month: month, day: day) { return .closed }
         guard let period = periods.first(where: { $0.contains(month: month, day: day) }),
-              let open = period.open, let close = period.close, !period.closed.contains(iso) else { return .closed }
+              var open = period.open, var close = period.close, !period.closed.contains(iso) else { return .closed }
+        if let own = period.days?.first(where: { $0.on.contains(iso) }) { (open, close) = (own.open, own.close) }
         return .open(open, close, free: !isFree && Self.freeDay(year: year, month: month, day: day, isoWeekday: iso))
     }
 

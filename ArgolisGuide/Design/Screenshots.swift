@@ -4,7 +4,7 @@ import SwiftUI
 /// App Store screenshots: launching with `-screenshot <scene>` opens one screen directly.
 /// Debug builds only; release builds always start on the map.
 enum ScreenshotScene: String {
-    case map, mycenae, plan, middleBronze, panoply, route, syllabary, visiting, myPlaces
+    case map, mycenae, plan, middleBronze, panoply, route, syllabary, chronology, visiting, myPlaces
 
     static let current: ScreenshotScene? = {
         #if DEBUG
@@ -16,14 +16,13 @@ enum ScreenshotScene: String {
         #endif
     }()
 
-    /// The tab the scene lives in, in the order of `GuideView`.
+    /// The tab the scene lives in, by its value in `GuideView`.
     var tab: Int {
         switch self {
         case .map, .plan, .middleBronze: 0
-        case .mycenae, .visiting: 1
+        case .mycenae, .visiting, .myPlaces: 1
         case .panoply: 2
-        case .route, .syllabary: 3
-        case .myPlaces: 4
+        case .route, .syllabary, .chronology: 3
         }
     }
 
@@ -54,9 +53,10 @@ enum ScreenshotScene: String {
             mark.wantsToVisit = true
             context.insert(mark)
         }
-        let russian = AppLanguage.isRussian
-        let folders = [(russian ? "Пелопоннес в мае" : "Peloponnese in May", ["mycenae", "tiryns", "nafplio-museum", "epidaurus", "pylos"]),
-                       (russian ? "Беотия осенью" : "Boeotia in the autumn", ["thebes-cadmea", "gla", "orchomenos"])]
+        let spring = LocalizedText(en: "Peloponnese in May", uk: "Пелопоннес у травні", el: "Πελοπόννησος τον Μάιο")
+        let autumn = LocalizedText(en: "Boeotia in the autumn", uk: "Беотія восени", el: "Βοιωτία το φθινόπωρο")
+        let folders = [(spring.resolved, ["mycenae", "tiryns", "nafplio-museum", "epidaurus", "pylos"]),
+                       (autumn.resolved, ["thebes-cadmea", "thebes-museum", "gla", "orchomenos"])]
         for (position, (name, ids)) in folders.enumerated() {
             let folder = PlaceFolder(name: name, position: position)
             folder.siteIDs = ids
@@ -65,9 +65,4 @@ enum ScreenshotScene: String {
         try? context.save()
         return container
     }
-}
-
-/// Reference pages that a screenshot scene opens by value.
-enum ReferencePage: Hashable {
-    case syllabary
 }

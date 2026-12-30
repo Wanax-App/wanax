@@ -9,7 +9,7 @@ extension View {
     }
 }
 
-/// Third tab: the museums of the Argolid.
+/// Third tab: the museums with Mycenaean collections, Athens first, then the Argolid and the rest of Greece.
 struct MuseumsTab: View {
     @Environment(SiteStore.self) private var store
     @State private var path = NavigationPath()
@@ -17,16 +17,16 @@ struct MuseumsTab: View {
     var body: some View {
         NavigationStack(path: $path) {
             ScrollView {
-                LazyVStack(alignment: .leading, spacing: 44) {
+                LazyVStack(alignment: .leading, spacing: 36) {
                     ForEach(store.museums) { museum in
                         NavigationLink(value: museum) { MuseumCard(museum: museum) }
                             .buttonStyle(PressableStyle())
-                            .reveal()
                     }
                 }
-                .padding(.vertical, 24)
+                .padding(.top, 8)
+                .padding(.bottom, 32)
             }
-            .displayTitle(String(localized: "Museums", bundle: .chosen))
+            .navigationTitle(String(localized: "Museums", bundle: .chosen))
             .guideDestinations()
         }
         .onAppear {
@@ -44,26 +44,25 @@ private struct MuseumCard: View {
     let museum: Museum
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 14) {
+        VStack(alignment: .leading, spacing: 12) {
             if let photo = museum.photos.first {
-                SitePhoto(asset: photo.asset)
+                Color.clear
                     .aspectRatio(3 / 2, contentMode: .fit)
+                    .overlay { SitePhoto(photo: photo, pixels: 1320) }
             }
-            VStack(alignment: .leading, spacing: 8) {
-                CaptionLabel(text: museum.city.resolved)
+            VStack(alignment: .leading, spacing: 4) {
                 Text(museum.name.resolved)
                     .font(.sectionTitle)
                     .fixedSize(horizontal: false, vertical: true)
-                Text(museum.summary.resolved)
+                Text(museum.city.resolved + " · " + String(localized: "\(museum.exhibits.count) exhibits", bundle: .chosen))
                     .font(.detail)
                     .foregroundStyle(.secondary)
+                Text(museum.summary.resolved)
+                    .font(.detail)
                     .fixedSize(horizontal: false, vertical: true)
-                Text("\(museum.exhibits.count) exhibits")
-                    .font(.label)
-                    .tracking(1.2)
                     .padding(.top, 2)
             }
-            .padding(.horizontal, 20)
+            .pageMargin()
         }
         .contentShape(Rectangle())
     }
@@ -74,61 +73,57 @@ struct MuseumView: View {
     @Environment(SiteStore.self) private var store
     let museum: Museum
 
+    @State private var headlineBottom = CGFloat.infinity
     private let columns = [GridItem(.flexible(), spacing: 14, alignment: .top), GridItem(.flexible(), spacing: 14, alignment: .top)]
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 32) {
-                PhotoGallery(photos: museum.photos)
-                VStack(alignment: .leading, spacing: 10) {
-                    CaptionLabel(text: museum.city.resolved)
+                if let photo = museum.photos.first { PagePhoto(photo: photo) }
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(museum.city.resolved)
+                        .font(.detail)
+                        .foregroundStyle(.secondary)
                     Text(museum.name.resolved)
                         .font(.siteTitle)
-                        .reveal()
                         .fixedSize(horizontal: false, vertical: true)
-                    Rectangle()
-                        .frame(width: 36, height: 1)
-                        .padding(.vertical, 4)
-                    ForEach(museum.description.resolved, id: \.self) { paragraph in
-                        Text(paragraph)
-                            .font(.reading)
-                            .lineSpacing(5)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
+                        .headline(bottom: $headlineBottom)
+                        .accessibilityAddTraits(.isHeader)
                     if let site = store.site(id: museum.siteId) {
-                        NavigationLink(value: site) {
-                            Text("On the map")
-                                .font(.detail)
-                                .underline()
-                        }
-                        .padding(.top, 4)
+                        ShowOnMapButton(site: site)
+                            .padding(.top, 4)
                     }
                 }
-                .padding(.horizontal, 20)
+                .pageMargin()
+
+                PageText(paragraphs: museum.description.resolved, photos: museum.photos)
 
                 VStack(alignment: .leading, spacing: 16) {
                     Text("Exhibits")
                         .font(.sectionTitle)
-                    LazyVGrid(columns: columns, spacing: 28) {
+                        .accessibilityAddTraits(.isHeader)
+                    LazyVGrid(columns: columns, spacing: 24) {
                         ForEach(museum.exhibits) { exhibit in
                             NavigationLink(value: exhibit) { ExhibitCard(exhibit: exhibit) }
                                 .buttonStyle(PressableStyle())
-                                .edgeFade()
                         }
                     }
                 }
-                .padding(.horizontal, 20)
+                .pageMargin()
 
                 if let site = store.site(id: museum.siteId) {
-                    VisitCard(site: site)
-                    DirectionsButton(site: site)
+                    VStack(alignment: .leading, spacing: 16) {
+                        VisitCard(site: site)
+                        DirectionsButton(site: site)
+                    }
                 }
 
                 LiteratureList(sources: museum.bibliography)
             }
             .padding(.bottom, 48)
+            .coordinateSpace(.named(Theme.pageSpace))
         }
-        .displayTitle(museum.name.resolved)
+        .pageTitle(museum.name.resolved, headlineBottom: headlineBottom)
     }
 }
 
@@ -137,17 +132,17 @@ struct ExhibitCard: View {
     let exhibit: Exhibit
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 2) {
             Color.clear
                 .aspectRatio(1, contentMode: .fit)
                 .overlay {
                     if let photo = exhibit.photos.first {
-                        SitePhoto(asset: photo.asset, pixels: 600)
+                        SitePhoto(photo: photo, pixels: 600)
                     }
                 }
-                .clipped()
+                .padding(.bottom, 6)
             Text(exhibit.name.resolved)
-                .font(.display(16, semibold: true, relativeTo: .headline))
+                .font(.detail.weight(.semibold))
                 .fixedSize(horizontal: false, vertical: true)
             Text(exhibit.dating.resolved)
                 .font(.label)
@@ -161,55 +156,45 @@ struct ExhibitCard: View {
 struct ExhibitView: View {
     @Environment(SiteStore.self) private var store
     let exhibit: Exhibit
+    @State private var headlineBottom = CGFloat.infinity
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 32) {
-                PhotoGallery(photos: exhibit.photos)
-                VStack(alignment: .leading, spacing: 10) {
-                    CaptionLabel(text: exhibit.material.resolved + " · " + exhibit.dating.resolved)
+                if let photo = exhibit.photos.first { PagePhoto(photo: photo) }
+                VStack(alignment: .leading, spacing: 6) {
+                    Text(exhibit.material.resolved + " · " + exhibit.dating.resolved)
+                        .font(.detail)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
                     Text(exhibit.name.resolved)
                         .font(.siteTitle)
-                        .reveal()
                         .fixedSize(horizontal: false, vertical: true)
-                    Rectangle()
-                        .frame(width: 36, height: 1)
-                        .padding(.vertical, 4)
-                    findSpot
-                    if let museum = store.museum(holding: exhibit) {
-                        NavigationLink(value: museum) {
-                            Text("Museum: \(museum.name.resolved)")
-                                .font(.detail)
-                                .underline()
+                        .headline(bottom: $headlineBottom)
+                        .accessibilityAddTraits(.isHeader)
+                    VStack(alignment: .leading, spacing: 6) {
+                        findSpot
+                        if let museum = store.museum(holding: exhibit) {
+                            PageLink(value: museum, text: Text("Museum: \(museum.name.resolved)"))
                         }
                     }
+                    .padding(.top, 6)
                 }
-                .padding(.horizontal, 20)
+                .pageMargin()
 
-                VStack(alignment: .leading, spacing: 16) {
-                    ForEach(exhibit.description.resolved, id: \.self) { paragraph in
-                        Text(paragraph)
-                            .font(.reading)
-                            .lineSpacing(5)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                }
-                .padding(.horizontal, 20)
+                PageText(paragraphs: exhibit.description.resolved, photos: exhibit.photos)
 
                 LiteratureList(sources: exhibit.bibliography)
             }
             .padding(.bottom, 48)
+            .coordinateSpace(.named(Theme.pageSpace))
         }
-        .displayTitle(exhibit.name.resolved)
+        .pageTitle(exhibit.name.resolved, headlineBottom: headlineBottom)
     }
 
     @ViewBuilder private var findSpot: some View {
         if let site = exhibit.foundAt.flatMap(store.site(id:)) {
-            NavigationLink(value: site) {
-                Text("Found: \(site.name.resolved)")
-                    .font(.detail)
-                    .underline()
-            }
+            PageLink(value: site, text: Text("Found: \(site.name.resolved)"))
         } else if let place = exhibit.findSpot {
             Text("Found: \(place.resolved)")
                 .font(.detail)
@@ -226,7 +211,8 @@ struct FindsInMuseums: View {
             VStack(alignment: .leading, spacing: 16) {
                 Text("Finds in museums")
                     .font(.sectionTitle)
-                    .padding(.horizontal, 20)
+                    .accessibilityAddTraits(.isHeader)
+                    .pageMargin()
                 ScrollView(.horizontal) {
                     HStack(alignment: .top, spacing: 14) {
                         ForEach(exhibits) { exhibit in
@@ -235,11 +221,12 @@ struct FindsInMuseums: View {
                                     .frame(width: 150)
                             }
                             .buttonStyle(PressableStyle())
-                            .edgeFade()
                         }
                     }
-                    .padding(.horizontal, 20)
+                    .scrollTargetLayout()
+                    .pageMargin()
                 }
+                .scrollTargetBehavior(.viewAligned)
                 .scrollIndicators(.hidden)
             }
         }
@@ -257,6 +244,7 @@ struct LiteratureList: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text("Literature")
                     .font(.sectionTitle)
+                    .accessibilityAddTraits(.isHeader)
                 ForEach(sources, id: \.self) { source in
                     VStack(alignment: .leading, spacing: 3) {
                         Text(source)
@@ -266,16 +254,16 @@ struct LiteratureList: View {
                         if let url = store.openAccess[source] {
                             Link(destination: url) {
                                 Label(String(localized: "Read online", bundle: .chosen), systemImage: "arrow.up.right")
-                                    .labelStyle(.titleAndIcon)
-                                    .font(.label)
-                                    .underline()
+                                    .labelStyle(TrailingIconLabelStyle())
+                                    .font(.label.weight(.medium))
                             }
+                            .foregroundStyle(.primary)
                             .accessibilityHint(Text("Opens a free copy of this source"))
                         }
                     }
                 }
             }
-            .padding(.horizontal, 20)
+            .pageMargin()
         }
     }
 }

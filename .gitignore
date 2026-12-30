@@ -3,3 +3,5 @@ DerivedData/
 xcuserdata/
 .DS_Store
 appstore/raw/
+appstore/video/
+scripts/film/driver/Driver.xcodeproj/project.xcworkspace/

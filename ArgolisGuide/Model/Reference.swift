@@ -12,6 +12,10 @@ struct Reference: Codable {
     struct Phase: Codable, Hashable {
         let name: LocalizedText
         let dates: LocalizedText
+        /// Crete and the Cyclades have phases of their own; nil for the mainland.
+        let area: Area?
+
+        enum Area: String, Codable { case crete, cyclades }
     }
 
     struct Term: Codable, Hashable {

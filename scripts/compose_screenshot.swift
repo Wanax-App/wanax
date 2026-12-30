@@ -1,37 +1,116 @@
-// Lays out one App Store screenshot: a caption in Playfair Display over the raw simulator shot,
-// on a white page (black for the dark-mode shot), 1320 × 2868 without transparency.
+// One App Store screenshot, 1320 × 2868, no transparency: a small label, a headline in Playfair Display,
+// a line or two in New York, and the simulator shot inside a drawn iPhone, on pure white or pure black.
 //
 //     swiftc -O -o compose scripts/compose_screenshot.swift
-//     compose font.ttf raw.png out.png "Caption" 0|1
+//     compose playfair.ttf raw.png out.png "Label" "Headline" "Text" 0|1      (1: black page)
 import AppKit
 import CoreText
 
 let a = CommandLine.arguments
 CTFontManagerRegisterFontsForURL(URL(fileURLWithPath: a[1]) as CFURL, .process, nil)
-let raw = NSImage(contentsOfFile: a[2])!, out = a[3], caption = a[4], dark = a[5] == "1"
+let raw = NSImage(contentsOfFile: a[2])!, out = a[3]
+let dark = a[7] == "1"
+/// A one- or two-letter word («з», «й», «η», «to») never ends a line.
+func tie(_ s: String) -> String {
+    s.replacingOccurrences(of: #"(?<=^|\s)(\p{L}{1,2}) "#, with: "$1\u{00A0}", options: .regularExpression)
+}
+let label = a[4], headline = tie(a[5]), text = tie(a[6])
+
 let W = 1320.0, H = 2868.0
-let bg = dark ? NSColor.black : NSColor.white, fg = dark ? NSColor.white : NSColor.black
+let ground = dark ? NSColor.black : NSColor.white
+let ink = dark ? NSColor.white : NSColor.black
+let quiet = dark ? NSColor(white: 0.53, alpha: 1) : NSColor(white: 0.43, alpha: 1)
+
+func newYork(_ size: Double, _ weight: NSFont.Weight) -> NSFont {
+    let base = NSFont.systemFont(ofSize: size, weight: weight)
+    return NSFont(descriptor: base.fontDescriptor.withDesign(.serif)!, size: size)!
+}
+func block(_ string: String, _ font: NSFont, _ color: NSColor, lineHeight: Double, kern: Double = 0) -> NSAttributedString {
+    let para = NSMutableParagraphStyle()
+    para.alignment = .center
+    para.lineHeightMultiple = lineHeight
+    para.lineBreakStrategy = .standard
+    return NSAttributedString(string: string, attributes: [.font: font, .foregroundColor: color, .paragraphStyle: para, .kern: kern])
+}
+
 let cg = CGContext(data: nil, width: Int(W), height: Int(H), bitsPerComponent: 8, bytesPerRow: 0,
                    space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue)!
 NSGraphicsContext.saveGraphicsState()
 NSGraphicsContext.current = NSGraphicsContext(cgContext: cg, flipped: false)
-bg.setFill(); NSRect(x: 0, y: 0, width: W, height: H).fill()
-// Caption: Playfair Display, centred, up to two lines.
-let font = NSFont(name: "PlayfairDisplay-Regular", size: 92) ?? NSFont.systemFont(ofSize: 92)
-let para = NSMutableParagraphStyle(); para.alignment = .center; para.lineHeightMultiple = 1.0
-let attrs: [NSAttributedString.Key: Any] = [.font: font, .foregroundColor: fg, .paragraphStyle: para]
-let text = NSAttributedString(string: caption, attributes: attrs)
-let box = text.boundingRect(with: NSSize(width: W - 200, height: 400), options: [.usesLineFragmentOrigin])
-let top = 560.0
-text.draw(with: NSRect(x: 100, y: H - 150 - (top - 150 + box.height) / 2 - 20, width: W - 200, height: box.height), options: [.usesLineFragmentOrigin])
-// A thin rule under the caption, as on the app's pages.
-fg.setFill(); NSRect(x: W / 2 - 40, y: H - top + 10, width: 80, height: 3).fill()
-// The screenshot below, scaled, with rounded corners and a hairline border.
-let sh = H - top - 70, sw = sh * 1320 / 2868
-let frame = NSRect(x: (W - sw) / 2, y: 70, width: sw, height: sh)
-let path = NSBezierPath(roundedRect: frame, xRadius: 70, yRadius: 70)
-NSGraphicsContext.saveGraphicsState(); path.addClip(); raw.draw(in: frame); NSGraphicsContext.restoreGraphicsState()
-(dark ? NSColor(white: 1, alpha: 0.25) : NSColor(white: 0, alpha: 0.18)).setStroke(); path.lineWidth = 3; path.stroke()
+ground.setFill(); NSRect(x: 0, y: 0, width: W, height: H).fill()
+
+// Text, from the top down. `y` is the distance from the top edge.
+var y = 170.0
+func draw(_ s: NSAttributedString, width: Double, after gap: Double) {
+    y += gap
+    func height(_ w: Double) -> Double {
+        s.boundingRect(with: NSSize(width: w, height: 1000), options: [.usesLineFragmentOrigin, .usesFontLeading]).height
+    }
+    // Balanced lines: the narrowest width that still needs no more lines than the full width,
+    // so a line never ends with one lonely word.
+    let full = height(width)
+    var low = width / 3, high = width
+    while high - low > 2 {
+        let mid = (low + high) / 2
+        if height(mid) > full + 1 { low = mid } else { high = mid }
+    }
+    let box = NSSize(width: high, height: full)
+    s.draw(with: NSRect(x: (W - box.width) / 2, y: H - y - box.height, width: box.width, height: box.height),
+           options: [.usesLineFragmentOrigin, .usesFontLeading])
+    y += box.height
+}
+draw(block(label, newYork(46, .semibold), quiet, lineHeight: 1), width: W - 200, after: 0)
+// Playfair has no Greek. A headline takes two lines at most: a long one is set smaller.
+let greek = headline.range(of: #"\p{Greek}"#, options: .regularExpression) != nil
+func display(_ size: Double) -> NSFont { greek ? newYork(size * 0.95, .regular) : NSFont(name: "PlayfairDisplay-Regular", size: size)! }
+func lines(_ size: Double) -> Double {
+    func height(_ s: String) -> Double { block(s, display(size), ink, lineHeight: 0.92, kern: -1).boundingRect(with: NSSize(width: W - 170, height: 2000), options: [.usesLineFragmentOrigin, .usesFontLeading]).height }
+    return (height(headline) / height("X")).rounded()
+}
+let size = stride(from: 116.0, through: 70, by: -2).first { lines($0) <= 2 } ?? 70
+draw(block(headline, display(size), ink, lineHeight: 0.92, kern: -1), width: W - 170, after: 22)
+draw(block(text, newYork(48, .regular), quiet, lineHeight: 1.12), width: W - 280, after: 30)
+
+// The phone: a thin metal band, a black border, the screen, the Dynamic Island and the side buttons.
+let phoneWidth = 920.0, band = 7.0, border = 26.0
+let screenWidth = phoneWidth - 2 * (band + border)
+let screenHeight = screenWidth * 2868 / 1320
+let phoneHeight = screenHeight + 2 * (band + border)
+// The phone stands at the same place on every banner, whatever the length of the text above it.
+let phoneTop = H - 120 - phoneHeight
+let phone = NSRect(x: (W - phoneWidth) / 2, y: H - phoneTop - phoneHeight, width: phoneWidth, height: phoneHeight)
+let screenRadius = screenWidth * 0.142
+let metal = dark ? NSColor(white: 0.30, alpha: 1) : NSColor(white: 0.72, alpha: 1)
+let metalEdge = dark ? NSColor(white: 0.42, alpha: 1) : NSColor(white: 0.60, alpha: 1)
+
+// Buttons sit behind the band: action and volume on the left, side button and camera control on the right.
+metal.setFill()
+let button = 9.0
+for (top, length) in [(0.185, 0.045), (0.265, 0.085), (0.375, 0.085)] {
+    NSBezierPath(roundedRect: NSRect(x: phone.minX - button + 2, y: phone.maxY - phoneHeight * (top + length), width: button + 4, height: phoneHeight * length), xRadius: 4, yRadius: 4).fill()
+}
+for (top, length) in [(0.30, 0.13), (0.62, 0.075)] {
+    NSBezierPath(roundedRect: NSRect(x: phone.maxX - 6, y: phone.maxY - phoneHeight * (top + length), width: button + 4, height: phoneHeight * length), xRadius: 4, yRadius: 4).fill()
+}
+let outer = NSBezierPath(roundedRect: phone, xRadius: screenRadius + band + border, yRadius: screenRadius + band + border)
+metal.setFill(); outer.fill()
+metalEdge.setStroke(); outer.lineWidth = 2; outer.stroke()
+let inner = phone.insetBy(dx: band, dy: band)
+NSColor.black.setFill()
+NSBezierPath(roundedRect: inner, xRadius: screenRadius + border, yRadius: screenRadius + border).fill()
+let screen = inner.insetBy(dx: border, dy: border)
+let screenPath = NSBezierPath(roundedRect: screen, xRadius: screenRadius, yRadius: screenRadius)
+NSGraphicsContext.saveGraphicsState()
+screenPath.addClip()
+NSGraphicsContext.current?.imageInterpolation = .high
+raw.draw(in: screen)
+NSGraphicsContext.restoreGraphicsState()
+// Dynamic Island, to scale with a 440-point-wide screen.
+let unit = screenWidth / 440
+let island = NSRect(x: screen.midX - 63 * unit, y: screen.maxY - 11 * unit - 37 * unit, width: 126 * unit, height: 37 * unit)
+NSColor.black.setFill()
+NSBezierPath(roundedRect: island, xRadius: island.height / 2, yRadius: island.height / 2).fill()
+
 NSGraphicsContext.restoreGraphicsState()
 let rep = NSBitmapImageRep(cgImage: cg.makeImage()!)
 try! rep.representation(using: .png, properties: [:])!.write(to: URL(fileURLWithPath: out))
