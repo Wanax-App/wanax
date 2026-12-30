@@ -25,7 +25,7 @@ Mycenae,Tiryns,Argos,Epidaurus,Pylos,Argolid,Linear B,archaeology,Homer,museum,r
 **Промотекст (меняется без проверки)** (168 симв.)
 
 ```text
-214 sites and museums of Mycenaean, Minoan and Cycladic Greece on one map, from Mycenae to Knossos and Akrotiri. Scholarly texts, opening hours, tickets. Works offline.
+215 sites and museums of Mycenaean, Minoan and Cycladic Greece on one map, from Mycenae to Knossos and Akrotiri. Scholarly texts, opening hours, tickets. Works offline.
 ```
 
 **Описание** (2791 симв.)
@@ -34,11 +34,10 @@ Mycenae,Tiryns,Argos,Epidaurus,Pylos,Argolid,Linear B,archaeology,Homer,museum,r
 A guide to Mycenaean Greece for travellers who come to the Lion Gate for more than a photo. A map, scholarly site descriptions, museum catalogues and what you need on the road, in one app, in English, Ukrainian and Greek.
 
 THE MAP
-• 214 sites, their parts and museums: citadels, palaces, villas, tholos tombs, cemeteries, sanctuaries, sacred caves and bridges
+• 215 sites, their parts and museums: citadels, palaces, villas, tholos tombs, cemeteries, sanctuaries, sacred caves and bridges
 • The Argolid in depth, plus Corinthia, Attica, Boeotia, Messenia, Laconia, Minoan Crete with Knossos and Phaistos, the Cyclades with Akrotiri, and western Anatolia
 • Markers drawn from Linear B, the script the Mycenaeans themselves wrote
 • A timeline from the Early Bronze Age to Byzantium, with eras of their own for Crete and the Cyclades; multi-period sites appear in every period they belong to
-• The outline of the Argive plain on the map
 • Search by name, type or region: "tholos", "Messenia", "gate"
 
 THE SITES
@@ -54,7 +53,7 @@ ON THE ROAD
 • See at a glance whether a site is open now and whether entry is free today
 • Mark places "Want to visit" or "Been here"
 • Your own folders, say one for each day of the trip, with a route through them in Google Maps or Apple Maps
-• Progress by region: how many of the 214 places you have seen; the map can show only your marked or unseen places
+• Progress by region: how many of the 215 places you have seen; the map can show only your marked or unseen places
 
 THE MUSEUMS
 • Catalogues of 14 museums with Mycenaean collections, among them the National Archaeological Museum in Athens, Mycenae, Nafplio, Thebes, Nemea and Heraklion
@@ -96,7 +95,7 @@ WANAX: Мікенська Греція
 **Промотекст (меняется без проверки)** (162 симв.)
 
 ```text
-214 пам’яток і музеїв мікенської, мінойської та кікладської Греції на одній мапі. Наукові тексти, години роботи та квитки, власні списки місць. Працює без мережі.
+215 пам’яток і музеїв мікенської, мінойської та кікладської Греції на одній мапі. Наукові тексти, години роботи та квитки, власні списки місць. Працює без мережі.
 ```
 
 **Описание** (2672 симв.)
@@ -105,11 +104,10 @@ WANAX: Мікенська Греція
 Путівник мікенською Грецією для тих, хто їде до Левової брами не лише заради фотографії. Мапа, наукові описи, музейні каталоги та все потрібне в поїздці — в одному застосунку, українською, грецькою та англійською.
 
 МАПА
-• 214 пам’яток, їхніх частин і музеїв: цитаделі, палаци, вілли, толоси, некрополі, святилища, священні печери й мости
+• 215 пам’яток, їхніх частин і музеїв: цитаделі, палаци, вілли, толоси, некрополі, святилища, священні печери й мости
 • Арголіда докладно, а також Коринфія, Аттика, Беотія, Мессенія, Лаконія, мінойський Крит із Кноссом і Фестом, Кіклади з Акротірі та західна Анатолія
 • Мітки — знаки лінійного письма Б, яким писали самі мікенці
 • Шкала епох: від раннього бронзового віку до Візантії, окремо для Криту й Кіклад; пам’ятки з кількома епохами враховано в кожній
-• Контур Аргоської рівнини на мапі
 • Пошук за назвою, типом і регіоном: «толос», «Мессенія», «брама»
 
 ПАМ’ЯТКИ
@@ -125,7 +123,7 @@ WANAX: Мікенська Греція
 • Одразу видно, чи відчинено зараз і чи безкоштовний сьогодні вхід
 • Позначки «Хочу відвідати» й «Відвідано»
 • Власні папки, наприклад на кожен день поїздки, з маршрутом по них у Google Maps або Apple Maps
-• Рахунок за регіонами: скільки з 214 місць ви вже бачили; на мапі можна лишити тільки позначені або ще не відвідані
+• Рахунок за регіонами: скільки з 215 місць ви вже бачили; на мапі можна лишити тільки позначені або ще не відвідані
 
 МУЗЕЇ
 • Каталоги 14 музеїв із мікенськими колекціями, серед них Національний археологічний музей в Афінах, Мікени, Нафпліо, Фіви, Немея та Іракліон
@@ -167,7 +165,7 @@ WANAX: Μυκηναϊκή Ελλάδα
 **Промотекст (меняется без проверки)** (154 симв.)
 
 ```text
-214 μνημεία και μουσεία του μυκηναϊκού, μινωικού και κυκλαδικού κόσμου σε έναν χάρτη. Επιστημονικά κείμενα, ώρες λειτουργίας και εισιτήρια. Χωρίς σύνδεση.
+215 μνημεία και μουσεία του μυκηναϊκού, μινωικού και κυκλαδικού κόσμου σε έναν χάρτη. Επιστημονικά κείμενα, ώρες λειτουργίας και εισιτήρια. Χωρίς σύνδεση.
 ```
 
 **Описание** (3064 симв.)
@@ -176,11 +174,10 @@ WANAX: Μυκηναϊκή Ελλάδα
 Οδηγός της μυκηναϊκής Ελλάδας για όσους πηγαίνουν στην Πύλη των Λεόντων όχι μόνο για μια φωτογραφία. Χάρτης, επιστημονικές περιγραφές, κατάλογοι μουσείων και ό,τι χρειάζεται στο ταξίδι, σε μία εφαρμογή, στα ελληνικά, τα αγγλικά και τα ουκρανικά.
 
 Ο ΧΑΡΤΗΣ
-• 214 μνημεία με τα μέρη τους και μουσεία: ακροπόλεις, ανάκτορα, επαύλεις, θολωτοί τάφοι, νεκροταφεία, ιερά, ιερά σπήλαια και γέφυρες
+• 215 μνημεία με τα μέρη τους και μουσεία: ακροπόλεις, ανάκτορα, επαύλεις, θολωτοί τάφοι, νεκροταφεία, ιερά, ιερά σπήλαια και γέφυρες
 • Η Αργολίδα αναλυτικά, και ακόμη Κορινθία, Αττική, Βοιωτία, Μεσσηνία, Λακωνία, η μινωική Κρήτη με την Κνωσό και τη Φαιστό, οι Κυκλάδες με το Ακρωτήρι και η δυτική Ανατολία
 • Τα σημάδια είναι σημεία της Γραμμικής Β, της γραφής των ίδιων των Μυκηναίων
 • Εποχές από την Πρώιμη Εποχή του Χαλκού έως το Βυζάντιο, με δική τους σειρά για την Κρήτη και τις Κυκλάδες· τα μνημεία με πολλές φάσεις εμφανίζονται σε καθεμία
-• Το περίγραμμα της αργολικής πεδιάδας στον χάρτη
 • Αναζήτηση με όνομα, είδος ή περιοχή: «θολωτός», «Μεσσηνία», «πύλη»
 
 ΤΑ ΜΝΗΜΕΙΑ
@@ -196,7 +193,7 @@ WANAX: Μυκηναϊκή Ελλάδα
 • Φαίνεται αμέσως αν ένα μνημείο είναι ανοιχτό τώρα και αν η είσοδος είναι σήμερα ελεύθερη
 • Σημειώσεις «Θέλω να πάω» και «Έχω πάει»
 • Δικοί σας φάκελοι, για παράδειγμα ένας για κάθε μέρα του ταξιδιού, με διαδρομή στους Χάρτες Google ή Apple
-• Πρόοδος ανά περιοχή: πόσα από τα 214 μέρη έχετε δει· ο χάρτης μπορεί να δείχνει μόνο όσα έχετε σημειώσει ή δεν έχετε επισκεφθεί
+• Πρόοδος ανά περιοχή: πόσα από τα 215 μέρη έχετε δει· ο χάρτης μπορεί να δείχνει μόνο όσα έχετε σημειώσει ή δεν έχετε επισκεφθεί
 
 ΤΑ ΜΟΥΣΕΙΑ
 • Κατάλογοι 14 μουσείων με μυκηναϊκές συλλογές, ανάμεσά τους το Εθνικό Αρχαιολογικό Μουσείο στην Αθήνα, οι Μυκήνες, το Ναύπλιο, η Θήβα, η Νεμέα και το Ηράκλειο
@@ -265,7 +262,7 @@ WANAX is an offline archaeological guide to Mycenaean Greece. No account or logi
 | 7 | Экспонат: доспех из Дендры | Museums · Fourteen museums, from Athens to Crete |
 | 8 | Маршрут «Микены и толосы» | Routes · Five day routes |
 | 9 | Силлабарий линейного письма Б | Reference · The signs of Linear B |
-| 10 | Хронология | Chronology · Sixteen periods, with dates |
+| 10 | Хронология | Chronology · Twenty-eight periods, with dates |
 
 Украинские и греческие заголовки и строки под ними — в `scripts/app_store_screenshots.sh`.
 

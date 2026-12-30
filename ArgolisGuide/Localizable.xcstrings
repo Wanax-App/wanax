@@ -281,6 +281,22 @@
         }
       }
     },
+    "%lld of %lld exhibits" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld από %2$lld εκθέματα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Експонати: %1$lld з %2$lld"
+          }
+        }
+      }
+    },
     "%lld places" : {
       "localizations" : {
         "el" : {
@@ -735,6 +751,38 @@
         }
       }
     },
+    "All" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όλα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Усі"
+          }
+        }
+      }
+    },
+    "All exhibits" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όλα τα εκθέματα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Усі експонати"
+          }
+        }
+      }
+    },
     "All periods" : {
       "localizations" : {
         "el" : {
@@ -847,22 +895,6 @@
         }
       }
     },
-    "Argive plain" : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Αργολική πεδιάδα"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Аргоська рівнина"
-          }
-        }
-      }
-    },
     "Argolid" : {
       "localizations" : {
         "el" : {
@@ -875,6 +907,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Арголіда"
+          }
+        }
+      }
+    },
+    "Arms and armour" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Όπλα και πανοπλίες"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зброя та обладунки"
           }
         }
       }
@@ -1167,6 +1215,22 @@
         }
       }
     },
+    "Choose another culture or kind of exhibit." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Επιλέξτε άλλον πολιτισμό ή άλλο είδος εκθέματος."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виберіть іншу культуру чи вид експоната."
+          }
+        }
+      }
+    },
     "Chronology" : {
       "localizations" : {
         "el" : {
@@ -1439,6 +1503,22 @@
         }
       }
     },
+    "Culture" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πολιτισμός"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Культура"
+          }
+        }
+      }
+    },
     "Cyc" : {
       "localizations" : {
         "el" : {
@@ -1483,6 +1563,44 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Кікладська доба"
+          }
+        }
+      }
+    },
+    "Cycladic finds" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κυκλαδικά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cycladic"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кікладські"
+          }
+        }
+      }
+    },
+    "Cycladic site" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κυκλαδική θέση"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кікладська пам’ятка"
           }
         }
       }
@@ -1823,6 +1941,22 @@
         }
       }
     },
+    "Figurines and sculpture" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ειδώλια και γλυπτά"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фігурки та скульптура"
+          }
+        }
+      }
+    },
     "Finds in museums" : {
       "localizations" : {
         "el" : {
@@ -1951,6 +2085,22 @@
         }
       }
     },
+    "Frescoes and painting" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τοιχογραφίες και ζωγραφική"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фрески та розпис"
+          }
+        }
+      }
+    },
     "Full %@" : {
       "localizations" : {
         "el" : {
@@ -2043,6 +2193,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переходить до цитати на цій сторінці"
+          }
+        }
+      }
+    },
+    "Gold, silver and jewellery" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χρυσός, άργυρος και κοσμήματα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Золото, срібло та прикраси"
           }
         }
       }
@@ -2335,6 +2501,22 @@
         }
       }
     },
+    "Kind of exhibit" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Είδος εκθέματος"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вид експоната"
+          }
+        }
+      }
+    },
     "King" : {
       "localizations" : {
         "el" : {
@@ -2347,22 +2529,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Цар"
-          }
-        }
-      }
-    },
-    "Kyk" : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Κυκ"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Кік"
           }
         }
       }
@@ -2639,6 +2805,22 @@
         }
       }
     },
+    "Marble figurine with folded arms" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μαρμάρινο ειδώλιο με σταυρωμένα χέρια"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мармурова фігурка зі схрещеними руками"
+          }
+        }
+      }
+    },
     "Mentioned by Pausanias" : {
       "localizations" : {
         "el" : {
@@ -2731,6 +2913,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Мінойська доба"
+          }
+        }
+      }
+    },
+    "Minoan finds" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μινωικά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minoan"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мінойські"
           }
         }
       }
@@ -2863,6 +3067,28 @@
         }
       }
     },
+    "Mycenaean finds" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Μυκηναϊκά"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mycenaean"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мікенські"
+          }
+        }
+      }
+    },
     "Name, type or region" : {
       "localizations" : {
         "el" : {
@@ -2923,6 +3149,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Папок поки немає"
+          }
+        }
+      }
+    },
+    "No such exhibits" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν υπάρχουν τέτοια εκθέματα"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Таких експонатів немає"
           }
         }
       }
@@ -3295,6 +3537,22 @@
         }
       }
     },
+    "Pottery and clay" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κεραμική και πηλός"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кераміка та глина"
+          }
+        }
+      }
+    },
     "Privacy policy" : {
       "localizations" : {
         "el" : {
@@ -3535,6 +3793,22 @@
         }
       }
     },
+    "Seals" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σφραγίδες"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Печатки"
+          }
+        }
+      }
+    },
     "See on the map" : {
       "localizations" : {
         "el" : {
@@ -3695,6 +3969,22 @@
         }
       }
     },
+    "Sites of the Cycladic culture, whatever their kind, are marked with a marble figurine with folded arms. Such figures were carved on the islands in the 3rd millennium BC." : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι θέσεις του κυκλαδικού πολιτισμού, όποιου είδους κι αν είναι, σημειώνονται με μαρμάρινο ειδώλιο με σταυρωμένα χέρια. Τέτοια ειδώλια λαξεύονταν στα νησιά την 3η χιλιετία π.Χ."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пам’ятки кікладської культури, хоч би якого вони були типу, позначено мармуровою фігуркою зі схрещеними руками. Такі фігурки різьбили на островах у III тис. до н. е."
+          }
+        }
+      }
+    },
     "Sources and licences" : {
       "localizations" : {
         "el" : {
@@ -3723,6 +4013,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Стадіон"
+          }
+        }
+      }
+    },
+    "Stone and ivory carving" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Λιθοτεχνία και ελεφαντουργία"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Різьблення з каменю й кістки"
           }
         }
       }
@@ -3835,22 +4141,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Не вдалося завантажити путівник"
-          }
-        }
-      }
-    },
-    "The outline of the Argive plain is derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data." : {
-      "localizations" : {
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Το περίγραμμα της αργολικής πεδιάδας βασίζεται στο Copernicus WorldDEM-30 © DLR e.V. 2010–2014 και © Airbus Defence and Space GmbH 2014–2018, που παρέχεται στο πλαίσιο του COPERNICUS από την Ευρωπαϊκή Ένωση και τον ESA· με επιφύλαξη παντός δικαιώματος. Οι οργανισμοί που είναι υπεύθυνοι για το πρόγραμμα Copernicus δεν φέρουν ευθύνη για οποιαδήποτε χρήση των δεδομένων."
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Контур Аргоської рівнини побудовано за Copernicus WorldDEM-30 © DLR e.V. 2010–2014 та © Airbus Defence and Space GmbH 2014–2018, надано в межах COPERNICUS Європейським Союзом і ЄКА; усі права захищено. Організації, що відповідають за програму Copernicus, не несуть відповідальності за будь-яке використання даних."
           }
         }
       }
@@ -4267,6 +4557,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Слова в ⟨ ⟩ додав видавець грецького тексту, слова в [ ] він вважав помилкою переписувачів, а […] позначає наші скорочення."
+          }
+        }
+      }
+    },
+    "Writing" : {
+      "localizations" : {
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γραφή"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Писемність"
           }
         }
       }

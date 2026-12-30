@@ -124,7 +124,7 @@ struct PhotoCreditLine: View {
     }
 }
 
-/// Small square photo or, without one, the site's Linear B sign.
+/// Small square photo or, without one, the site's sign.
 struct SiteThumbnail: View {
     let site: Site
     var size: CGFloat = 56
@@ -136,7 +136,7 @@ struct SiteThumbnail: View {
                 // Half as much again, since a wide photo fills the square with its shorter side.
                 SitePhoto(photo: photo, pixels: Int(size * displayScale * 1.5))
             } else {
-                SignGlyph(sign: site.kind.sign, size: size * 0.42)
+                SignGlyph(sign: site.sign, size: size * 0.42)
                     .foregroundStyle(.primary)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .background(Color.secondary.opacity(0.12))

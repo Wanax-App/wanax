@@ -9,24 +9,61 @@ extension View {
     }
 }
 
-/// Third tab: the museums with Mycenaean collections, Athens first, then the Argolid and the rest of Greece.
+/// Third tab: the museums, Athens first, then the Argolid and the rest of Greece. Narrowed to a culture
+/// or a kind of exhibit, it keeps the museums that have such pieces, richest first, and shows the pieces.
 struct MuseumsTab: View {
     @Environment(SiteStore.self) private var store
     @State private var path = NavigationPath()
+    @State private var era: ExhibitEra?
+    @State private var kind: ExhibitKind?
 
     var body: some View {
+        let shown = museums
         NavigationStack(path: $path) {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 36) {
-                    ForEach(store.museums) { museum in
-                        NavigationLink(value: museum) { MuseumCard(museum: museum) }
+                    Picker(String(localized: "Culture", bundle: .chosen), selection: $era.animation(Theme.spring)) {
+                        Text("All").tag(ExhibitEra?.none)
+                        ForEach(ExhibitEra.allCases) { Text($0.title.chosen).tag(ExhibitEra?.some($0)) }
+                    }
+                    .pickerStyle(.segmented)
+                    .pageMargin()
+                    ForEach(shown, id: \.museum.id) { museum, finds in
+                        VStack(alignment: .leading, spacing: 16) {
+                            NavigationLink(value: museum) {
+                                MuseumCard(museum: museum, shown: isFiltered ? finds.count : nil)
+                            }
                             .buttonStyle(PressableStyle())
+                            if isFiltered { ExhibitRow(exhibits: finds) }
+                        }
+                    }
+                    if shown.isEmpty {
+                        ContentUnavailableView {
+                            Text("No such exhibits")
+                        } description: {
+                            Text("Choose another culture or kind of exhibit.")
+                        }
                     }
                 }
                 .padding(.top, 8)
                 .padding(.bottom, 32)
             }
             .navigationTitle(String(localized: "Museums", bundle: .chosen))
+            .navigationSubtitle(kind.map { String(localized: $0.title.chosen) } ?? "")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Menu {
+                        Picker(String(localized: "Kind of exhibit", bundle: .chosen), selection: $kind.animation(Theme.spring)) {
+                            Text("All exhibits").tag(ExhibitKind?.none)
+                            ForEach(ExhibitKind.allCases) { Text($0.title.chosen).tag(ExhibitKind?.some($0)) }
+                        }
+                    } label: {
+                        Image(systemName: kind == nil ? "line.3.horizontal.decrease" : "line.3.horizontal.decrease.circle.fill")
+                    }
+                    .accessibilityLabel(Text("Kind of exhibit"))
+                    .accessibilityValue(kind.map { Text($0.title.chosen) } ?? Text("All exhibits"))
+                }
+            }
             .guideDestinations()
         }
         .onAppear {
@@ -38,10 +75,25 @@ struct MuseumsTab: View {
             }
         }
     }
+
+    private var isFiltered: Bool { era != nil || kind != nil }
+
+    private var museums: [(museum: Museum, finds: [Exhibit])] {
+        let all = store.museums.map { museum in
+            (museum: museum, finds: museum.exhibits.filter { exhibit in
+                (era.map(exhibit.eras.contains) ?? true) && (kind.map { $0 == exhibit.kind } ?? true)
+            })
+        }
+        guard isFiltered else { return all }
+        // `sorted` keeps the order of equals, so ties stay as in the data: Athens, the Argolid, the rest.
+        return all.filter { !$0.finds.isEmpty }.sorted { $0.finds.count > $1.finds.count }
+    }
 }
 
 private struct MuseumCard: View {
     let museum: Museum
+    /// How many of its exhibits pass the filter; nil when nothing is filtered.
+    var shown: Int?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -54,7 +106,7 @@ private struct MuseumCard: View {
                 Text(museum.name.resolved)
                     .font(.sectionTitle)
                     .fixedSize(horizontal: false, vertical: true)
-                Text(museum.city.resolved + " · " + String(localized: "\(museum.exhibits.count) exhibits", bundle: .chosen))
+                Text(museum.city.resolved + " · " + count)
                     .font(.detail)
                     .foregroundStyle(.secondary)
                 Text(museum.summary.resolved)
@@ -65,6 +117,14 @@ private struct MuseumCard: View {
             .pageMargin()
         }
         .contentShape(Rectangle())
+    }
+
+    private var count: String {
+        if let shown {
+            String(localized: "\(shown) of \(museum.exhibits.count) exhibits", bundle: .chosen)
+        } else {
+            String(localized: "\(museum.exhibits.count) exhibits", bundle: .chosen)
+        }
     }
 }
 
@@ -213,23 +273,32 @@ struct FindsInMuseums: View {
                     .font(.sectionTitle)
                     .accessibilityAddTraits(.isHeader)
                     .pageMargin()
-                ScrollView(.horizontal) {
-                    HStack(alignment: .top, spacing: 14) {
-                        ForEach(exhibits) { exhibit in
-                            NavigationLink(value: exhibit) {
-                                ExhibitCard(exhibit: exhibit)
-                                    .frame(width: 150)
-                            }
-                            .buttonStyle(PressableStyle())
-                        }
-                    }
-                    .scrollTargetLayout()
-                    .pageMargin()
-                }
-                .scrollTargetBehavior(.viewAligned)
-                .scrollIndicators(.hidden)
+                ExhibitRow(exhibits: exhibits)
             }
         }
+    }
+}
+
+/// Exhibits side by side, scrolled across the page.
+private struct ExhibitRow: View {
+    let exhibits: [Exhibit]
+
+    var body: some View {
+        ScrollView(.horizontal) {
+            HStack(alignment: .top, spacing: 14) {
+                ForEach(exhibits) { exhibit in
+                    NavigationLink(value: exhibit) {
+                        ExhibitCard(exhibit: exhibit)
+                            .frame(width: 150)
+                    }
+                    .buttonStyle(PressableStyle())
+                }
+            }
+            .scrollTargetLayout()
+            .pageMargin()
+        }
+        .scrollTargetBehavior(.viewAligned)
+        .scrollIndicators(.hidden)
     }
 }
 

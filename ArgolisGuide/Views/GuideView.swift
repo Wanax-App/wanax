@@ -377,22 +377,31 @@ struct TimelineBar: View {
     @Binding var era: MapEra
 
     var body: some View {
-        ScrollView(.horizontal) {
-            GlassEffectContainer(spacing: 6) {
-                HStack(spacing: 6) {
-                    LayersMenu()
-                    chip(.all, title: String(localized: "All periods", bundle: .chosen), dates: "")
-                    chip(.pausanias, title: String(localized: "Mentioned by Pausanias", bundle: .chosen), dates: String(localized: "2nd century AD", bundle: .chosen))
-                    ForEach(Period.allCases.filter { $0 != .museums }) { item in
-                        chip(.period(item), title: String(localized: item.title.chosen), dates: String(localized: item.dates.chosen))
+        ScrollViewReader { proxy in
+            ScrollView(.horizontal) {
+                GlassEffectContainer(spacing: 6) {
+                    HStack(spacing: 6) {
+                        LayersMenu()
+                        chip(.all, title: String(localized: "All periods", bundle: .chosen), dates: "")
+                        chip(.pausanias, title: String(localized: "Mentioned by Pausanias", bundle: .chosen), dates: String(localized: "2nd century AD", bundle: .chosen))
+                        ForEach(Period.allCases.filter { $0 != .museums }) { item in
+                            chip(.period(item), title: String(localized: item.title.chosen), dates: String(localized: item.dates.chosen))
+                                .id(MapEra.period(item))
+                        }
                     }
                 }
+                .padding(.horizontal, 12)
+                .padding(.vertical, 4)
             }
-            .padding(.horizontal, 12)
-            .padding(.vertical, 4)
+            .scrollIndicators(.hidden)
+            .scrollClipDisabled()
+            .task {
+                // The period preselected for a screenshot stands further along than the screen reaches.
+                guard ScreenshotScene.current == .middleBronze else { return }
+                try? await Task.sleep(for: .seconds(1))
+                proxy.scrollTo(era, anchor: .center)
+            }
         }
-        .scrollIndicators(.hidden)
-        .scrollClipDisabled()
         .sensoryFeedback(.selection, trigger: era)
     }
 
@@ -422,9 +431,8 @@ struct TimelineBar: View {
     }
 }
 
-/// Filters the sites on the map by the reader's marks and shows or hides the plain outline.
+/// Filters the sites on the map by the reader's marks.
 struct LayersMenu: View {
-    @AppStorage("showPlain") private var showPlain = true
     @AppStorage("placesFilter") private var placesFilter = "all"
 
     var body: some View {
@@ -435,12 +443,10 @@ struct LayersMenu: View {
                 Text("Been here").tag("visited")
                 Text("Not visited yet").tag("notVisited")
             }
-            Divider()
-            Toggle(String(localized: "Argive plain", bundle: .chosen), isOn: $showPlain)
         } label: {
             Image(systemName: "square.3.layers.3d")
                 .font(.body.weight(.medium))
-                .symbolEffect(.bounce, value: "\(showPlain)\(placesFilter)")
+                .symbolEffect(.bounce, value: placesFilter)
                 .foregroundStyle(.primary)
                 .frame(width: 44, height: 44)
                 .glassEffect(.regular.interactive(), in: .circle)

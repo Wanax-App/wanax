@@ -293,13 +293,12 @@ struct LanguagePicker: View {
     }
 }
 
-/// Attributions the licences require: map data, elevation model, fonts and photos, and the editions quoted.
+/// Attributions the licences require: map data, fonts and photos, and the editions quoted.
 struct CreditsView: View {
     var body: some View {
         List {
             Section {
                 credit("Apple Maps", "Map tiles and directions © Apple and its data providers.")
-                credit("Copernicus DEM GLO-30", "The outline of the Argive plain is derived from Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme do not incur any liability for any use of the data.")
                 credit("Wikidata", "Site coordinates from Wikidata (CC0).")
             } header: { Text("Data") }
             Section {

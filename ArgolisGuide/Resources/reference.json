@@ -1161,6 +1161,7 @@
         "argos-odeion",
         "larisa",
         "deiras",
+        "apollo-deiradiotes",
         "aspis",
         "house-of-the-tiles"
       ]
@@ -1197,11 +1198,15 @@
         "el": "Βυζαντινή Αργολίδα"
       },
       "summary": {
-        "en": "Churches of the Helladic school and the fortresses of Nafplio.",
-        "uk": "Церкви елладської школи та фортеці Нафпліо.",
-        "el": "Ναοί της ελλαδικής σχολής και τα κάστρα του Ναυπλίου."
+        "en": "The castle of Argos, its basilicas and the relics of St Peter, then churches of the Helladic school and the fortresses of Nafplio.",
+        "uk": "Замок Аргоса, базиліки й мощі святого Петра, далі церкви елладської школи та фортеці Нафпліо.",
+        "el": "Το κάστρο του Άργους, οι βασιλικές και τα λείψανα του Αγίου Πέτρου, ύστερα ναοί της ελλαδικής σχολής και τα κάστρα του Ναυπλίου."
       },
       "stops": [
+        "larisa",
+        "apollo-deiradiotes",
+        "agios-petros-argos",
+        "argos-basilica",
         "chonika",
         "platanitis",
         "merbaka",

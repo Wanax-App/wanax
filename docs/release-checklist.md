@@ -10,7 +10,7 @@
 - Манифест конфиденциальности `PrivacyInfo.xcprivacy`: трекинга нет, данные не собираются, причина доступа к UserDefaults — CA92.1.
 - «Мои места» (отметки и папки) хранятся только на устройстве, без сервера и входа, поэтому «Data Not Collected» остаётся верным. Это описано в политике конфиденциальности.
 - Текст запроса геолокации на трёх языках.
-- Экран «Источники и лицензии»: Apple Maps, Copernicus DEM, Wikidata, шрифты OFL, фото Wikimedia.
+- Экран «Источники и лицензии»: Apple Maps, Wikidata, шрифты OFL, фото Wikimedia.
 - Политика конфиденциальности и страница поддержки опубликованы на GitHub Pages:
   - https://wanax-app.github.io/wanax/privacy.html
   - https://wanax-app.github.io/wanax/

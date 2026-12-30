@@ -48,7 +48,7 @@ private struct ShareCardView: View {
                         .grayscale(1)
                         .contrast(Double(PhotoRenderer.contrast))
                 } else {
-                    SignGlyph(sign: site.kind.sign, size: 260)
+                    SignGlyph(sign: site.sign, size: 260)
                         .frame(maxWidth: .infinity, maxHeight: .infinity)
                         .background(Color(white: 0.93))
                 }
@@ -58,7 +58,7 @@ private struct ShareCardView: View {
 
             VStack(alignment: .leading, spacing: 22) {
                 HStack(spacing: 18) {
-                    SignGlyph(sign: site.kind.sign, size: 34)
+                    SignGlyph(sign: site.sign, size: 34)
                         .frame(width: 64, height: 64)
                         .overlay(Circle().strokeBorder(Color.black, lineWidth: 2))
                     Text(String(localized: site.kind.title.chosen) + " · " + site.dating.resolved)

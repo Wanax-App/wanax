@@ -119,7 +119,7 @@
 				"$(SRCROOT)/ArgolisGuide/Resources/sites.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/museums.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/reference.json",
-				"$(SRCROOT)/ArgolisGuide/Resources/plain.json",
+				"$(SRCROOT)/ArgolisGuide/Resources/greece.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/sources.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/visiting.json",
 				"$(SRCROOT)/ArgolisGuide/Resources/pausanias.json",

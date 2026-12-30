@@ -147,7 +147,7 @@ enum Period: String, Codable, CaseIterable, Identifiable {
 
 /// A Linear B sign standing for a kind of site: the first syllable of the Greek word for it,
 /// or an ideogram where one fits. Mycenaean spellings are given where the tablets attest them.
-/// Sites of later ages have signs of their own.
+/// Sites of later ages and those of the Cycladic culture have signs of their own.
 struct LinearBSign {
     /// The sign as a character; empty for a drawn one.
     var glyph = ""
@@ -158,6 +158,9 @@ struct LinearBSign {
     /// The word the sign stands for, in Mycenaean and/or Greek.
     let word: String
     let meaning: LocalizedStringResource
+
+    /// The marble figurine with folded arms, for every place of the Cycladic culture whatever its kind.
+    static let cycladic = LinearBSign(image: "sign-cycladic", reading: "Κυκλάδες", word: "ειδώλιο", meaning: "Marble figurine with folded arms")
 }
 
 /// What a point on the map is; drives its sign and label.
@@ -267,6 +270,10 @@ struct Site: Codable, Identifiable, Hashable {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
     }
 
+    /// The sign of its kind. A Cycladic place that only lived on under Mycenaean influence keeps the
+    /// figurine; a Mycenaean one with older Cycladic remains does not get it.
+    var sign: LinearBSign { period == .cycladic ? .cycladic : kind.sign }
+
     func belongs(to period: Period) -> Bool {
         self.period == period || (alsoIn ?? []).contains(period)
     }
@@ -305,8 +312,6 @@ nonisolated struct PhotoCredit: Codable, Hashable {
 final class SiteStore {
     let sites: [Site]
     let museums: [Museum]
-    /// Outline of the Argive plain (see plain.json).
-    let plain: [Coordinate]
     let reference: Reference
     /// Free online copies of sources, by the exact bibliography entry (sources.json).
     let openAccess: [String: URL]
@@ -331,10 +336,8 @@ final class SiteStore {
     @ObservationIgnored private let searchKeys: [Site.ID: String]
     @ObservationIgnored private let argolidByPeriod: [Period: [Site]]
     @ObservationIgnored private let byRegion: [Region: [Site]]
-    /// The plain outline as a closed ring of coordinates, converted once instead of on every map render.
-    @ObservationIgnored let plainRing: [CLLocationCoordinate2D]
 
-    init(sites: [Site], museums: [Museum] = [], plain: [Coordinate] = [],
+    init(sites: [Site], museums: [Museum] = [],
          reference: Reference = .empty, openAccess: [String: URL] = [:], visiting: VisitGuide? = nil, passages: [Passage] = []) {
         self.openAccess = openAccess
         self.visiting = visiting
@@ -346,7 +349,6 @@ final class SiteStore {
         passagesBySite = quoted
         self.sites = sites
         self.museums = museums
-        self.plain = plain
         self.reference = reference
         let main = sites.filter { $0.parent == nil }
         byId = Dictionary(sites.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
@@ -367,12 +369,10 @@ final class SiteStore {
         exhibitsByPlace = places
         museumByExhibit = holders
         museumBySite = Dictionary(museums.map { ($0.siteId, $0) }, uniquingKeysWith: { first, _ in first })
-        plainRing = plain.isEmpty ? [] : plain.map(\.location) + [plain[0].location]
     }
 
     convenience init() {
-        let plain: MapOutline? = Self.loadOne("plain")
-        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"), plain: plain?.points ?? [],
+        self.init(sites: Self.loadBundled("sites"), museums: Self.loadBundled("museums"),
                   reference: Self.loadOne("reference") ?? .empty, openAccess: Self.loadOne("sources") ?? [:], visiting: Self.loadOne("visiting"),
                   passages: Self.loadBundled("pausanias"))
     }
@@ -471,7 +471,7 @@ final class SiteStore {
         byRegion[region] ?? []
     }
 
-    private static func loadOne<T: Decodable>(_ name: String) -> T? {
+    static func loadOne<T: Decodable>(_ name: String) -> T? {
         guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
               let data = try? Data(contentsOf: url) else { return nil }
         return try? JSONDecoder().decode(T.self, from: data)
@@ -514,7 +514,7 @@ enum Region: String, Codable, CaseIterable, Identifiable {
         case .achaea: "Ach"
         case .messenia: "Mes"
         case .laconia: "Lac"
-        case .cyclades: "Kyk"
+        case .cyclades: "Cyc"
         case .crete: "Cre"
         case .aegean: "Aeg"
         case .anatolia: "Ana"

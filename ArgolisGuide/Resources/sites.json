@@ -809,31 +809,34 @@
     "description": {
       "en": [
         "Larisa, 289 m high, is the main acropolis of Argos. Pausanias (II.24.3) saw on the summit a roofless temple of Zeus Larisaios and a temple of Athena, where a wooden statue of a three-eyed Zeus was kept among the offerings. Stretches of a Mycenaean wall of large unworked blocks and Classical polygonal fortifications survive.",
-        "The medieval castle stands on ancient foundations. After the Byzantine work came a Frankish phase from 1212, Venetian rule in 1388–1463 and then the Ottomans. It has an outer circuit and an inner castle. The hill's strategic value lay in its view over the whole plain and gulf."
+        "The medieval castle stands on ancient foundations and has an outer circuit and an inner castle. The inner castle holds the ruins of the Byzantine church of the Dormition, which its inscription dates to 1174. The founder was Niketas, metropolitan of Argos and Nauplia (Bouras 1987). A Frankish phase followed from 1212, Venetian rule in 1388–1463 and then the Ottomans. From the walls the whole plain and the gulf are in view."
       ],
       "uk": [
         "Ларіса заввишки 289 м — головний акрополь Аргоса. Павсаній (II.24.3) бачив на вершині храм Зевса Ларісейського без даху та храм Афіни, де серед приношень зберігали дерев’яну статую триокого Зевса. Збереглися ділянки мікенського муру з великих необроблених брил і класичні укріплення полігонального мурування.",
-        "Середньовічний замок стоїть на античних фундаментах. Після візантійської забудови настала франкська фаза, з 1212 року, далі венеційське панування 1388–1463 років і османське. Замок має зовнішній мур і внутрішню частину. Стратегічна вага пагорба — в огляді всієї рівнини й затоки."
+        "Середньовічний замок стоїть на античних фундаментах і має зовнішній мур та внутрішню частину. Усередині лежать руїни візантійської церкви Успіння, яку напис датує 1174 роком. Її збудував Нікіта, митрополит Аргоса й Навплії (Bouras 1987). Франкська фаза почалася 1212 року, далі настали венеційське панування 1388–1463 років і османське. З мурів видно всю рівнину й затоку."
       ],
       "el": [
         "Η Λάρισα, με ύψος 289 μ., είναι η κύρια ακρόπολη του Άργους. Ο Παυσανίας (II.24.3) είδε στην κορυφή τον ναό του Λαρισαίου Διός, που δεν είχε στέγη, και τον ναό της Αθηνάς, όπου ανάμεσα στα αναθήματα φυλασσόταν ξόανο του Δία με τρία μάτια. Σώζονται τμήματα μυκηναϊκού τείχους από μεγάλους ακατέργαστους λίθους και κλασική πολυγωνική οχύρωση.",
-        "Το μεσαιωνικό κάστρο πατά πάνω σε αρχαία θεμέλια. Μετά τα βυζαντινά τμήματα ακολούθησαν η φραγκική φάση από το 1212, η ενετική κυριαρχία του 1388–1463 και η οθωμανική. Έχει εξωτερικό περίβολο και εσωτερικό κάστρο. Η στρατηγική αξία του λόφου ήταν η θέα σε όλη την πεδιάδα και στον κόλπο."
+        "Το μεσαιωνικό κάστρο πατά πάνω σε αρχαία θεμέλια και έχει εξωτερικό περίβολο και εσωτερικό κάστρο. Στο εσωτερικό κάστρο σώζονται τα ερείπια του βυζαντινού ναού της Κοίμησης, που η επιγραφή του τον χρονολογεί στο 1174. Κτήτορας ήταν ο Νικήτας, μητροπολίτης Άργους και Ναυπλίας (Bouras 1987). Ακολούθησαν η φραγκική φάση από το 1212, η ενετική κυριαρχία του 1388–1463 και η οθωμανική. Από τα τείχη φαίνονται όλη η πεδιάδα και ο κόλπος."
       ]
     },
     "highlights": {
       "en": [
         "Polygonal masonry",
         "Medieval castle",
+        "Church of 1174",
         "Panorama of the plain"
       ],
       "uk": [
         "Полігональне мурування",
         "Середньовічний замок",
+        "Церква 1174 року",
         "Панорама рівнини"
       ],
       "el": [
         "Πολυγωνική τοιχοποιία",
         "Μεσαιωνικό κάστρο",
+        "Ναός του 1174",
         "Πανόραμα της πεδιάδας"
       ]
     },
@@ -858,10 +861,17 @@
     ],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
-      "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+      "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996.",
+      "Bouras Ch. L'église de la Théotokos de la citadelle d'Argos // Bulletin de correspondance hellénique 111 (1987)."
     ],
-    "alsoIn": null,
-    "remains": null,
+    "alsoIn": [
+      "byzantine"
+    ],
+    "remains": {
+      "en": "The inner castle and the ruined church of 1174 belong to the Byzantine age.",
+      "uk": "До візантійської доби належать внутрішній замок і зруйнована церква 1174 року.",
+      "el": "Στη βυζαντινή εποχή ανήκουν το εσωτερικό κάστρο και ο ερειπωμένος ναός του 1174."
+    },
     "region": null
   },
   {
@@ -3193,8 +3203,8 @@
     "parent": "argos",
     "kind": "chamberTombs",
     "period": "mycenaean",
-    "latitude": 37.6416,
-    "longitude": 22.7208,
+    "latitude": 37.6412,
+    "longitude": 22.7205,
     "greekName": "Δειράς",
     "name": {
       "en": "Deiras cemetery",
@@ -3207,41 +3217,35 @@
       "el": "14ος–12ος αι. π.Χ."
     },
     "summary": {
-      "en": "One of the largest Mycenaean cemeteries in the Argolid, and a sanctuary with an oracle of Apollo.",
-      "uk": "Один із найбільших мікенських некрополів Арголіди та святилище з оракулом Аполлона.",
-      "el": "Ένα από τα μεγαλύτερα μυκηναϊκά νεκροταφεία της Αργολίδας και ιερό με μαντείο του Απόλλωνα."
+      "en": "One of the largest Mycenaean cemeteries in the Argolid, on the saddle between Larisa and Aspis.",
+      "uk": "Один із найбільших мікенських некрополів Арголіди, на сідловині між Ларісою та Аспісом.",
+      "el": "Ένα από τα μεγαλύτερα μυκηναϊκά νεκροταφεία της Αργολίδας, στον αυχένα ανάμεσα στη Λάρισα και την Ασπίδα."
     },
     "description": {
       "en": [
         "The Deiras is the saddle between Larisa and Aspis. Its Mycenaean cemetery of several dozen chamber tombs was excavated by W. Vollgraff early in the 20th century and by J. Deshayes in the 1950s (Deshayes 1966). Recent study shows that it was founded in LH IIA, became the main cemetery of Argos in LH IIIA2 and remained so until LH IIIC. The French School is re-examining Vollgraff's material.",
-        "Later the sanctuaries of Apollo Deiradiotes, also called Pythaeus, and Athena Oxyderkes stood above the cemetery (Paus. II.24.1). Apollo's oracle spoke through a prophetess who once a month drank the blood of a lamb sacrificed at night. A monumental rock-cut stair and an altar survive."
+        "The sanctuary of Apollo Deiradiotes was laid out later, higher up the slope of Aspis. It has a page of its own."
       ],
       "uk": [
         "Дейрас — сідловина між Ларісою та Аспісом. Мікенський некрополь із кількох десятків камерних гробниць розкопували В. Фольграф на початку XX ст. і Ж. Деє в 1950-х роках (Deshayes 1966). За новими дослідженнями, його заснували в LH IIA, у LH IIIA2 він став головним некрополем Аргоса й лишався ним до LH IIIC. Матеріали Фольграфа нині переглядає Французька школа.",
-        "Пізніше над некрополем стояли святилища Аполлона Дейрадіота, званого також Піфейським, та Афіни Оксидеркес (Paus. II.24.1). Оракул Аполлона промовляв через пророчицю, яка раз на місяць пила кров ягняти, принесеного в жертву вночі. Збереглися монументальні сходи, вирубані в скелі, та вівтар."
+        "Святилище Аполлона Дейрадіота виникло пізніше, вище на схилі Аспіса. Про нього є окрема сторінка."
       ],
       "el": [
         "Η Δειράς είναι ο αυχένας ανάμεσα στη Λάρισα και την Ασπίδα. Το μυκηναϊκό νεκροταφείο με μερικές δεκάδες θαλαμωτούς τάφους ανέσκαψαν ο W. Vollgraff στις αρχές του 20ού αι. και ο J. Deshayes τη δεκαετία του 1950 (Deshayes 1966). Σύμφωνα με νεότερη μελέτη ιδρύθηκε στην ΥΕ ΙΙΑ και έγινε το κύριο νεκροταφείο του Άργους στην ΥΕ ΙΙΙΑ2, θέση που κράτησε έως την ΥΕ ΙΙΙΓ. Το υλικό του Vollgraff επανεξετάζεται από τη Γαλλική Σχολή.",
-        "Αργότερα πάνω από το νεκροταφείο υπήρχαν τα ιερά του Απόλλωνα Δειραδιώτη, που λεγόταν και Πυθαεύς, και της Αθηνάς Οξυδερκούς (Paus. II.24.1). Το μαντείο του Απόλλωνα μιλούσε με το στόμα προφήτισσας που μία φορά τον μήνα έπινε το αίμα αρνιού θυσιασμένου τη νύχτα. Σώζονται μνημειακή σκάλα λαξευμένη στον βράχο και βωμός."
+        "Το ιερό του Απόλλωνα Δειραδιώτη ιδρύθηκε αργότερα, ψηλότερα στην πλαγιά της Ασπίδας. Έχει δική του σελίδα."
       ]
     },
     "highlights": {
       "en": [
         "Chamber tombs",
-        "Rock-cut sanctuary stair",
-        "Altar of Apollo",
         "View of Larisa and Aspis"
       ],
       "uk": [
         "Камерні гробниці",
-        "Вирубані в скелі сходи святилища",
-        "Вівтар Аполлона",
         "Краєвид на Ларісу й Аспіс"
       ],
       "el": [
         "Θαλαμωτοί τάφοι",
-        "Λαξευμένη σκάλα του ιερού",
-        "Βωμός του Απόλλωνα",
         "Θέα στη Λάρισα και στην Ασπίδα"
       ]
     },
@@ -3259,13 +3263,85 @@
           "top": 0.2,
           "bottom": 0.7
         }
-      },
+      }
+    ],
+    "bibliography": [
+      "Deshayes J. Argos: les fouilles de la Deiras. Paris, 1966.",
+      "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+    ],
+    "alsoIn": null,
+    "remains": null,
+    "region": null
+  },
+  {
+    "id": "apollo-deiradiotes",
+    "parent": "argos",
+    "kind": "sanctuary",
+    "period": "classical",
+    "latitude": 37.6419,
+    "longitude": 22.7206,
+    "greekName": "Απόλλων Δειραδιώτης",
+    "name": {
+      "en": "Sanctuary of Apollo Deiradiotes",
+      "uk": "Святилище Аполлона Дейрадіота",
+      "el": "Ιερό του Απόλλωνα Δειραδιώτη"
+    },
+    "dating": {
+      "en": "Archaic to Roman, later a basilica and a Byzantine church",
+      "uk": "Від архаїки до римського часу, пізніше базиліка й візантійська церква",
+      "el": "Αρχαϊκή έως Ρωμαϊκή εποχή, αργότερα βασιλική και βυζαντινή εκκλησία"
+    },
+    "summary": {
+      "en": "An oracle of Apollo that still spoke in Pausanias's day, beside a sanctuary of Athena Oxyderkes. An early Byzantine basilica was later built here.",
+      "uk": "Оракул Аполлона, що діяв ще за часів Павсанія, поряд зі святилищем Афіни Оксидеркес. Пізніше тут постала ранньовізантійська базиліка.",
+      "el": "Μαντείο του Απόλλωνα που λειτουργούσε ακόμη την εποχή του Παυσανία, δίπλα στο ιερό της Αθηνάς Οξυδερκούς. Αργότερα χτίστηκε εδώ πρωτοβυζαντινή βασιλική."
+    },
+    "description": {
+      "en": [
+        "The sanctuary lies on four terraces on the south-west slope of Aspis, uphill from the Mycenaean cemetery. W. Vollgraff excavated it early in the 20th century and recognised it from inscriptions and from Pausanias (Paus. II.24.1–2). The oldest ruins are of the 6th century BC, and the finds go back to the 8th.",
+        "A monumental stair cut in the rock and an altar survive best. An inscription of about 340 BC lists work done in the sanctuary. The altar was moved eastwards and rebuilt in stone, the terrace was levelled, and an omphalos of the Earth was set up at the bidding of an oracle (Piérart 1990). A building with columns inside on a higher terrace may have been the hall of the oracle. Once a month the prophetess tasted the blood of a lamb sacrificed at night and was then possessed by the god.",
+        "Next to Apollo stood the sanctuary of Athena Oxyderkes, the Sharp-sighted. Diomedes was said to have dedicated it because at Troy the goddess had cleared the mist from his eyes. A round building on the lower terrace is sometimes assigned to her, which is only a guess.",
+        "In the 5th or the early 6th century AD a basilica with three aisles was built over the temple of Apollo. A larger church took its place in the 10th century. The ancient buildings were pulled down for them, and of many only cuttings in the rock remain."
+      ],
+      "uk": [
+        "Святилище лежить на чотирьох терасах південно-західного схилу Аспіса, вище від мікенського некрополя. В. Фольграф розкопав його на початку XX ст. і впізнав за написами та за Павсанієм (Paus. II.24.1–2). Найдавніші руїни належать до VI ст. до н. е., а знахідки сягають VIII ст. до н. е.",
+        "Найкраще збереглися монументальні сходи, вирубані в скелі, та вівтар. Напис близько 340 року до н. е. перелічує роботи у святилищі. Вівтар пересунули на схід і перебудували з каменю, терасу вирівняли, а за велінням оракула поставили омфал Землі (Piérart 1990). Будівля з внутрішньою колонадою на вищій терасі, можливо, була залом оракула. Раз на місяць пророчиця куштувала кров ягняти, принесеного в жертву вночі, і тоді нею оволодівав бог.",
+        "Поряд з Аполлоном стояло святилище Афіни Оксидеркес, тобто Гостроокої. За переказом, його присвятив Діомед, бо під Троєю богиня зняла імлу з його очей. Їй інколи приписують круглу будівлю на нижній терасі, але це лише здогад.",
+        "У V або на початку VI ст. н. е. над храмом Аполлона звели тринавну базиліку. У X ст. її місце зайняла більша церква. Античні споруди заради них розібрали, і від багатьох лишилися тільки підтески в скелі."
+      ],
+      "el": [
+        "Το ιερό απλώνεται σε τέσσερα άνδηρα στη νοτιοδυτική πλαγιά της Ασπίδας, ψηλότερα από το μυκηναϊκό νεκροταφείο. Ο W. Vollgraff το ανέσκαψε στις αρχές του 20ού αι. και το αναγνώρισε από επιγραφές και από τον Παυσανία (Paus. II.24.1–2). Τα παλαιότερα ερείπια είναι του 6ου αι. π.Χ., ενώ τα ευρήματα φτάνουν ως τον 8ο αι. π.Χ.",
+        "Καλύτερα σώζονται η μνημειακή σκάλα, λαξευμένη στον βράχο, και ο βωμός. Επιγραφή γύρω στο 340 π.Χ. απαριθμεί εργασίες στο ιερό. Ο βωμός μετακινήθηκε προς τα ανατολικά και ξαναχτίστηκε από πέτρα, το άνδηρο ισοπεδώθηκε και με εντολή χρησμού στήθηκε ομφαλός της Γης (Piérart 1990). Ένα κτίριο με εσωτερική κιονοστοιχία σε ψηλότερο άνδηρο ίσως ήταν η αίθουσα του μαντείου. Μία φορά τον μήνα η προφήτισσα γευόταν το αίμα αρνιού θυσιασμένου τη νύχτα και τότε την καταλάμβανε ο θεός.",
+        "Δίπλα στον Απόλλωνα βρισκόταν το ιερό της Αθηνάς Οξυδερκούς, εκείνης που βλέπει καθαρά. Κατά την παράδοση το αφιέρωσε ο Διομήδης, επειδή στην Τροία η θεά σκόρπισε την ομίχλη από τα μάτια του. Ένα κυκλικό κτίσμα στο χαμηλότερο άνδηρο αποδίδεται κάποτε σε αυτήν, αλλά πρόκειται για εικασία.",
+        "Τον 5ο ή στις αρχές του 6ου αι. μ.Χ. πάνω στον ναό του Απόλλωνα χτίστηκε τρίκλιτη βασιλική. Τον 10ο αι. τη θέση της πήρε μεγαλύτερη εκκλησία. Για χάρη τους γκρεμίστηκαν τα αρχαία κτίρια, και από πολλά μένουν μόνο λαξεύματα στον βράχο."
+      ]
+    },
+    "highlights": {
+      "en": [
+        "Stair cut in the rock",
+        "Altar of Apollo",
+        "Walls of the Byzantine church"
+      ],
+      "uk": [
+        "Вирубані в скелі сходи",
+        "Вівтар Аполлона",
+        "Мури візантійської церкви"
+      ],
+      "el": [
+        "Λαξευμένη σκάλα",
+        "Βωμός του Απόλλωνα",
+        "Τοίχοι της βυζαντινής εκκλησίας"
+      ]
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [
       {
         "asset": "own-apollo-deiradiotes",
         "caption": {
-          "en": "Sanctuary of Apollo Deiradiotes",
-          "uk": "Святилище Аполлона Дейрадіота",
-          "el": "Ιερό του Απόλλωνα Δειραδιώτη"
+          "en": "Rock-cut steps and Byzantine masonry",
+          "uk": "Вирубані в скелі сходи та візантійська кладка",
+          "el": "Λαξευμένα σκαλοπάτια και βυζαντινή τοιχοποιία"
         },
         "frame": {
           "top": 0.31,
@@ -3275,11 +3351,17 @@
     ],
     "bibliography": [
       "Pausanias. Description of Greece, book II (Corinth and the Argolid).",
-      "Deshayes J. Argos: les fouilles de la Deiras. Paris, 1966.",
-      "Piérart M., Touchais G. Argos: une ville grecque de 6000 ans. Paris, 1996."
+      "Vollgraff W. Le sanctuaire d'Apollon Pythéen à Argos. Paris, 1956.",
+      "Piérart M. Un oracle d'Apollon à Argos // Kernos 3 (1990)."
     ],
-    "alsoIn": null,
-    "remains": null,
+    "alsoIn": [
+      "byzantine"
+    ],
+    "remains": {
+      "en": "Remains of the early Christian basilica and the later Byzantine church stand by the altar.",
+      "uk": "Біля вівтаря видно рештки ранньохристиянської базиліки та пізнішої візантійської церкви.",
+      "el": "Κοντά στον βωμό σώζονται κατάλοιπα της παλαιοχριστιανικής βασιλικής και της μεταγενέστερης βυζαντινής εκκλησίας."
+    },
     "region": null
   },
   {
@@ -5160,6 +5242,69 @@
     ],
     "alsoIn": null,
     "remains": null,
+    "region": null
+  },
+  {
+    "id": "agios-petros-argos",
+    "parent": "argos",
+    "kind": "church",
+    "period": "byzantine",
+    "latitude": 37.63476,
+    "longitude": 22.72835,
+    "greekName": "Άγιος Πέτρος Άργους",
+    "name": {
+      "en": "St Peter's Cathedral, Argos",
+      "uk": "Собор Святого Петра в Аргосі",
+      "el": "Καθεδρικός ναός Αγίου Πέτρου Άργους"
+    },
+    "dating": {
+      "en": "Built in 1859–1865, relics of a 10th-century bishop",
+      "uk": "Збудований 1859–1865 рр., мощі єпископа X ст.",
+      "el": "Χτίστηκε το 1859–1865, λείψανα επισκόπου του 10ου αι."
+    },
+    "summary": {
+      "en": "The cathedral of Argos, with the relics of its patron, the Byzantine bishop St Peter.",
+      "uk": "Кафедральний собор Аргоса з мощами покровителя міста, візантійського єпископа святого Петра.",
+      "el": "Ο καθεδρικός ναός του Άργους με τα λείψανα του πολιούχου, του βυζαντινού επισκόπου Αγίου Πέτρου."
+    },
+    "description": {
+      "en": [
+        "St Peter, bishop of Argos and Nauplia, was born in Constantinople and died at Argos in the 920s. In 920 he sat in the synod that Patriarch Nicholas Mystikos called in the capital. His Life tells how he fed the hungry in years of bad harvest, ransomed captives and healed the sick. Argos keeps his feast on 3 May.",
+        "In 1421 a Latin bishop took the relics away from Argos, and they later reached Italy. They were found in a monastery near Rome and came back to Argos on 19 January 2008. They now rest in the cathedral.",
+        "The cathedral was founded in 1859 and consecrated in 1865. Its north aisle is dedicated to St Nicholas and its south aisle to St Andrew. The ruins of the early Christian basilica of Argos lie about 600 m to the south."
+      ],
+      "uk": [
+        "Святий Петро, єпископ Аргоса й Навплії, народився в Константинополі й помер в Аргосі у 920-х роках. 920 року він засідав на синоді, який скликав у столиці патріарх Миколай Містик. Житіє розповідає, як у неврожайні роки він годував голодних, викуповував полонених і зцілював хворих. В Аргосі його пам’ять святкують 3 травня.",
+        "1421 року латинський єпископ забрав мощі з Аргоса, і згодом вони опинилися в Італії. Їх знайшли в монастирі поблизу Рима, а 19 січня 2008 року повернули до Аргоса. Тепер вони в соборі.",
+        "Собор заклали 1859 року й освятили 1865-го. Північний неф присвячено святому Миколаю, південний святому Андрієві. Руїни ранньохристиянської базиліки Аргоса лежать приблизно за 600 м на південь."
+      ],
+      "el": [
+        "Ο Άγιος Πέτρος, επίσκοπος Άργους και Ναυπλίας, γεννήθηκε στην Κωνσταντινούπολη και πέθανε στο Άργος τη δεκαετία του 920. Το 920 πήρε μέρος στη σύνοδο που συγκάλεσε στην πρωτεύουσα ο πατριάρχης Νικόλαος Μυστικός. Ο Βίος του διηγείται πώς έτρεφε τους πεινασμένους σε χρόνια κακής σοδειάς, εξαγόραζε αιχμαλώτους και θεράπευε αρρώστους. Το Άργος τον γιορτάζει στις 3 Μαΐου.",
+        "Το 1421 Λατίνος επίσκοπος πήρε τα λείψανα από το Άργος, και αργότερα βρέθηκαν στην Ιταλία. Εντοπίστηκαν σε μονή κοντά στη Ρώμη και επέστρεψαν στο Άργος στις 19 Ιανουαρίου 2008. Σήμερα φυλάσσονται στον καθεδρικό ναό.",
+        "Ο ναός θεμελιώθηκε το 1859 και εγκαινιάστηκε το 1865. Το βόρειο κλίτος είναι αφιερωμένο στον Άγιο Νικόλαο και το νότιο στον Άγιο Ανδρέα. Τα ερείπια της παλαιοχριστιανικής βασιλικής του Άργους βρίσκονται περίπου 600 μ. νοτιότερα."
+      ]
+    },
+    "highlights": {
+      "en": [
+        "Relics of St Peter of Argos"
+      ],
+      "uk": [
+        "Мощі святого Петра Аргоського"
+      ],
+      "el": [
+        "Λείψανα του Αγίου Πέτρου"
+      ]
+    },
+    "unesco": false,
+    "minor": true,
+    "photos": [],
+    "bibliography": [],
+    "alsoIn": null,
+    "remains": {
+      "en": "The building is of the 19th century. The relics link it with Byzantine Argos.",
+      "uk": "Будівля XIX століття. З візантійським Аргосом її пов’язують мощі.",
+      "el": "Το κτίριο είναι του 19ου αιώνα. Με το βυζαντινό Άργος το συνδέουν τα λείψανα."
+    },
     "region": null
   },
   {

@@ -63,6 +63,7 @@ enum Theme {
         bar.compactAppearance = look
         bar.scrollEdgeAppearance = edge
         let segments = UISegmentedControl.appearance()
+        segments.apportionsSegmentWidthsByContent = true // “Mycenaean” is far longer than “All”
         segments.setTitleTextAttributes([.font: UIFont.serif(.subheadline)], for: .normal)
         segments.setTitleTextAttributes([.font: UIFont.serif(.subheadline, weight: .semibold)], for: .selected)
         UITextField.appearance(whenContainedInInstancesOf: [UISearchBar.self]).font = UIFont.serif(.body)
@@ -110,14 +111,14 @@ extension View {
     }
 }
 
-/// A Linear B sign in a black disc, used where the map shows a site.
+/// A sign in a black disc, used where the map shows a site.
 struct SignBadge: View {
-    let kind: SiteKind
+    let sign: LinearBSign
     var size: CGFloat = 44
     var filled = true
 
     var body: some View {
-        SignGlyph(sign: kind.sign, size: size * 0.5)
+        SignGlyph(sign: sign, size: size * 0.5)
             .foregroundStyle(filled ? Color(uiColor: .systemBackground) : .primary)
             .frame(width: size, height: size)
             .background(Circle().fill(filled ? Color.primary : Color.clear))
@@ -126,7 +127,7 @@ struct SignBadge: View {
     }
 }
 
-/// The sign of a kind of site, as type or as a drawing that matches it in size.
+/// The sign of a site, as type or as a drawing that matches it in size.
 struct SignGlyph: View {
     let sign: LinearBSign
     /// Point size of the type.
@@ -138,7 +139,7 @@ struct SignGlyph: View {
             Image(image)
                 .resizable()
                 .scaledToFit()
-                .frame(width: size * 1.3, height: size * 1.3)
+                .frame(height: size * 1.3)
         } else {
             Text(sign.glyph)
                 .font(.system(size: size))

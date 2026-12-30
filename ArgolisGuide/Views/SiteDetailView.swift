@@ -89,7 +89,7 @@ struct SiteDetailView: View {
     private func header(showPausanias: @escaping () -> Void) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 8) {
-                SignGlyph(sign: site.kind.sign, size: signSize)
+                SignGlyph(sign: site.sign, size: signSize)
                     .accessibilityHidden(true)
                 Text(String(localized: site.kind.title.chosen) + " · " + String(localized: site.period.title.chosen))
                     .font(.detail)
@@ -160,7 +160,7 @@ struct SiteDetailView: View {
                     .accessibilityAddTraits(.isHeader)
                 Map(initialPosition: .region(.fitting([site] + features)), interactionModes: [.pan, .zoom]) {
                     Annotation(site.name.resolved, coordinate: site.coordinate) {
-                        SignBadge(kind: site.kind, size: 26)
+                        SignBadge(sign: site.sign, size: 26)
                     }
                     .annotationTitles(.hidden)
                     ForEach(Array(features.enumerated()), id: \.element.id) { index, feature in

@@ -56,7 +56,6 @@ struct GuideMap: View {
     @State private var locationTaps = 0
     @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @AppStorage("showPlain") private var showPlain = true
     @AppStorage("placesFilter") private var placesFilter = "all"
     @Environment(MyPlaces.self) private var places
 
@@ -67,14 +66,8 @@ struct GuideMap: View {
         // No map selection: MapKit would pick an invisible folded pin lying under a group's head.
         // Each pin is a button and sets `selection` itself.
         Map(position: $position) {
+            GreeceLight()
             UserAnnotation()
-            // The Argive plain: a thin white line on a dark underlay, so it reads on the grey map.
-            if showPlain && !store.plainRing.isEmpty {
-                MapPolyline(coordinates: store.plainRing)
-                    .stroke(Color.black.opacity(0.35), lineWidth: 4)
-                MapPolyline(coordinates: store.plainRing)
-                    .stroke(Color.white, style: StrokeStyle(lineWidth: 1.5, lineCap: .round, lineJoin: .round))
-            }
             // A pin keeps its annotation while it is on the map, so it can fly out of a group as the
             // map zooms in and back into one as it zooms out.
             ForEach(layout.pins) { pin in
@@ -587,7 +580,7 @@ struct MapPin: View, Equatable {
                     .foregroundStyle(Color(uiColor: .systemBackground))
                     .transition(.scale.combined(with: .opacity))
             } else {
-                SignGlyph(sign: site.kind.sign, size: discSize * 0.5)
+                SignGlyph(sign: site.sign, size: discSize * 0.5)
                     .foregroundStyle(negative ? Color.primary : Color(uiColor: .systemBackground))
                     .transition(.scale.combined(with: .opacity))
             }

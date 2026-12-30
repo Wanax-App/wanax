@@ -97,9 +97,12 @@ SITE_OPTIONAL = {"parent": str, "greekName": str, "alsoIn": list, "remains": is_
                  "region": str, "bibliography": list}
 MUSEUM_FIELDS = {"id": str, "siteId": str, "name": is_text, "city": is_text, "summary": is_text,
                  "description": is_list, "photos": list, "bibliography": list, "exhibits": list}
-EXHIBIT_FIELDS = {"id": str, "name": is_text, "dating": is_text, "material": is_text,
+EXHIBIT_FIELDS = {"id": str, "eras": list, "kind": str, "name": is_text, "dating": is_text, "material": is_text,
                   "summary": is_text, "description": is_list, "photos": list, "bibliography": list}
 EXHIBIT_OPTIONAL = {"foundAt": str, "findSpot": is_text}
+# The app decodes both into enums, so an unknown word would keep every museum from loading.
+EXHIBIT_ERAS = {"mycenaean", "minoan", "cycladic"}
+EXHIBIT_KINDS = {"gold", "fresco", "figurine", "pottery", "stone", "arms", "seal", "writing"}
 
 
 def check_shape(source, record, required, optional, label):
@@ -280,7 +283,7 @@ def kilometres(a, b):
 def main():
     strict = "--strict" in sys.argv
     sites_src, museums_src, reference_src = Source("sites.json"), Source("museums.json"), Source("reference.json")
-    plain_src = Source("plain.json")
+    greece_src = Source("greece.json")
     if errors:
         return finish(strict)
 
@@ -346,6 +349,10 @@ def main():
             exhibit_ids.add(exhibit_id)
             check_shape(museums_src, exhibit, EXHIBIT_FIELDS, EXHIBIT_OPTIONAL, "exhibit")
             check_localized(museums_src, exhibit)
+            if not set(exhibit.get("eras") or []) <= EXHIBIT_ERAS:
+                museums_src.error(exhibit_id, f"exhibit '{exhibit_id}' has unknown eras {exhibit.get('eras')}")
+            if exhibit.get("kind") not in EXHIBIT_KINDS:
+                museums_src.error(exhibit_id, f"exhibit '{exhibit_id}' has unknown kind '{exhibit.get('kind')}'")
             check_photos(museums_src, exhibit, assets, used)
             check_bibliography(museums_src, exhibit)
             found = exhibit.get("foundAt")
@@ -470,9 +477,10 @@ def main():
             else:
                 wrong(f"the note for '{site_id}' is not a text in every language")
 
-    # The plain outline on the map
-    if len((plain_src.data or {}).get("points") or []) < 3:
-        report("error", plain_src.path, 1, "the line has fewer than three points")
+    # The light on Greece on the map
+    steps = (greece_src.data or {}).get("steps") or []
+    if not steps or any(not rings or any(len(ring) < 3 for ring in rings) for rings in steps):
+        report("error", greece_src.path, 1, "a step of the light has no ring, or a ring has fewer than three points")
 
     # Photos nobody shows still add to the app's size.
     for name, (folder, _) in sorted(assets.items()):

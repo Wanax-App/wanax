@@ -24,7 +24,7 @@ swiftc -O -o "$TOOLS/compose" scripts/compose_screenshot.swift
 
 # number | scene | other theme (1: the opposite of the page's own)
 #        | label, headline, text in English | in Ukrainian | in Greek
-SHOTS="1|map|0|Map|The Mycenaean world on one map|214 sites and museums in Greece and Anatolia. Every marker is a Linear B sign.|Мапа|Увесь мікенський світ на одній мапі|214 пам’яток і музеїв Греції та Анатолії. Кожна мітка — знак лінійного письма Б.|Χάρτης|Ο μυκηναϊκός κόσμος σε έναν χάρτη|214 μνημεία και μουσεία στην Ελλάδα και την Ανατολία. Κάθε σημάδι είναι σημείο της Γραμμικής Β.
+SHOTS="1|map|0|Map|The Mycenaean world on one map|215 sites and museums in Greece and Anatolia. Most markers are Linear B signs.|Мапа|Увесь мікенський світ на одній мапі|215 пам’яток і музеїв Греції та Анатолії. Кожна мітка — знак лінійного письма Б.|Χάρτης|Ο μυκηναϊκός κόσμος σε έναν χάρτη|215 μνημεία και μουσεία στην Ελλάδα και την Ανατολία. Κάθε σημάδι είναι σημείο της Γραμμικής Β.
 2|mycenae|0|Sites|Scholarly texts with sources|Dates, excavations and links to free copies of the literature.|Пам’ятки|Наукові тексти з бібліографією|Датування, історія розкопок і посилання на відкриті публікації.|Μνημεία|Επιστημονικά κείμενα με πηγές|Χρονολογήσεις, ανασκαφές και σύνδεσμοι προς ελεύθερες εκδόσεις.
 3|plan|0|Up close|Every tomb, every gate|Zoom in and a group of markers opens up into tombs, gates and shrines.|Зблизька|Кожен толос і кожна брама|Наблизьте мапу, і група міток розкриється: гробниці, брами та святилища.|Από κοντά|Κάθε τάφος, κάθε πύλη|Μεγεθύνετε και η ομάδα ανοίγει σε τάφους, πύλες και ιερά.
 4|visiting|0|Visiting|Opening hours and tickets|By season, with free days. Checked against Hellenic Heritage.|Відвідування|Години роботи та квитки|За сезонами, з безкоштовними днями. Звірено із сайтом Hellenic Heritage.|Επίσκεψη|Ώρες λειτουργίας και εισιτήρια|Ανά εποχή, με τις ημέρες ελεύθερης εισόδου. Έλεγχος με το Hellenic Heritage.
@@ -33,7 +33,7 @@ SHOTS="1|map|0|Map|The Mycenaean world on one map|214 sites and museums in Greec
 7|panoply|0|Museums|Fourteen museums, from Athens to Crete|74 exhibits with their findspots and dates.|Музеї|Чотирнадцять музеїв, від Афін до Криту|74 експонати з місцем знахідки й датуванням.|Μουσεία|Δεκατέσσερα μουσεία, από την Αθήνα έως την Κρήτη|74 εκθέματα με τόπο εύρεσης και χρονολογία.
 8|route|0|Routes|Five day routes|Mycenae, Tiryns, Argos, Epidaurus and the Byzantine Argolid.|Маршрути|П’ять маршрутів на день|Мікени, Тірінф, Аргос, Епідавр і візантійська Арголіда.|Διαδρομές|Πέντε ημερήσιες διαδρομές|Μυκήνες, Τίρυνθα, Άργος, Επίδαυρος και η βυζαντινή Αργολίδα.
 9|syllabary|0|Reference|The signs of Linear B|Every sign with its sound value and Bennett number.|Довідник|Знаки лінійного письма Б|Кожен знак із читанням і номером за Беннеттом.|Αναφορά|Τα σημεία της Γραμμικής Β|Κάθε σημείο με τη φωνητική αξία και τον αριθμό Bennett.
-10|chronology|0|Chronology|Sixteen periods, with dates|From the Neolithic to the Franks, Venice and the Ottomans, with the Mycenaean phases in detail.|Хронологія|Шістнадцять періодів із датами|Від неоліту до франків, Венеції та османів, мікенська доба — за фазами.|Χρονολόγιο|Δεκαέξι περίοδοι με χρονολογίες|Από τη Νεολιθική έως τους Φράγκους, τη Βενετία και τους Οθωμανούς, με τις μυκηναϊκές φάσεις αναλυτικά."
+10|chronology|0|Chronology|Twenty-eight periods, with dates|From the Neolithic to the Ottomans, with separate rows for Crete and the Cyclades.|Хронологія|Шістнадцять періодів із датами|Від неоліту до франків, Венеції та османів, мікенська доба — за фазами.|Χρονολόγιο|Δεκαέξι περίοδοι με χρονολογίες|Από τη Νεολιθική έως τους Φράγκους, τη Βενετία και τους Οθωμανούς, με τις μυκηναϊκές φάσεις αναλυτικά."
 
 LANGS=${LANGS:-en uk el}
 if [ "$GROUND" = black ]; then MODES=dark; else MODES=light; fi
@@ -44,6 +44,9 @@ if [ "${SKIP_SHOTS:-0}" != 1 ]; then
     xcrun simctl status_bar "$D" override --time "9:41" --batteryState discharging --batteryLevel 100 \
         --cellularBars 4 --wifiBars 3 --operatorName ""
     xcrun simctl install "$D" "$APP"
+    # The first launch after a boot is slow and would be shot with the launch screen still on.
+    xcrun simctl launch --terminate-running-process "$D" "$B" -screenshot map >/dev/null
+    sleep 10
     scenes=${SCENES:-$(cut -d'|' -f2 <<< "$SHOTS" | sort -u)}
     for lang in $LANGS; do
         for mode in $MODES; do

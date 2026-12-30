@@ -17,6 +17,10 @@ struct SignLegendView: View {
                     .font(.reading)
                     .lineSpacing(4)
                     .listRowSeparator(.hidden)
+                Text("Sites of the Cycladic culture, whatever their kind, are marked with a marble figurine with folded arms. Such figures were carved on the islands in the 3rd millennium BC.")
+                    .font(.reading)
+                    .lineSpacing(4)
+                    .listRowSeparator(.hidden)
                 Text("Byzantine sites are marked with the chi-rho, the early Christian monogram of Christ, and the Venetian fortresses with the winged lion of Saint Mark, the emblem of Venice.")
                     .font(.reading)
                     .lineSpacing(4)
@@ -32,23 +36,9 @@ struct SignLegendView: View {
                 .accessibilityElement(children: .combine)
                 .listRowSeparator(.hidden)
                 ForEach(kinds, id: \.self) { kind in
-                    HStack(spacing: 18) {
-                        SignBadge(kind: kind, size: 48, filled: false)
-                        VStack(alignment: .leading, spacing: 3) {
-                            Text(kind.title.chosen)
-                                .font(.rowTitle)
-                            Text(kind.sign.word)
-                                .font(.system(.subheadline, design: .serif).italic())
-                            Text("\(kind.sign.reading) · \(Text(kind.sign.meaning.chosen))")
-                        }
-                        .font(.detail)
-                        .foregroundStyle(.primary)
-                        // Under the text in every row; left to itself the line starts at the first type it finds,
-                        // and a drawn sign is not type.
-                        .alignmentGuide(.listRowSeparatorLeading) { $0[.leading] }
-                    }
-                    .padding(.vertical, 4)
-                    .accessibilityElement(children: .combine)
+                    // The signs that are not Linear B come last, from the oldest.
+                    if kind == .church { row(.cycladic, title: "Cycladic site") }
+                    row(kind.sign, title: kind.title)
                 }
             }
         }
@@ -60,5 +50,25 @@ struct SignLegendView: View {
                 Button("Done") { dismiss() }
             }
         }
+    }
+
+    private func row(_ sign: LinearBSign, title: LocalizedStringResource) -> some View {
+        HStack(spacing: 18) {
+            SignBadge(sign: sign, size: 48, filled: false)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(title.chosen)
+                    .font(.rowTitle)
+                Text(sign.word)
+                    .font(.system(.subheadline, design: .serif).italic())
+                Text("\(sign.reading) · \(Text(sign.meaning.chosen))")
+            }
+            .font(.detail)
+            .foregroundStyle(.primary)
+            // Under the text in every row; left to itself the line starts at the first type it finds,
+            // and a drawn sign is not type.
+            .alignmentGuide(.listRowSeparatorLeading) { $0[.leading] }
+        }
+        .padding(.vertical, 4)
+        .accessibilityElement(children: .combine)
     }
 }
